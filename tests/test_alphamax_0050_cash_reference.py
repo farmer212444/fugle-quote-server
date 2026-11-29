@@ -189,6 +189,64 @@ class IndependentMarketCalendarTests(unittest.TestCase):
             with self.subTest(rows=rows), self.assertRaises(ValueError):
                 parse_market_sessions(self.packet(rows), "202501")
 
+    def make_receipts(self, root):
+        import hashlib
+        from datetime import date, timedelta
+        from alphamax.benchmark_0050_market_calendar import MONTHS, URL
+        receipts, days = [], []
+        for month in MONTHS:
+            day = date(int(month[:4]), int(month[4:]), 1)
+            while day.weekday() >= 5:
+                day += timedelta(days=1)
+            raw = self.packet([[f"{day.year - 1911}/{day.month:02d}/{day.day:02d}", "1,000"]])
+            path = root / (month + ".json")
+            path.write_bytes(raw)
+            receipts.append({"month": month, "url": URL.format(month=month),
+                             "path": path.name, "sha256": hashlib.sha256(raw).hexdigest(),
+                             "bytes": len(raw), "session_count": 1})
+            days.append(day.isoformat())
+        return receipts, days
+
+    def test_replay_requires_all_thirteen_originals(self):
+        from pathlib import Path
+        from alphamax.benchmark_0050_market_calendar import replay_market_receipts
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            receipts, days = self.make_receipts(root)
+            self.assertEqual(replay_market_receipts(root, receipts), days)
+            with self.assertRaisesRegex(ValueError, "RECEIPT_COVERAGE"):
+                replay_market_receipts(root, receipts[:-1])
+            (root / receipts[0]["path"]).unlink()
+            with self.assertRaisesRegex(ValueError, "RECEIPT_FILE"):
+                replay_market_receipts(root, receipts)
+
+    def test_replay_rejects_changed_bytes_and_counts(self):
+        from pathlib import Path
+        from alphamax.benchmark_0050_market_calendar import replay_market_receipts
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            receipts, _ = self.make_receipts(root)
+            receipts[0]["session_count"] = 2
+            with self.assertRaisesRegex(ValueError, "RECEIPT_COUNT"):
+                replay_market_receipts(root, receipts)
+            receipts[0]["session_count"] = 1
+            path = root / receipts[0]["path"]
+            path.write_bytes(path.read_bytes() + b" ")
+            with self.assertRaisesRegex(ValueError, "RECEIPT_HASH"):
+                replay_market_receipts(root, receipts)
+
+    def test_replay_rejects_swapped_month_or_source_identity(self):
+        from pathlib import Path
+        from alphamax.benchmark_0050_market_calendar import replay_market_receipts
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            receipts, _ = self.make_receipts(root)
+            with self.assertRaisesRegex(ValueError, "RECEIPT_IDENTITY"):
+                replay_market_receipts(root, list(reversed(receipts)))
+            receipts[0]["url"] = "https://example.invalid/"
+            with self.assertRaisesRegex(ValueError, "RECEIPT_IDENTITY"):
+                replay_market_receipts(root, receipts)
+
     def test_calendar_source_failure_never_emits_return(self):
         from alphamax.benchmark_0050_market_calendar import capture_pilot
         def missing(url):
