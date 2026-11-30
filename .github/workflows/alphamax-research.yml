@@ -169,6 +169,156 @@ jobs:
             --price-root alphamax-0050-data \
             --notice-root alphamax-0050-notice-capture \
             --output-dir alphamax-0050-market-calendar
+      - name: Reconcile fixed 12-month 0050 benchmark against frozen independently replayed evidence
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          import os
+          from decimal import Decimal
+          from pathlib import Path
+          from alphamax.benchmark_0050_market_calendar import MONTHS, URL, parse_market_sessions
+
+          root = Path("alphamax-0050-market-calendar")
+          output = root / "fixed-interval-benchmark-reconciliation.json"
+          evidence_path = Path("alphamax/research/2026-11-27-0050-archived-pilot-replay.json")
+          out = {"status": "BLOCKED_FIXED_INTERVAL_BENCHMARK_RECONCILIATION",
+                 "fixed_interval_benchmark_observations": 0,
+                 "formal_training_labels_added": 0,
+                 "formal_model_oos_cohorts": 0, "formal_a_plus": False,
+                 "actual_bank_payment_verified": False,
+                 "complete_action_ledger_certified": False,
+                 "arbitrary_interval_certified": False,
+                 "errors": []}
+
+          def check(condition, reason):
+              if not condition:
+                  raise ValueError(reason)
+
+          def D(value):
+              n = Decimal(str(value))
+              check(n.is_finite(), "NONFINITE_NUMBER")
+              return n
+
+          def reconcile(evidence, report, rights, root):
+              check(evidence["status"] == "FIXED_INTERVAL_ARCHIVED_REPLAY_VERIFIED_NOT_FORMAL_MODEL_ADMISSION",
+                    "FROZEN_REPLAY_NOT_VERIFIED")
+              start, end = evidence["start"], evidence["end"]
+              check((start, end) == ("2025-01-02", "2026-01-02"), "FROZEN_INTERVAL_CHANGED")
+              check((report["start"], report["end"]) == (start, end) and not report["errors"],
+                    "CURRENT_REPORT_INTERVAL_OR_SOURCE_ERRORS")
+              check(report["status"] == "RETROSPECTIVE_PILOT_MARKET_SESSION_MATCH_PENDING_RECEIPT_AUDIT",
+                    "CURRENT_CALENDAR_NOT_MATCHED")
+              receipts = report["receipts"]
+              check([r["month"] for r in receipts] == list(MONTHS), "CALENDAR_MONTHS_MISSING_OR_DUPLICATE")
+              days = []
+              for rec in receipts:
+                  month = rec["month"]
+                  check(rec["path"] == month + ".json" and rec["url"] == URL.format(month=month),
+                        "CALENDAR_SOURCE_IDENTITY_MISMATCH")
+                  raw = (root / rec["path"]).read_bytes()
+                  check(hashlib.sha256(raw).hexdigest() == rec["sha256"], "CALENDAR_RECEIPT_SHA_MISMATCH")
+                  parsed = parse_market_sessions(raw, month)
+                  check(len(parsed) == rec["session_count"], "CALENDAR_RECEIPT_COUNT_MISMATCH")
+                  days.extend(d for d in parsed if start <= d <= end)
+              excluded = [d for d in days if "2025-06-11" <= d <= "2025-06-17"]
+              expected = [d for d in days if d not in excluded]
+              check(excluded == evidence["excluded_split_suspension_sessions"] == report["excluded_split_sessions"],
+                    "SUSPENSION_CALENDAR_MISMATCH")
+              check(expected == report["expected_sessions"] and len(days) == evidence["market_sessions"]
+                    and len(expected) == evidence["matched_instrument_sessions"]
+                    == evidence["expected_instrument_sessions"], "INSTRUMENT_CALENDAR_MISMATCH")
+              check(rights["status"] == "RETROSPECTIVE_GROSS_CASH_RIGHTS_REFERENCE_NOT_PIT_OR_TOTAL_RETURN"
+                    and rights["notice_originals_reverified"] == evidence["notice_original_hashes_verified"] == 6,
+                    "RAW_QUOTE_OR_NOTICE_REPLAY_INCOMPLETE")
+              rows = [r for r in rights["rows"] if start <= r["date"] <= end]
+              check([r["date"] for r in rows] == expected, "RAW_QUOTE_CALENDAR_MISMATCH")
+              first, last = rows[0], rows[-1]
+              entry, exit_price = D(first["source_price_only_close_ntd"]), D(last["source_price_only_close_ntd"])
+              initial_scale = D(first["mechanical_units_per_original_pre_split_unit"])
+              units = D(last["mechanical_units_per_original_pre_split_unit"]) / initial_scale
+              check((entry, exit_price, units) == (D(evidence["entry_close"]), D(evidence["exit_close"]),
+                    D(evidence["exit_units"])), "FROZEN_ENDPOINT_MISMATCH")
+              events = [e for e in rights["distribution_events"] if start < e["ex_dividend_date"] <= end]
+              check([e["ex_dividend_date"] for e in events] == ["2025-01-17", "2025-07-21"],
+                    "FROZEN_DISTRIBUTION_DATES_MISMATCH")
+              cash = sum((D(e["reference_gross_cash_per_original_pre_split_unit_ntd"]) / initial_scale
+                          for e in events if e["scheduled_payment_date"] <= end), Decimal(0))
+              receivable = sum((D(e["reference_gross_cash_per_original_pre_split_unit_ntd"]) / initial_scale
+                                for e in events if e["scheduled_payment_date"] > end), Decimal(0))
+              check((cash, receivable) == (D(evidence["simulated_cash"]), D(evidence["dividend_receivable"])),
+                    "FROZEN_CASH_ENTITLEMENT_MISMATCH")
+              sim = report["simulation"]
+              check(sim["status"] == "RETROSPECTIVE_COSTED_SIMULATION_REQUIRES_INDEPENDENT_AUDIT"
+                    and sim["calendar_matches_supplied_sessions"] is True, "SIMULATION_NOT_READY")
+              fees = tuple(D(evidence[k]) for k in ("buy_fee_rate", "sell_fee_rate", "sell_tax_rate"))
+              check(fees == tuple(D(sim[k]) for k in ("buy_fee_rate", "sell_fee_rate", "sell_tax_rate")),
+                    "FROZEN_COST_POLICY_MISMATCH")
+              buy, sell, tax = fees
+              outlay = entry * (1 + buy)
+              proceeds = exit_price * units * (1 - sell - tax)
+              wealth = proceeds + cash + receivable
+              net = wealth / outlay - 1
+              gross = (exit_price * units + cash + receivable) / entry - 1
+              check((outlay, proceeds, cash, receivable, wealth, units) ==
+                    tuple(D(sim[k]) for k in ("initial_outlay_ntd", "net_sale_proceeds_ntd",
+                    "simulated_scheduled_cash_ntd", "dividend_receivable_ntd", "terminal_wealth_ntd", "exit_units")),
+                    "SIMULATION_LEDGER_MISMATCH")
+              check(abs(net - D(evidence["net_trade_cost_return"])) <= Decimal("1e-24")
+                    and abs(gross - D(evidence["gross_return"])) <= Decimal("1e-24")
+                    and net == D(sim["simulated_net_trade_cost_return_before_personal_tax"]),
+                    "INDEPENDENT_RETURN_MISMATCH")
+              return {"start": start, "end": end, "sessions": len(expected),
+                      "calendar_receipts_rechecked": len(receipts),
+                      "notice_originals_rechecked": 6, "net_trade_cost_return": str(net),
+                      "gross_return": str(gross), "simulated_cash_ntd": str(cash),
+                      "dividend_receivable_ntd": str(receivable),
+                      "cost_rates": [str(x) for x in fees],
+                      "source_artifact_id": evidence["source_artifact_id"],
+                      "source_artifact_sha256": evidence["source_artifact_sha256"]}
+
+          try:
+              raw_evidence = evidence_path.read_bytes()
+              evidence = json.loads(raw_evidence)
+              report = json.loads((root / "report.json").read_bytes())
+              rights = json.loads(Path("alphamax-0050-gross-rights-reference.json").read_bytes())
+              benchmark = reconcile(evidence, report, rights, root)
+              # Run negative regressions against the real source-linked inputs;
+              # never overwrite the source or frozen independent reference.
+              import copy
+              for field, bad in (("net_trade_cost_return", "0"), ("entry_close", "1"),
+                                 ("simulated_cash", "0"), ("sell_tax_rate", "0")):
+                  corrupt = copy.deepcopy(evidence)
+                  corrupt[field] = bad
+                  try:
+                      reconcile(corrupt, report, rights, root)
+                  except ValueError:
+                      pass
+                  else:
+                      raise ValueError("NEGATIVE_REGRESSION_ACCEPTED:" + field)
+              corrupt = copy.deepcopy(report)
+              corrupt["receipts"][0]["sha256"] = "0" * 64
+              try:
+                  reconcile(evidence, corrupt, rights, root)
+              except ValueError:
+                  pass
+              else:
+                  raise ValueError("NEGATIVE_REGRESSION_ACCEPTED:calendar_sha256")
+              out.update({"status": "FIXED_INTERVAL_SOURCE_REPLAY_MATCHED_NOT_FORMAL_PK",
+                          "fixed_interval_benchmark_observations": 1,
+                          "negative_regressions_passed": 5, "benchmark": benchmark,
+                          "frozen_reference_sha256": hashlib.sha256(raw_evidence).hexdigest(),
+                          "ci_run_id": os.environ.get("GITHUB_RUN_ID"),
+                          "ci_commit": os.environ.get("GITHUB_SHA")})
+          except (OSError, ValueError, TypeError, KeyError, ArithmeticError) as exc:
+              out["errors"].append(str(exc))
+          output.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+          print(json.dumps(out, ensure_ascii=False))
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write("### Fixed 0050 historical benchmark replay (not formal model PK)\n\n")
+              summary.write("- Status: **" + out["status"] + "**; benchmark observations: "
+                            + str(out["fixed_interval_benchmark_observations"]) + "; model OOS labels: 0.\n")
+          PY
       - name: Capture current official issuer profiles with original bytes and source receipts
         run: python scripts/alphamax_security_master.py --output-dir alphamax-profile-capture
       - name: Capture TWSE official retrospective delisting event ledger
