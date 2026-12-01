@@ -2,10 +2,10 @@
   "schema": "V889_OFFICIAL_TWSE_ISSUER_MONTHLY",
   "issuer": "1256",
   "market": "TWSE",
-  "price_reference_asof": "2026-11-09",
+  "price_reference_asof": "2026-12-01",
   "source_type": "OFFICIAL_TWSE_MONTHLY_STOCK_DAY",
   "original_raw_responses_preserved_in_actions_artifact_not_repository": false,
-  "durable_original_months": 25,
+  "durable_original_months": 26,
   "backfill_capture_not_point_in_time_trade_history": true,
   "share_adjustments_dividends_and_spread_not_verified": true,
   "original_source_not_cryptographically_signed": true,
@@ -7876,9 +7876,62 @@
           "session_times_are_scheduled_not_broker_fills": true
         }
       ]
+    },
+    "2026-12": {
+      "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=1256&response=json",
+      "original_response_sha256": "d824300e9ce6acb605a8ab04195f17575c2d8c69f05f76321d7e33a0299aa899",
+      "captured_at_utc": "2026-12-01T17:15:42.570007+00:00",
+      "original_archive": {
+        "schema": "HISTORICAL_EXCHANGE_ORIGINAL_V1",
+        "market": "TWSE",
+        "identity": "1256-2026-12",
+        "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=1256&response=json",
+        "captured_at_utc": "2026-12-01T17:15:42.570007+00:00",
+        "archive_path": "prices/originals/history/TWSE/1256-2026-12/d824300e9ce6acb605a8ab04195f17575c2d8c69f05f76321d7e33a0299aa899.json.gz",
+        "original_response_sha256": "d824300e9ce6acb605a8ab04195f17575c2d8c69f05f76321d7e33a0299aa899",
+        "parsed_rows_sha256": "6b62cc108d796b75c93008b47e9946094397ef364f98e87a8ed4a7c85983b136",
+        "bytes": 954,
+        "issuer_publication_pit_verified": false,
+        "contemporaneous_universe_verified": false,
+        "fillability_verified": false,
+        "receipt_path": "prices/originals/history/TWSE/1256-2026-12/6cf23609c45a8895e1dd8a67d5c403984e476564973e9b6e8a563089740bb263.json"
+      },
+      "original_exchange_signature_verified": false,
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "code": "1256",
+          "market": "TWSE",
+          "volume_shares": 22652,
+          "turnover_ntd": 3528038,
+          "close": 155.0,
+          "high": 158.0,
+          "low": 154.0,
+          "open": 158.0,
+          "open_at": "2026-12-01T09:00:00+08:00",
+          "close_at": "2026-12-01T13:30:00+08:00",
+          "fillability_verified": false,
+          "session_times_are_scheduled_not_broker_fills": true
+        }
+      ]
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-01",
+      "code": "1256",
+      "market": "TWSE",
+      "volume_shares": 22652,
+      "turnover_ntd": 3528038,
+      "close": 155.0,
+      "high": 158.0,
+      "low": 154.0,
+      "open": 158.0,
+      "open_at": "2026-12-01T09:00:00+08:00",
+      "close_at": "2026-12-01T13:30:00+08:00",
+      "fillability_verified": false,
+      "session_times_are_scheduled_not_broker_fills": true
+    },
     {
       "date": "2026-11-09",
       "code": "1256",
@@ -15171,32 +15224,16 @@
     }
   ],
   "liquidity": {
-    "5": {
-      "sessions": 5,
-      "first": "2026-11-03",
-      "last": "2026-11-09",
-      "median_turnover_ntd": 7413018,
-      "min_turnover_ntd": 4264182,
-      "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 3.37
-    },
-    "20": {
-      "sessions": 20,
-      "first": "2026-10-02",
-      "last": "2026-11-09",
-      "median_turnover_ntd": 4868391.5,
-      "min_turnover_ntd": 2556771,
-      "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 5.14
-    },
+    "5": null,
+    "20": null,
     "60": {
       "sessions": 60,
-      "first": "2026-08-05",
-      "last": "2026-11-09",
-      "median_turnover_ntd": 7077760.0,
+      "first": "2026-08-06",
+      "last": "2026-12-01",
+      "median_turnover_ntd": 6888343.5,
       "min_turnover_ntd": 2024766,
       "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 3.53
+      "idealized_5m_exit_sessions_at_20pct": 3.63
     }
   }
 }
