@@ -518,6 +518,95 @@ jobs:
           print(json.dumps({"status": report["status"], "parsed_ranges": report["parsed_ranges"],
                             "errors": report["errors"]}, ensure_ascii=False))
           PY
+      - name: Capture targeted original TPEx issuer cash distribution notices
+        timeout-minutes: 5
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          from alphamax.financial_notice_receipts import (
+              URL, SCHEMA, Page, query_form, roc_day, post_official,
+              preserve, detail_form, parse_detail, audit_archive, reopen,
+          )
+
+          root = Path("alphamax-tpex-pilot-dividend-notices")
+          root.mkdir(exist_ok=True)
+          # Bounded dates are leads, not assumed official announcement clocks
+          # or amounts. Derive exact titles and times from the official index.
+          targets = [
+              ("6274", "台燿", "2026-03-11"),
+              ("6274", "台燿", "2026-03-25"),
+              ("6274", "台燿", "2026-03-26"),
+              ("5274", "信驊", "2025-05-27"),
+              ("5274", "信驊", "2025-06-02"),
+          ]
+          manifest = {"schema": SCHEMA, "receipts": [], "errors": [],
+                      "discovery_receipts": [], "requested_dates": len(targets)}
+          events = []
+          descriptions = {}
+          for code, company, day in targets:
+              probe = {"id": "discovery_" + code + "_" + day, "code": code,
+                       "company": company, "date": day, "market": "otc"}
+              try:
+                  query = query_form(probe)
+                  raw = post_official(URL, query)
+                  manifest["discovery_receipts"].append(preserve(root, raw, probe, "index_discovery", query))
+                  page = Page(raw)
+                  matching = [r["cells"] for r in page.rows if len(r["cells"]) >= 5
+                              and r["cells"][:3] == [code, company, roc_day(day)]
+                              and any(k in r["cells"][4] for k in ("股利", "配息", "除息"))]
+                  if not 1 <= len(matching) <= 3:
+                      raise ValueError("TARGET_NOTICE_COUNT_NOT_1_TO_3:" + str(len(matching)))
+                  if len({(r[3], r[4]) for r in matching}) != len(matching):
+                      raise ValueError("DUPLICATE_DISCOVERY_NOTICE")
+                  for i, row in enumerate(matching):
+                      event = dict(probe, id=code + "_" + day + "_" + str(i),
+                                   time=row[3], title=row[4], kind="cash_distribution_notice",
+                                   period="not_assigned")
+                      try:
+                          if not re.fullmatch(r"\d{2}:\d{2}:\d{2}", event["time"]):
+                              raise ValueError("INVALID_DISCOVERED_NOTICE_CLOCK")
+                          events.append(event)
+                          manifest["receipts"].append(preserve(root, raw, event, "index", query))
+                          form = detail_form(raw, event)
+                          detail = post_official(URL, form)
+                          receipt = preserve(root, detail, event, "detail", form)
+                          manifest["receipts"].append(receipt)
+                          parse_detail(reopen(root, receipt), event, form)
+                          bodies = [r["cells"][j+1] for r in Page(detail).rows
+                                    for j, cell in enumerate(r["cells"][:-1]) if cell == "說明"]
+                          if len(bodies) != 1 or not bodies[0]:
+                              raise ValueError("UNIQUE_NOTICE_DESCRIPTION_REQUIRED")
+                          descriptions[event["id"]] = {"description": bodies[0],
+                              "detail_original_sha256": receipt["original_sha256"],
+                              "source_reported_clock_not_filing_time": True}
+                      except (OSError, ValueError, TypeError, KeyError) as exc:
+                          manifest["errors"].append({"event_id": event["id"], "reason": str(exc)})
+              except (OSError, ValueError, TypeError, KeyError) as exc:
+                  manifest["errors"].append({"event_id": probe["id"], "reason": str(exc)})
+              finally:
+                  # Preserve progress even if a later HTTP request times out.
+                  (root / "capture-manifest.json").write_text(
+                      json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                  (root / "discovered-events.json").write_text(
+                      json.dumps(events, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          audit = audit_archive(root, events=events) if events else {"verified_notices": 0,
+              "events": [], "errors": ["NO_TARGET_NOTICE_DISCOVERED"]}
+          verified = [e for e in audit["events"] if e["id"] in descriptions]
+          report = {"status": "RETROSPECTIVE_DIVIDEND_NOTICE_PAIRS_CAPTURED_PENDING_TERMS_AUDIT"
+                              if verified else "BLOCKED_NO_VERIFIED_DIVIDEND_NOTICE_PAIRS",
+                    "requested_dates": len(targets), "discovery_originals": len(manifest["discovery_receipts"]),
+                    "discovered_notices": len(events), "verified_notice_pairs": len(verified),
+                    "verified_events": [dict(e, **descriptions[e["id"]]) for e in verified],
+                    "capture_errors": manifest["errors"], "archive_audit_errors": audit["errors"],
+                    "complete_action_ledger_verified": False, "payment_schedule_verified": False,
+                    "historical_financial_pit_verified": False, "formal_training_labels_added": 0,
+                    "formal_a_plus": False}
+          (root / "audit-report.json").write_text(
+              json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps(report, ensure_ascii=False))
+          PY
       - name: Reconcile focus-company reported income from pinned shared source bytes
         run: |
           python - <<'PY'
@@ -674,6 +763,7 @@ jobs:
             alphamax-pk-training-gap-audit.json
             alphamax-tpex-mature-pilot-raw-replay.json
             alphamax-tpex-pilot-actions/
+            alphamax-tpex-pilot-dividend-notices/
             alphamax-reported-income.json
             alphamax-reported-source/
             alphamax-0050-backfill-progress.json
