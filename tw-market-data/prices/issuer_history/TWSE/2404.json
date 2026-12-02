@@ -2,10 +2,10 @@
   "schema": "V889_OFFICIAL_TWSE_ISSUER_MONTHLY",
   "issuer": "2404",
   "market": "TWSE",
-  "price_reference_asof": "2026-11-09",
+  "price_reference_asof": "2026-12-02",
   "source_type": "OFFICIAL_TWSE_MONTHLY_STOCK_DAY",
   "original_raw_responses_preserved_in_actions_artifact_not_repository": false,
-  "durable_original_months": 4,
+  "durable_original_months": 5,
   "backfill_capture_not_point_in_time_trade_history": true,
   "share_adjustments_dividends_and_spread_not_verified": true,
   "original_source_not_cryptographically_signed": true,
@@ -1093,9 +1093,92 @@
           "session_times_are_scheduled_not_broker_fills": true
         }
       ]
+    },
+    "2026-12": {
+      "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
+      "original_response_sha256": "d3591c7269719591135c7e622cffff62dec842e5aef2943495eda50237e6c876",
+      "captured_at_utc": "2026-12-02T22:38:27.835299+00:00",
+      "original_archive": {
+        "schema": "HISTORICAL_EXCHANGE_ORIGINAL_V1",
+        "market": "TWSE",
+        "identity": "2404-2026-12",
+        "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2404&response=json",
+        "captured_at_utc": "2026-12-02T22:38:27.835299+00:00",
+        "archive_path": "prices/originals/history/TWSE/2404-2026-12/d3591c7269719591135c7e622cffff62dec842e5aef2943495eda50237e6c876.json.gz",
+        "original_response_sha256": "d3591c7269719591135c7e622cffff62dec842e5aef2943495eda50237e6c876",
+        "parsed_rows_sha256": "01ebe2667f8e21c841c5aa2ff8893624aedf24367fcf1dbacb96e848c3ab3b87",
+        "bytes": 1065,
+        "issuer_publication_pit_verified": false,
+        "contemporaneous_universe_verified": false,
+        "fillability_verified": false,
+        "receipt_path": "prices/originals/history/TWSE/2404-2026-12/c252b9569e3a0f8b34f16e22033878208a11580690eb141165849accdb4d6eda.json"
+      },
+      "original_exchange_signature_verified": false,
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "code": "2404",
+          "market": "TWSE",
+          "volume_shares": 1286940,
+          "turnover_ntd": 1284584717,
+          "close": 994.0,
+          "high": 1010.0,
+          "low": 982.0,
+          "open": 993.0,
+          "open_at": "2026-12-01T09:00:00+08:00",
+          "close_at": "2026-12-01T13:30:00+08:00",
+          "fillability_verified": false,
+          "session_times_are_scheduled_not_broker_fills": true
+        },
+        {
+          "date": "2026-12-02",
+          "code": "2404",
+          "market": "TWSE",
+          "volume_shares": 1390958,
+          "turnover_ntd": 1375194686,
+          "close": 966.0,
+          "high": 1040.0,
+          "low": 958.0,
+          "open": 1020.0,
+          "open_at": "2026-12-02T09:00:00+08:00",
+          "close_at": "2026-12-02T13:30:00+08:00",
+          "fillability_verified": false,
+          "session_times_are_scheduled_not_broker_fills": true
+        }
+      ]
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-02",
+      "code": "2404",
+      "market": "TWSE",
+      "volume_shares": 1390958,
+      "turnover_ntd": 1375194686,
+      "close": 966.0,
+      "high": 1040.0,
+      "low": 958.0,
+      "open": 1020.0,
+      "open_at": "2026-12-02T09:00:00+08:00",
+      "close_at": "2026-12-02T13:30:00+08:00",
+      "fillability_verified": false,
+      "session_times_are_scheduled_not_broker_fills": true
+    },
+    {
+      "date": "2026-12-01",
+      "code": "2404",
+      "market": "TWSE",
+      "volume_shares": 1286940,
+      "turnover_ntd": 1284584717,
+      "close": 994.0,
+      "high": 1010.0,
+      "low": 982.0,
+      "open": 993.0,
+      "open_at": "2026-12-01T09:00:00+08:00",
+      "close_at": "2026-12-01T13:30:00+08:00",
+      "fillability_verified": false,
+      "session_times_are_scheduled_not_broker_fills": true
+    },
     {
       "date": "2026-11-09",
       "code": "2404",
@@ -2088,29 +2171,13 @@
     }
   ],
   "liquidity": {
-    "5": {
-      "sessions": 5,
-      "first": "2026-11-03",
-      "last": "2026-11-09",
-      "median_turnover_ntd": 1257856289,
-      "min_turnover_ntd": 838274145,
-      "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 0.02
-    },
-    "20": {
-      "sessions": 20,
-      "first": "2026-10-08",
-      "last": "2026-11-09",
-      "median_turnover_ntd": 1132003297.5,
-      "min_turnover_ntd": 441370665,
-      "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 0.02
-    },
+    "5": null,
+    "20": null,
     "60": {
       "sessions": 60,
-      "first": "2026-08-11",
-      "last": "2026-11-09",
-      "median_turnover_ntd": 1334178145.0,
+      "first": "2026-08-13",
+      "last": "2026-12-02",
+      "median_turnover_ntd": 1337941505.0,
       "min_turnover_ntd": 441370665,
       "zero_turnover_sessions": 0,
       "idealized_5m_exit_sessions_at_20pct": 0.02
