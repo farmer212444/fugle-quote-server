@@ -91,7 +91,12 @@ def run_pipeline(repo_root=ROOT,*,runner=None,clock=None,stages=None,report_path
                 measures='ORDERED_RESEARCH_STAGES_EXCLUDING_TESTS_SOURCE_REFRESH_AND_PUBLICATION',
                 engineering_timing_is_not_investment_validation=True)
     atomic_json(path,report)
+    isolated_failures=[]
     for name,args in stages:
+        if name=='6206_triage' and '6206_valuation' in isolated_failures:
+            report['stages'].append(dict(stage=name,status='SKIPPED_DEPENDENCY',dependency='6206_valuation'))
+            atomic_json(path,report)
+            continue
         command=[sys.executable,str(repo_root/'scripts'/args[0]),*args[1:]]
         entry=dict(stage=name,argv=['python','scripts/'+args[0],*args[1:]],status='RUNNING')
         report['stages'].append(entry)
@@ -104,6 +109,11 @@ def run_pipeline(repo_root=ROOT,*,runner=None,clock=None,stages=None,report_path
         except (OSError,subprocess.CalledProcessError) as exc:
             entry.update(status='FAILED',elapsed_seconds=round(clock()-began,6),
                          returncode=getattr(exc,'returncode',None),error=str(exc))
+            if name=='6206_valuation':
+                isolated_failures.append(name)
+                report.update(status='DEGRADED',isolated_failures=isolated_failures,publication_allowed=False)
+                atomic_json(path,report)
+                continue
             report.update(status='FAILED',failed_stage=name,total_elapsed_seconds=round(clock()-start,6))
             atomic_json(path,report)
             raise
@@ -111,7 +121,7 @@ def run_pipeline(repo_root=ROOT,*,runner=None,clock=None,stages=None,report_path
         report['total_elapsed_seconds']=round(clock()-start,6)
         atomic_json(path,report)
         print(json.dumps(dict(stage=name,elapsed_seconds=entry['elapsed_seconds'],status='SUCCESS')),flush=True)
-    report.update(status='SUCCESS',total_elapsed_seconds=round(clock()-start,6),
+    report.update(status='DEGRADED' if isolated_failures else 'SUCCESS',total_elapsed_seconds=round(clock()-start,6),
                   completed_at_utc=dt.datetime.now(dt.timezone.utc).isoformat())
     atomic_json(path,report)
     return report
@@ -123,7 +133,9 @@ def main():
     parser.add_argument('--phase',choices=('full','core','observation'),default='full')
     args=parser.parse_args()
     try:
-        run_pipeline(report_path=args.report_path,phase=args.phase)
+        report=run_pipeline(report_path=args.report_path,phase=args.phase)
+        if report['status']!='SUCCESS':
+            return 1
     except subprocess.CalledProcessError as exc:
         return exc.returncode
     except OSError:
