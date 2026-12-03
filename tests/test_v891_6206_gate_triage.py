@@ -1,9 +1,13 @@
 import copy
+import json
+import tempfile
+from pathlib import Path
+from unittest.mock import patch
 import datetime as dt
 import statistics
 import unittest
 
-from scripts.v891_6206_gate_triage import check_report, render_md
+from scripts.v891_6206_gate_triage import check_report, render_md, main
 from tw_model_v880.evidence import GATES
 
 
@@ -194,6 +198,42 @@ class FlytechGateTriageTest(unittest.TestCase):
         args[1]["scenarios"]["base"]["target_price"] = 999
         with self.assertRaisesRegex(ValueError, "SCENARIO_PRICE_MISMATCH"):
             check_report(*args)
+
+
+    def test_actual_cli_pending_6206_absent_from_focus_is_not_market_abort(self):
+        # Actual failed run 46816839883: missing focus plus explicit pending
+        # independent valuation due to the September-only revenue bridge.
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            dst = root / "rankings"
+            dst.mkdir()
+            progress = dict(estimate_vintage="2026-12-02T13:00:00+08:00",
+                            asof_price_date="2026-12-01",
+                            top_priority_evidence=[dict(code="2330")])
+            value = dict(issuer="6206", status="6206_EVIDENCE_OR_VINTAGE_PENDING",
+                         error="ValueError:REVENUE_MONTH_NOT_2026_09")
+            (dst / "v884_evidence_progress.json").write_text(json.dumps(progress))
+            (dst / "v888_6206_independent_valuation.json").write_text(json.dumps(value))
+            with patch("sys.argv", ["triage", "--root", folder]):
+                main()
+            result = json.loads((dst / "v891_6206_gate_triage.json").read_text())
+            self.assertEqual(result["estimate_vintage"], progress["estimate_vintage"])
+            self.assertEqual(result["price_date"], progress["asof_price_date"])
+            self.assertIn("6206_NOT_IN_EVIDENCE_FOCUS", result["pending_reason"])
+            self.assertIn("REVENUE_MONTH_NOT_2026_09", result["pending_reason"])
+            self.assertEqual([g["gate"] for g in result["gates"]], list(GATES))
+            self.assertTrue(all(g["formal_status"] == "PENDING" and
+                                not g["automatically_certified"] for g in result["gates"]))
+            self.assertIsNone(result["independent_2027_base_price"])
+            self.assertIsNone(result["issuer_presentation_receipts_matched"])
+            self.assertFalse(result["formal_Aplus"])
+            self.assertEqual(result["newly_certified_gates"], 0)
+            self.assertIn("PENDING", (dst / "v891_6206_gate_triage.md").read_text())
+            value["issuer"] = "9802"
+            (dst / "v888_6206_independent_valuation.json").write_text(json.dumps(value))
+            with patch("sys.argv", ["triage", "--root", folder]):
+                with self.assertRaisesRegex(ValueError, "WRONG_ISSUER_VALUATION"):
+                    main()
 
 
 if __name__ == "__main__":
