@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "TWSE_rows": 1098,
   "TPEX_rows": 898,
   "total": 1996,
-  "path": "tw-market-data/prices/2026-12-03.json",
-  "normalized_sha256": "9a9a98322675bdeceddabeb70ab4ee8e20be0519805d1b3283d40e0ae7077494",
+  "path": "tw-market-data/prices/2026-12-04.json",
+  "normalized_sha256": "fd0754426db7a029f98fd28d06202f4c5a36eb88608a477a2c96c7e5246126d0",
   "raw_source_sha256": {
-    "TWSE": "b99ba86be277910ae42c52a3e2fbce6ca1cb4c749c48e63fc927ff4925690ff2",
-    "TPEX": "b54cdc434e452f216aa139e2c42e5ac91951e6e01765f51e8f4fe578a5711224"
+    "TWSE": "d58e77c71276f689d02c83ea6e315cc61a03818e971f90cd901e7dbe71de1e6d",
+    "TPEX": "bbd98a1d724d84f8c208604734b4ac51a167fff3d55dbf111d67a17289f02b13"
   },
   "sources": {
-    "TWSE": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
+    "TWSE": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261204&type=ALLBUT0999&response=json",
     "TPEX": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
   },
-  "original_receipt_path": "originals/2026-12-03/a2ad091b5f5461804f1a.json",
+  "original_receipt_path": "originals/2026-12-04/65653402e1e2af25b2a3.json",
   "unadjusted_quotes": true,
   "security_master_verified": false,
   "note": "Latest daily unadjusted close; not adjusted for cash dividends, splits or corporate actions."
