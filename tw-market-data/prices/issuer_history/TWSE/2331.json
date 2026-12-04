@@ -2,10 +2,10 @@
   "schema": "V889_OFFICIAL_TWSE_ISSUER_MONTHLY",
   "issuer": "2331",
   "market": "TWSE",
-  "price_reference_asof": "2026-11-06",
+  "price_reference_asof": "2026-12-03",
   "source_type": "OFFICIAL_TWSE_MONTHLY_STOCK_DAY",
   "original_raw_responses_preserved_in_actions_artifact_not_repository": false,
-  "durable_original_months": 14,
+  "durable_original_months": 15,
   "backfill_capture_not_point_in_time_trade_history": true,
   "share_adjustments_dividends_and_spread_not_verified": true,
   "original_source_not_cryptographically_signed": true,
@@ -4248,9 +4248,122 @@
           "session_times_are_scheduled_not_broker_fills": true
         }
       ]
+    },
+    "2026-12": {
+      "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2331&response=json",
+      "original_response_sha256": "619af02f7ffb28e9581aa50cf25a17dd55d9cbcdbd7cd8fa56778c6d56049d4a",
+      "captured_at_utc": "2026-12-04T01:56:18.910596+00:00",
+      "original_archive": {
+        "schema": "HISTORICAL_EXCHANGE_ORIGINAL_V1",
+        "market": "TWSE",
+        "identity": "2331-2026-12",
+        "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2331&response=json",
+        "captured_at_utc": "2026-12-04T01:56:18.910596+00:00",
+        "archive_path": "prices/originals/history/TWSE/2331-2026-12/619af02f7ffb28e9581aa50cf25a17dd55d9cbcdbd7cd8fa56778c6d56049d4a.json.gz",
+        "original_response_sha256": "619af02f7ffb28e9581aa50cf25a17dd55d9cbcdbd7cd8fa56778c6d56049d4a",
+        "parsed_rows_sha256": "94f6defad5a05076fa95c57e72d07a773f5a7c121e8ce856c46fd8e1d6b16a46",
+        "bytes": 1121,
+        "issuer_publication_pit_verified": false,
+        "contemporaneous_universe_verified": false,
+        "fillability_verified": false,
+        "receipt_path": "prices/originals/history/TWSE/2331-2026-12/74d4ef28ba57abadc3275d0e065589036a9aa6c4d330ff3b45f8ff16088406f9.json"
+      },
+      "original_exchange_signature_verified": false,
+      "rows": [
+        {
+          "date": "2026-12-01",
+          "code": "2331",
+          "market": "TWSE",
+          "volume_shares": 915239,
+          "turnover_ntd": 13626867,
+          "close": 14.95,
+          "high": 15.15,
+          "low": 14.4,
+          "open": 14.6,
+          "open_at": "2026-12-01T09:00:00+08:00",
+          "close_at": "2026-12-01T13:30:00+08:00",
+          "fillability_verified": false,
+          "session_times_are_scheduled_not_broker_fills": true
+        },
+        {
+          "date": "2026-12-02",
+          "code": "2331",
+          "market": "TWSE",
+          "volume_shares": 792348,
+          "turnover_ntd": 11738501,
+          "close": 14.7,
+          "high": 15.3,
+          "low": 14.6,
+          "open": 15.1,
+          "open_at": "2026-12-02T09:00:00+08:00",
+          "close_at": "2026-12-02T13:30:00+08:00",
+          "fillability_verified": false,
+          "session_times_are_scheduled_not_broker_fills": true
+        },
+        {
+          "date": "2026-12-03",
+          "code": "2331",
+          "market": "TWSE",
+          "volume_shares": 503128,
+          "turnover_ntd": 7454447,
+          "close": 15.0,
+          "high": 15.0,
+          "low": 14.6,
+          "open": 14.7,
+          "open_at": "2026-12-03T09:00:00+08:00",
+          "close_at": "2026-12-03T13:30:00+08:00",
+          "fillability_verified": false,
+          "session_times_are_scheduled_not_broker_fills": true
+        }
+      ]
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-03",
+      "code": "2331",
+      "market": "TWSE",
+      "volume_shares": 503128,
+      "turnover_ntd": 7454447,
+      "close": 15.0,
+      "high": 15.0,
+      "low": 14.6,
+      "open": 14.7,
+      "open_at": "2026-12-03T09:00:00+08:00",
+      "close_at": "2026-12-03T13:30:00+08:00",
+      "fillability_verified": false,
+      "session_times_are_scheduled_not_broker_fills": true
+    },
+    {
+      "date": "2026-12-02",
+      "code": "2331",
+      "market": "TWSE",
+      "volume_shares": 792348,
+      "turnover_ntd": 11738501,
+      "close": 14.7,
+      "high": 15.3,
+      "low": 14.6,
+      "open": 15.1,
+      "open_at": "2026-12-02T09:00:00+08:00",
+      "close_at": "2026-12-02T13:30:00+08:00",
+      "fillability_verified": false,
+      "session_times_are_scheduled_not_broker_fills": true
+    },
+    {
+      "date": "2026-12-01",
+      "code": "2331",
+      "market": "TWSE",
+      "volume_shares": 915239,
+      "turnover_ntd": 13626867,
+      "close": 14.95,
+      "high": 15.15,
+      "low": 14.4,
+      "open": 14.6,
+      "open_at": "2026-12-01T09:00:00+08:00",
+      "close_at": "2026-12-01T13:30:00+08:00",
+      "fillability_verified": false,
+      "session_times_are_scheduled_not_broker_fills": true
+    },
     {
       "date": "2026-11-06",
       "code": "2331",
@@ -8168,32 +8281,16 @@
     }
   ],
   "liquidity": {
-    "5": {
-      "sessions": 5,
-      "first": "2026-11-02",
-      "last": "2026-11-06",
-      "median_turnover_ntd": 26677570,
-      "min_turnover_ntd": 14314104,
-      "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 0.94
-    },
-    "20": {
-      "sessions": 20,
-      "first": "2026-10-01",
-      "last": "2026-11-06",
-      "median_turnover_ntd": 18107857.0,
-      "min_turnover_ntd": 8420293,
-      "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 1.38
-    },
+    "5": null,
+    "20": null,
     "60": {
       "sessions": 60,
-      "first": "2026-08-04",
-      "last": "2026-11-06",
-      "median_turnover_ntd": 19729847.0,
-      "min_turnover_ntd": 8420293,
+      "first": "2026-08-07",
+      "last": "2026-12-03",
+      "median_turnover_ntd": 19437314.5,
+      "min_turnover_ntd": 7454447,
       "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 1.27
+      "idealized_5m_exit_sessions_at_20pct": 1.29
     }
   }
 }
