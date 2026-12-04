@@ -5,7 +5,7 @@
   "price_reference_asof": "2026-12-03",
   "source_type": "OFFICIAL_TPEX_DAILY_MARKET",
   "original_raw_responses_preserved_in_actions_artifact_not_repository": false,
-  "durable_original_sessions": 421,
+  "durable_original_sessions": 422,
   "original_source_not_cryptographically_signed": true,
   "issuer_PIT_history_verified": false,
   "share_adjusted_history": false,
@@ -15588,6 +15588,43 @@
         "fillability_verified": false,
         "session_times_are_scheduled_not_broker_fills": true
       }
+    },
+    "2025-03-14": {
+      "date": "2025-03-14",
+      "source_url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?response=json&date=114%2F03%2F14",
+      "original_response_sha256": "e74206cf6d6643e8eccc0c45c4e56b6e6a89dcb7b69dae87f09a12aae8f60917",
+      "captured_at_utc": "2026-12-04T13:53:54.969344+00:00",
+      "original_archive": {
+        "schema": "HISTORICAL_EXCHANGE_ORIGINAL_V1",
+        "market": "TPEX",
+        "identity": "2025-03-14",
+        "source_url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?response=json&date=114%2F03%2F14",
+        "captured_at_utc": "2026-12-04T13:53:54.969344+00:00",
+        "archive_path": "prices/originals/history/TPEX/2025-03-14/e74206cf6d6643e8eccc0c45c4e56b6e6a89dcb7b69dae87f09a12aae8f60917.json.gz",
+        "original_response_sha256": "e74206cf6d6643e8eccc0c45c4e56b6e6a89dcb7b69dae87f09a12aae8f60917",
+        "parsed_rows_sha256": "558d65392f56c3d9b2c6adef472feb141c1d6933107e47255a50d79649417167",
+        "bytes": 1712571,
+        "issuer_publication_pit_verified": false,
+        "contemporaneous_universe_verified": false,
+        "fillability_verified": false,
+        "receipt_path": "prices/originals/history/TPEX/2025-03-14/db9f5f77cabbbecf414c581bbce75ca3e664ee464387566b6fae518e9d1f972f.json"
+      },
+      "raw_market_response_stored_in_artifact": false,
+      "row": {
+        "date": "2025-03-14",
+        "code": "8436",
+        "market": "TPEX",
+        "close": 154.0,
+        "turnover_ntd": 185361199,
+        "volume_shares": 1211346,
+        "high": 156.0,
+        "low": 150.0,
+        "open": 152.5,
+        "open_at": "2025-03-14T09:00:00+08:00",
+        "close_at": "2025-03-14T13:30:00+08:00",
+        "fillability_verified": false,
+        "session_times_are_scheduled_not_broker_fills": true
+      }
     }
   },
   "sessions": [
@@ -21903,6 +21940,21 @@
       "open": 157.0,
       "open_at": "2025-03-17T09:00:00+08:00",
       "close_at": "2025-03-17T13:30:00+08:00",
+      "fillability_verified": false,
+      "session_times_are_scheduled_not_broker_fills": true
+    },
+    {
+      "date": "2025-03-14",
+      "code": "8436",
+      "market": "TPEX",
+      "close": 154.0,
+      "turnover_ntd": 185361199,
+      "volume_shares": 1211346,
+      "high": 156.0,
+      "low": 150.0,
+      "open": 152.5,
+      "open_at": "2025-03-14T09:00:00+08:00",
+      "close_at": "2025-03-14T13:30:00+08:00",
       "fillability_verified": false,
       "session_times_are_scheduled_not_broker_fills": true
     }
