@@ -1,0 +1,55 @@
+{
+  "schema": "META_ALPHA_EXISTING_EXECUTION_ADMISSION_V1",
+  "status": "EXISTING_EXECUTION_SYNTHETIC_FIXTURES_PASS_REAL_RETURNS_BLOCKED",
+  "source_main_commit": "9c1a4f3bc21ffe22d41c3d400eacb831c03405fb",
+  "source_path": "tw_model_v880/execution.py",
+  "source_git_blob_sha": "1766460362e7294c47a41861a8f1e89818dfd0d9",
+  "local_git_hash_object_matches": true,
+  "dependency_scope": "Exact timestamp and finite functions copied from evidence.py and portfolio.py, not a full repository checkout",
+  "local_package_probe": {
+    "backtrader": false,
+    "vectorbt": false,
+    "backtesting": false,
+    "bt": false,
+    "pandas": true,
+    "numpy": true,
+    "scipy": true,
+    "statsmodels": true,
+    "sklearn": true,
+    "lightgbm": true,
+    "arch": false,
+    "qlib": false
+  },
+  "fixture": {
+    "synthetic": true,
+    "entry_price": 100,
+    "exit_price": 55,
+    "notional_ntd": 1000,
+    "split_ratio": 2,
+    "post_split_dividend_per_share": 1,
+    "buy_fee_rate": 0.00035625,
+    "sell_fee_rate": 0.00035625,
+    "sell_tax_rate": 0.003,
+    "slippage_rate": 0,
+    "minimum_fee_ntd": 0,
+    "expected_net_return": 0.11591058185521397,
+    "observed_net_return": 0.11591058185521397
+  },
+  "tests": {
+    "synthetic_split_dividend_fees_next_open": "PASS",
+    "unknown_actions": "PASS: CORPORATE_ACTION_COVERAGE_UNKNOWN",
+    "unverified_fill": "PASS: SUSPENSION_LIMIT_QUEUE_OR_FILLABILITY_UNVERIFIED",
+    "capacity": "PASS: PARTICIPATION_CAPACITY_EXCEEDED",
+    "unsupported_action": "PASS: RIGHTS_DELISTING_OR_OTHER_ACTION_REQUIRES_EXPLICIT_MODEL"
+  },
+  "limitations": [
+    "Actual local isolated execution of existing net_trade, not GitHub CI or full integration test.",
+    "Synthetic prices and event times only; no real returns, no verified executable fills or historical PIT.",
+    "Existing function models fractional shares, dividend cash, splits and explicit costs; other actions require review.",
+    "No new engine built or dependencies installed. Reuse existing execution while mature third-party engine remains unavailable."
+  ],
+  "actual_net_total_return": null,
+  "actual_oos_return": null,
+  "formal_policy_changed": false,
+  "no_orders": true
+}
