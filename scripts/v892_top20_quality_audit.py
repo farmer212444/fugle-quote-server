@@ -35,7 +35,7 @@ def indexed(rows,kind):
         ret[code]=r
     return ret
 
-def validate(research,audits):
+def validate(research,audits,*,allow_short=False):
     # Reviewed V8.10 patches retain this operating scenario/share/price contract;
     # issuer self-reports disclose their separate financial period explicitly.
     require(research.get("model") in ("V8.8.2","V8.10.0","V8.10.1","V8.10.2","V8.10.3","V8.10.4","V8.10.5","V8.10.6","V8.10.7","V8.10.8"),"MODEL_REQUIRES_NEW_AUDIT")
@@ -43,10 +43,11 @@ def validate(research,audits):
     require(instant.tzinfo is not None,"UNZONED_VINTAGE")
     require(research.get("asof_price_date") and
             research["asof_price_date"]<=instant.date().isoformat(),"PRICE_FROM_FUTURE")
-    rows=research.get("top30_provisional",[])
-    require(len(rows)>=TARGET_COUNT,"TOP20_SOURCE_INCOMPLETE")
+    rows=research.get("top30_provisional")
+    require(isinstance(rows,list) and all(isinstance(r,dict) for r in rows),"TOP20_SOURCE_MALFORMED")
+    require(allow_short or len(rows)>=TARGET_COUNT,"TOP20_SOURCE_INCOMPLETE")
     top=rows[:TARGET_COUNT]
-    require(len({(r["market"],str(r["code"])) for r in top})==TARGET_COUNT,
+    require(len({(r["market"],str(r["code"])) for r in top})==len(top),
             "DUPLICATE_TOP20")
     require(all(r.get("rankable") is True and r.get("base") and
                 r.get("market") in ("TWSE","TPEX") for r in top),
@@ -65,6 +66,20 @@ def validate(research,audits):
     year,q=map(int,match.groups())
     require(year>=2025,"INVALID_QUARTER_YEAR")
     return top,instant,quarter,f"{year-1}-Q{q}",f"{year-1}-Q4",q
+
+def pending_shortlist(research,audits):
+    """Short coverage is not a complete Top20 audit or a certification."""
+    top,_,quarter,_,_,_=validate(research,audits,allow_short=True)
+    require(len(top)<TARGET_COUNT,"TOP20_PENDING_REQUIRES_SHORTLIST")
+    return dict(status="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED",
+                model=research["model"],estimate_vintage=research["estimate_vintage"],
+                asof_price_date=research["asof_price_date"],financial_last_quarter=quarter,
+                top20_count=0,available_candidate_count=len(top),required_candidate_count=TARGET_COUNT,
+                top20_base_rank_unchanged=True,formal_Aplus_from_source=research["formal_Aplus_count"],
+                automatically_certified_Aplus=0,next_quarter_revenue_status="NOT_EVALUATED",
+                issuer_ranked=[],verification_priority=[],governance_watch=research.get("governance_watch",[]),
+                limits=["Insufficient comparable candidates; no Top20 valuation audit performed.",
+                        "No previous rankings reused; no new quality certification."])
 
 def priority(record):
     """Heuristic triage order, explicitly not a performance probability."""
@@ -213,9 +228,12 @@ def render(r):
     out=["# V8.9.2 全市場2027 Base TOP20：EPS／PE／現金流／稀釋逐檔排查","",
          f"更新：{r['estimate_vintage']}；收盤基準 {r['asof_price_date']}；已公告財務期 {r['financial_last_quarter']}。","",
          "**前20為既有Base漲幅排名；研究預檢、不產生正式A+，也不改寫EPS、PE或交易指令。**","",
-         "## 20檔完整風險表","",
+         "## 逐檔風險表","",
          "|原序|股票|Base漲幅|2027 EPS / H1年化EPS|模型PE|H1 OCF(億)|未核CB|EPS、PE各-20%漲幅|優先查核分|治理|",
          "|---:|---|---:|---:|---:|---:|---:|---:|---:|---|"]
+    if r["status"]=="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED":
+        out+=["","**可比較候選不足：%s / %s；本期未完成Top20審查，未核發認證。**"%
+                   (r["available_candidate_count"],r["required_candidate_count"])]
     for s in r["issuer_ranked"]:
         a=s["analysis"]
         ratio=a.get("2027_eps_over_ytd_runrate")
@@ -254,7 +272,7 @@ def main():
     a=parser.parse_args();root=Path(a.data_dir);out=root/"rankings"
     research=load(out/"latest_research.json")
     audits={k:load(out/(FILE_STEMS[k]+".json")) for k in AUDITS}
-    top,instant,q,prev,fy,quarter_num=validate(research,audits)
+    top,instant,q,prev,fy,quarter_num=validate(research,audits,allow_short=True)
     mirrors={};receipts=[]
     for market in ("TWSE","TPEX"):
         for period,kind in ((prev,"income"),(q,"income"),(q,"cashflow"),(fy,"income")):
@@ -266,6 +284,11 @@ def main():
                         "FUTURE_FINANCIAL_CAPTURE")
             receipts.append(receipt)
             mirrors[(market,period,kind)]=rows
+    if len(top)<TARGET_COUNT:
+        report=pending_shortlist(research,audits)
+        report["financial_mirror_receipts"]=receipts
+        publish(out,report)
+        return
     now={(market,code):row for (market,period,kind),listing in mirrors.items()
          if period==q and kind=="income" for code,row in listing.items()}
     prior={(market,code):row for (market,period,kind),listing in mirrors.items()
@@ -276,9 +299,12 @@ def main():
         revenues=dict(status="REVENUE_CHECK_PENDING",note=str(e)[:160],issuer_checks=[])
     report=build(research,audits,mirrors,revenues)
     report["financial_mirror_receipts"]=receipts
+    publish(out,report)
+
+def publish(out,report):
     (out/"v892_top20_quality_audit.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (out/"v892_top20_quality_audit.md").write_text(render(report),encoding="utf-8")
-    print(json.dumps(dict(status=report["status"],top20=20,ranked_review=report["verification_priority"][:5],
+    print(json.dumps(dict(status=report["status"],top20=report["top20_count"],ranked_review=report["verification_priority"][:5],
                           formal_new_Aplus=0),ensure_ascii=False))
 
 if __name__=="__main__":main()
