@@ -48,6 +48,9 @@ def evaluate(doc, asof):
     bars = [eligible[d] for d in dates]
     if (dt.date.fromisoformat(dates[-1])-dt.date.fromisoformat(dates[0])).days > 45:
         return dict(out, status="STALE_OR_SPARSE_HISTORY")
+    if any((dt.date.fromisoformat(b)-dt.date.fromisoformat(a)).days > 7
+           for a,b in zip(dates, dates[1:])):
+        return dict(out, status="LONG_SESSION_GAP_REVIEW_REQUIRED")
     if not all(positive(b.get(k)) for b in bars for k in ("close","volume_shares","turnover_ntd")):
         return dict(out, status="INVALID_PRICE_VOLUME_OR_TURNOVER")
     prior, today = bars[:-1], bars[-1]
@@ -115,6 +118,10 @@ class TestOverlay(unittest.TestCase):
     def test_duplicate_rejected(self):
         doc=self.fixture();doc["sessions"].append(doc["sessions"][0])
         self.assertEqual(evaluate(doc,"2026-09-21")["status"],"DUPLICATE_SESSION")
+    def test_long_gap_not_daily_return(self):
+        doc=self.fixture()
+        doc["sessions"][-1]["date"]="2026-10-02"
+        self.assertEqual(evaluate(doc,"2026-10-02")["status"],"LONG_SESSION_GAP_REVIEW_REQUIRED")
     def test_flat_volume(self):
         doc=self.fixture();doc["sessions"][-1]["volume_shares"]=100
         self.assertEqual(evaluate(doc,"2026-09-21")["status"],"NO_SIGNAL")
