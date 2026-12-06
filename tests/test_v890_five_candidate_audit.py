@@ -114,6 +114,36 @@ class FiveCandidateAuditTests(unittest.TestCase):
         self.assertIn("Q4營收年增",markdown(report))
         self.assertTrue(report["no_formal_Aplus_added"])
 
+    def test_no_legacy_focus_matches_is_explicit_pending_without_stale_values(self):
+        research=dict(model="fixture",estimate_vintage="2026-12-04T14:30:00+08:00",
+            asof_price_date="2026-12-04",financial_last_quarter="2026-Q3",
+            revenue_month="2026-10",formal_Aplus_count=0,
+            top30_provisional=[dict(code="2330",formal_Aplus=False)])
+        with patch("scripts.v890_five_candidate_audit.load",return_value=research), patch(
+             "scripts.v890_five_candidate_audit.index_source",
+             return_value=({},dict(captured_at_utc="2026-12-03T00:00:00Z"))) as source, patch(
+             "scripts.v890_five_candidate_audit.check_post_financial_quarter_revenue") as revenue:
+            report=conduct(Path("fixture"))
+            self.assertEqual(source.call_count,8)
+            revenue.assert_not_called()
+            self.assertEqual(report["status"],"V890_NO_CURRENT_FOCUS_MATCHES_NOT_CERTIFIED")
+            self.assertEqual(report["securities"],[])
+            self.assertEqual(report["issuer_count"],0)
+            self.assertEqual(report["legacy_focus_not_in_current_top30"],list(FOCUS))
+            self.assertTrue(report["no_formal_Aplus_added"])
+            self.assertTrue(report["unchanged_market_ranking"])
+            self.assertFalse(report["publication_PIT_documented"])
+            self.assertIn("未估值",markdown(report))
+            research["top30_provisional"]=[]
+            self.assertEqual(conduct(Path("fixture"))["issuer_count"],0)
+            research["top30_provisional"]=None
+            with self.assertRaisesRegex(ValueError,"MALFORMED_CURRENT_TOP30"):
+                conduct(Path("fixture"))
+            research["top30_provisional"]=[]
+            source.return_value=({},dict(captured_at_utc="2026-12-05T00:00:00Z"))
+            with self.assertRaisesRegex(ValueError,"SOURCE_CAPTURE_AFTER_ESTIMATE"):
+                conduct(Path("fixture"))
+
     def test_total_focus_unique(self):
         self.assertEqual(len(FOCUS),5)
         self.assertEqual(len(set(FOCUS)),5)
