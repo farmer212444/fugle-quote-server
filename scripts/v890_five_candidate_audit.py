@@ -165,7 +165,9 @@ def conduct(root=DATA):
     quarter,prior,prior_fy,quarter_num=period_contract(research)
     next_quarter=f"Q{quarter_num+1}"
     asof=modeltime.astimezone(dt.timezone(dt.timedelta(hours=8))).date()
-    rows=research.get("top30_provisional",[])
+    rows=research.get("top30_provisional")
+    fail(isinstance(rows,list) and all(isinstance(x,dict) and isinstance(x.get("code"),str) and x["code"] for x in rows),
+         "MALFORMED_CURRENT_TOP30")
     fail(all(x.get("formal_Aplus") is False for x in rows if x.get("code") in FOCUS),
          "EXISTING_FORMAL_Aplus_REQUIRES_SEPARATE_REVIEW")
     income={};cashflow={};source_receipts=[]
@@ -189,7 +191,22 @@ def conduct(root=DATA):
         fail(len(matches)<=1,"DUPLICATE_FOCUS_TOP30_"+code)
         if matches:selected.append(matches[0])
         else:missing_focus.append(code)
-    fail(bool(selected),"ALL_LEGACY_FOCUS_NAMES_LEFT_CURRENT_TOP30")
+    if not selected:
+        # A legacy research shortlist may legitimately have no current matches.
+        # Do not bypass source/vintage checks above, or reuse prior valuations.
+        return dict(status="V890_NO_CURRENT_FOCUS_MATCHES_NOT_CERTIFIED",
+            model=research["model"],estimate_vintage=research["estimate_vintage"],
+            asof_price_date=research["asof_price_date"],
+            latest_available_quarter=quarter,next_quarter=next_quarter,
+            issuer_count=0,securities=[],legacy_focus_not_in_current_top30=missing_focus,
+            official_mirror_receipts=source_receipts,
+            next_quarter_revenue_status="NOT_APPLICABLE_NO_FOCUS_MATCHES",
+            publication_PIT_documented=False,
+            legal_issuer_CB_terms_and_sector_PE_verified=False,
+            standard_revenue_growth_is_not_EPS_confirmation=True,
+            no_formal_Aplus_added=True,unchanged_market_ranking=True,
+            assumptions="No current legacy focus matches; no valuations computed",
+            notes=["Empty intersection is not evidence of market readiness or a quality PASS."])
     revenue_watch=check_post_financial_quarter_revenue(root,research,now_map,prior_map,selected,
         on_late_capture="pending")
     index={x["code"]:x for x in revenue_watch.get("issuer_checks",[])}
@@ -294,6 +311,8 @@ def markdown(report):
                      f"{r['base_2027_upside_pct']:+.1f}%|"
                      f"{r['valuation_stress']['double20']['upside_pct']:+.1f}%|{sales}")
         lines[-1]+=f"|{r['observed_ytd_ocf_ntd_100m']:+.2f}|{sum(not x['legal_price_and_outstanding_verified'] for x in r['CB_bond_issues'])}|"
+    if report["status"]=="V890_NO_CURRENT_FOCUS_MATCHES_NOT_CERTIFIED":
+        lines+=["","本期無原五檔名單交集，未估值、未核發認證。"]
     lines+=["","## 逐股待處理",""]
     for r in report["securities"]:
         lines.append(f"### {r['code']} {r['name']}")
