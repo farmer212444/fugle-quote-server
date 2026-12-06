@@ -1,0 +1,32 @@
+name: Current quarter valuation rollover probe
+on:
+  pull_request:
+    paths:
+      - 'scripts/current_bulk_rollover_probe.py'
+      - '.github/workflows/tw_current_bulk_rollover_probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-model.txt
+      - name: Compare same checkout before and after official income refresh
+        run: python scripts/current_bulk_rollover_probe.py --out /tmp/rollover-probe --disposable-checkout
+      - name: Confirm source snapshot restored
+        if: always()
+        run: git diff --exit-code -- tw-market-data/evidence/v880/snapshot.json.gz tw-market-data/evidence/v880/manifest.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: current-bulk-rollover-comparison
+          path: /tmp/rollover-probe/
+          retention-days: 14

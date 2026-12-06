@@ -9,6 +9,7 @@ import datetime as dt
 import hashlib
 import json
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -35,11 +36,27 @@ def unique(items,code,kind):
     fail(len(rows)==1,"MISSING_OR_DUPLICATE_"+kind+"_"+code)
     return rows[0]
 
+def period_contract(research):
+    """Select matching YTD mirrors; explicitly reviewed 2026 Q2/Q3 only."""
+    quarter=research.get("financial_last_quarter")
+    fail(quarter in ("2026-Q2","2026-Q3"),
+         "PERIOD_ROLLOVER_REQUIRES_NEW_FIVE_CANDIDATE_AUDIT")
+    year,q=map(int,re.fullmatch(r"(20\d{2})-Q([1-4])",quarter).groups())
+    month=research.get("revenue_month")
+    fail(isinstance(month,str) and re.fullmatch(r"20\d{2}-(0[1-9]|1[0-2])",month),
+         "INVALID_REVENUE_MONTH")
+    instant=dt.datetime.fromisoformat(research["estimate_vintage"])
+    fail(instant.tzinfo is not None,"MODEL_CREATION_TIMESTAMP_UNZONED")
+    asof=instant.astimezone(dt.timezone(dt.timedelta(hours=8))).date()
+    fail(f"{year:04d}-{q*3:02d}"<=month<=asof.strftime("%Y-%m"),
+         "REVENUE_MONTH_OUTSIDE_REVIEWED_VINTAGE")
+    return quarter,f"{year-1}-Q{q}",f"{year-1}-Q4",q
+
+
 def validate_vintage(research,documents):
     fail(bool(research.get("estimate_vintage")) and bool(research.get("asof_price_date")),
          "RESEARCH_VINTAGE_MISSING")
-    fail(research.get("financial_last_quarter")=="2026-Q2","PERIOD_ROLLOVER_REQUIRES_NEW_FIVE_CANDIDATE_AUDIT")
-    fail(research.get("revenue_month")=="2026-09","REVENUE_MONTH_NOT_YET_SUPPORTED")
+    period_contract(research)
     instant=dt.datetime.fromisoformat(research["estimate_vintage"])
     fail(instant.tzinfo is not None,"MODEL_CREATION_TIMESTAMP_UNZONED")
     for label,document in documents.items():
@@ -116,7 +133,7 @@ def equity_watch(review,issuer,forecast_eps,forecast_target,price,asof):
           modeled_current_share_denominator_already_adjusted=False,
           scenarios=scenarios,formal_certified=False)
 
-def flags_and_next(code,analysis,share,cash,sales):
+def flags_and_next(code,analysis,share,cash,sales,next_quarter="Q3"):
     flags=list(analysis.get("flags",[]))
     ocf=cash.get("cash",{}).get("ocf_k")
     if ocf is not None and ocf<0:
@@ -132,7 +149,7 @@ def flags_and_next(code,analysis,share,cash,sales):
         if put and put<="20261231" and put>="20261020":
             flags.append("CB_PUT_REDEMPTION_WINDOW_WITHIN_2026")
     if sales and sales.get("growth_decelerated_over_20pp"):
-        flags.append("Q3_REVENUE_YOY_GROWTH_DECELERATED_OVER_20PP")
+        flags.append(next_quarter+"_REVENUE_YOY_GROWTH_DECELERATED_OVER_20PP")
     if code=="8390":flags.extend(["AUDITOR_SCOPE_MATERIALITY_OPEN","CASH_EQUITY_RAISE_STATUS_UNVERIFIED"])
     if code=="5388":flags.append("GROSS_MARGIN_RECOVERY_CAUSAL_DRIVER_UNVERIFIED")
     return list(dict.fromkeys(flags))
@@ -145,13 +162,17 @@ def conduct(root=DATA):
         "shares":load(root/"rankings/latest_share_audit.json"),
         "risk":load(root/"rankings/latest_risk_overlay.json")}
     modeltime=validate_vintage(research,sources)
+    quarter,prior,prior_fy,quarter_num=period_contract(research)
+    next_quarter=f"Q{quarter_num+1}"
     asof=modeltime.astimezone(dt.timezone(dt.timedelta(hours=8))).date()
-    rows=research.get("top30_provisional",[])
+    rows=research.get("top30_provisional")
+    fail(isinstance(rows,list) and all(isinstance(x,dict) and isinstance(x.get("code"),str) and x["code"] for x in rows),
+         "MALFORMED_CURRENT_TOP30")
     fail(all(x.get("formal_Aplus") is False for x in rows if x.get("code") in FOCUS),
          "EXISTING_FORMAL_Aplus_REQUIRES_SEPARATE_REVIEW")
     income={};cashflow={};source_receipts=[]
     for market in ("TWSE","TPEX"):
-        for q,k in (("2025-Q2","income"),("2025-Q4","income"),("2026-Q2","income"),("2026-Q2","cashflow")):
+        for q,k in ((prior,"income"),(prior_fy,"income"),(quarter,"income"),(quarter,"cashflow")):
             mapping,receipt=index_source(root,q,market,k)
             income[(market,q,k)]=mapping
             cap=receipt.get("captured_at_utc")
@@ -162,16 +183,32 @@ def conduct(root=DATA):
             source_receipts.append(receipt)
     now_map={}; prior_map={}
     for market in ("TWSE","TPEX"):
-        for code,item in income[(market,"2026-Q2","income")].items():now_map[(market,code)]=item
-        for code,item in income[(market,"2025-Q2","income")].items():prior_map[(market,code)]=item
+        for code,item in income[(market,quarter,"income")].items():now_map[(market,code)]=item
+        for code,item in income[(market,prior,"income")].items():prior_map[(market,code)]=item
     selected=[];missing_focus=[]
     for code in FOCUS:
         matches=[x for x in rows if x.get("code")==code]
         fail(len(matches)<=1,"DUPLICATE_FOCUS_TOP30_"+code)
         if matches:selected.append(matches[0])
         else:missing_focus.append(code)
-    fail(bool(selected),"ALL_LEGACY_FOCUS_NAMES_LEFT_CURRENT_TOP30")
-    revenue_watch=check_post_financial_quarter_revenue(root,research,now_map,prior_map,selected)
+    if not selected:
+        # A legacy research shortlist may legitimately have no current matches.
+        # Do not bypass source/vintage checks above, or reuse prior valuations.
+        return dict(status="V890_NO_CURRENT_FOCUS_MATCHES_NOT_CERTIFIED",
+            model=research["model"],estimate_vintage=research["estimate_vintage"],
+            asof_price_date=research["asof_price_date"],
+            latest_available_quarter=quarter,next_quarter=next_quarter,
+            issuer_count=0,securities=[],legacy_focus_not_in_current_top30=missing_focus,
+            official_mirror_receipts=source_receipts,
+            next_quarter_revenue_status="NOT_APPLICABLE_NO_FOCUS_MATCHES",
+            publication_PIT_documented=False,
+            legal_issuer_CB_terms_and_sector_PE_verified=False,
+            standard_revenue_growth_is_not_EPS_confirmation=True,
+            no_formal_Aplus_added=True,unchanged_market_ranking=True,
+            assumptions="No current legacy focus matches; no valuations computed",
+            notes=["Empty intersection is not evidence of market readiness or a quality PASS."])
+    revenue_watch=check_post_financial_quarter_revenue(root,research,now_map,prior_map,selected,
+        on_late_capture="pending")
     index={x["code"]:x for x in revenue_watch.get("issuer_checks",[])}
     issuer_review=load(root/"evidence/v880/issuer_reviews/top3_20261020.json")
     review_date=dt.date.fromisoformat(issuer_review["review_date"])
@@ -183,11 +220,11 @@ def conduct(root=DATA):
         shares=audit["shares"]["share_bridge"]
         cap=dict(unverified_bond_terms=[b for b in shares["bonds"] if not b.get("current_terms_verified")])
         financial=analyze(row,
-            income[(market,"2025-Q2","income")].get(code),
-            income[(market,"2026-Q2","income")].get(code),
-            income[(market,"2026-Q2","cashflow")].get(code),
-            income[(market,"2025-Q4","income")].get(code),
-            cap,2)
+            income[(market,prior,"income")].get(code),
+            income[(market,quarter,"income")].get(code),
+            income[(market,quarter,"cashflow")].get(code),
+            income[(market,prior_fy,"income")].get(code),
+            cap,quarter_num)
         fail(financial.get("formal_Aplus") is False and financial.get("status")=="EVIDENCE_TRIAGE_ONLY_NOT_CERTIFIED",
              "FINANCIAL_TRIAGE_NOT_COMPLETE_"+code)
         prior_base=row["base"]
@@ -198,7 +235,12 @@ def conduct(root=DATA):
         fail(abs(eps*pe-modeled_target)<.04,"FORWARD_EPS_PE_BRIDGE_MISMATCH_"+code)
         stressed=scenario_stress(eps,pe,px,shares,not bool(shares["unresolved_terms"]))
         rev=index.get(code)
-        fx=flags_and_next(code,financial,audit["shares"],audit["cash"],rev)
+        if rev is not None:
+            rev=dict(rev)
+            rev["current_financial_ytd_yoy_pct"]=rev.get("current_financial_H1_yoy_pct")
+            if quarter_num!=2:
+                rev.pop("current_financial_H1_yoy_pct",None)
+        fx=flags_and_next(code,financial,audit["shares"],audit["cash"],rev,next_quarter)
         record=dict(code=code,name=row["name"],market=market,
           base_close=px,price_date=research["asof_price_date"],research_rank_within_all_786=row.get("market_research_rank"),
           base_2027_eps=round(eps,3),base_2027_pe=round(pe,2),
@@ -206,11 +248,12 @@ def conduct(root=DATA):
           base_2027_upside_pct=round(100*(modeled_target/px-1),2),
           valuation_stress=stressed,
           observed_2025FY_eps=financial["prior_fy_basic_eps"],
-          observed_H1_eps=financial["latest_ytd_basic_eps"],
-          observed_H1_ocf_ntd_100m=round(financial["operating_cashflow_ytd_k"]/100000,3),
-          observed_H1_gm_pct=financial["gross_margin_latest_pct"],
-          q3_revenue_yoy=rev,
-          cashflow_H1=audit["cash"].get("cash"),
+          observed_financial_period=quarter,
+          observed_ytd_eps=financial["latest_ytd_basic_eps"],
+          observed_ytd_ocf_ntd_100m=round(financial["operating_cashflow_ytd_k"]/100000,3),
+          observed_ytd_gm_pct=financial["gross_margin_latest_pct"],
+          next_quarter_revenue_yoy=rev,
+          cash_audit_observation=audit["cash"].get("cash"),
           cb_current_legal_terms_verified=(len(shares["unresolved_terms"])==0 and
             shares.get("fully_diluted_shares_certified") is True),
           existing_model_cb_shares_count=round(shares["cb_additional_shares"]),
@@ -221,10 +264,16 @@ def conduct(root=DATA):
           remaining_unverified_gates=list(audit["shares"]["certification"]["gates_pending"]),
           flags=fx,
           forward_peer_PE_verified=False,
-          actual_Q3_gm_and_eps_verified=False,
+          actual_next_quarter_gm_and_eps_verified=False,
           issuer_specific_original_notes_and_PIT_verified=False,
           internal_Aplus_upgrade=False,
           proof_status="RESEARCH_ONLY_NOT_A_FORMAL_Aplus")
+        if quarter_num==2:
+            record.update(observed_H1_eps=record["observed_ytd_eps"],
+                observed_H1_ocf_ntd_100m=record["observed_ytd_ocf_ntd_100m"],
+                observed_H1_gm_pct=record["observed_ytd_gm_pct"],
+                q3_revenue_yoy=rev,cashflow_H1=record["cash_audit_observation"],
+                actual_Q3_gm_and_eps_verified=False)
         if code=="8390":record["equity_raise_sensitivity"]=equity_watch(
             issuer_review,shares,eps,modeled_target,px,asof)
         result.append(record)
@@ -233,7 +282,8 @@ def conduct(root=DATA):
                         "V890_CURRENT_TOP30_SUBSET_AUDIT_NOT_CERTIFIED"),
         model=research["model"],estimate_vintage=research["estimate_vintage"],
         asof_price_date=research["asof_price_date"],
-        latest_available_quarter=research["financial_last_quarter"],
+        latest_available_quarter=quarter,
+        next_quarter=next_quarter,
         issuer_count=len(result),securities=result,
         legacy_focus_not_in_current_top30=missing_focus,
         official_mirror_receipts=source_receipts,
@@ -251,16 +301,18 @@ def markdown(report):
     lines=["# V8.9.0 五檔候選：EPS、現金流、CB與估值壓測","",
       f"資料版本：{report['estimate_vintage']}；價格日：{report['asof_price_date']}。",
       "**研究排查，不修改Top20，不產生正式A+、不視作買進訊號。**","",
-      "|股票|2027 Base價|Base漲幅|EPS/PE各-20%|Q3營收年增|H1 OCF(億)|未確認CB|",
+      f"|股票|2027 Base價|Base漲幅|EPS/PE各-20%|{report['next_quarter']}營收年增|{report['latest_available_quarter']}累計OCF(億)|未確認CB|",
       "|---|---:|---:|---:|---:|---:|---:|"]
     for r in report["securities"]:
-        rev=r["q3_revenue_yoy"] or {}
+        rev=r["next_quarter_revenue_yoy"] or {}
         yoy=rev.get("next_quarter_revenue_yoy_pct")
         sales=f"{yoy:.1f}%" if yoy is not None else "待核"
         lines.append(f"|{r['code']} {r['name']}|{r['base_2027_target_price']:.2f}|"
                      f"{r['base_2027_upside_pct']:+.1f}%|"
                      f"{r['valuation_stress']['double20']['upside_pct']:+.1f}%|{sales}")
-        lines[-1]+=f"|{r['observed_H1_ocf_ntd_100m']:+.2f}|{sum(not x['legal_price_and_outstanding_verified'] for x in r['CB_bond_issues'])}|"
+        lines[-1]+=f"|{r['observed_ytd_ocf_ntd_100m']:+.2f}|{sum(not x['legal_price_and_outstanding_verified'] for x in r['CB_bond_issues'])}|"
+    if report["status"]=="V890_NO_CURRENT_FOCUS_MATCHES_NOT_CERTIFIED":
+        lines+=["","本期無原五檔名單交集，未估值、未核發認證。"]
     lines+=["","## 逐股待處理",""]
     for r in report["securities"]:
         lines.append(f"### {r['code']} {r['name']}")
@@ -289,8 +341,8 @@ def main():
     (dest/"v890_five_candidate_audit.md").write_text(markdown(report)+"\n",encoding="utf-8")
     print(json.dumps({"status":report["status"],
        "issuers":[{"code":r["code"],"double20_upside_pct":r["valuation_stress"]["double20"]["upside_pct"],
-         "ocf_100m":r["observed_H1_ocf_ntd_100m"],
-         "q3_sales_yoy":(r["q3_revenue_yoy"] or {}).get("next_quarter_revenue_yoy_pct")}
+         "ocf_100m":r["observed_ytd_ocf_ntd_100m"],
+         "next_quarter_sales_yoy":(r["next_quarter_revenue_yoy"] or {}).get("next_quarter_revenue_yoy_pct")}
                 for r in report["securities"]],"new_Aplus":0},ensure_ascii=False))
 
 if __name__=="__main__":
