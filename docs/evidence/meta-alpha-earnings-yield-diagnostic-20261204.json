@@ -1,0 +1,300 @@
+{
+  "schema": "MATURE_EARNINGS_YIELD_RESEARCH_DIAGNOSTIC_V1",
+  "status": "ACTUAL_ARCHIVE_SCREEN_COMPUTED_NOT_PIT_CERTIFIED_NOT_BACKTEST",
+  "source_main_commit": "9c1a4f3bc21ffe22d41c3d400eacb831c03405fb",
+  "price_date": "2026-12-03",
+  "inputs": [
+    {
+      "path": "tw-market-data/fundamentals/2025-Q3/TWSE_income.json",
+      "git_blob_sha": "3d0c94824424ced926fec0ffbd567ba3b76fa7e9",
+      "rows": 1080,
+      "capture_utc": "2026-10-17T21:16:10.669469+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2025-Q3/TPEX_income.json",
+      "git_blob_sha": "d177273463f9cac9c1c4878d76e1bf27d69744a3",
+      "rows": 887,
+      "capture_utc": "2026-10-17T21:16:18.406256+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2025-Q4/TWSE_income.json",
+      "git_blob_sha": "5a5ec86741d75800b911f889c48d896d59e83eae",
+      "rows": 1085,
+      "capture_utc": "2026-10-17T15:38:25.526540+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2025-Q4/TPEX_income.json",
+      "git_blob_sha": "4cb2ef8639c386326aa2eba6d747e095ea64e624",
+      "rows": 892,
+      "capture_utc": "2026-10-17T15:38:46.399184+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2026-Q3/TWSE_income.json",
+      "git_blob_sha": "ef759f12525b002e25406d108ef3c734556d1f9b",
+      "rows": 1020,
+      "capture_utc": "2026-11-15T18:02:17.042474+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2026-Q3/TPEX_income.json",
+      "git_blob_sha": "d7d6b55d4704c56343d069e4f96b856fb91cdbc9",
+      "rows": 848,
+      "capture_utc": "2026-11-15T18:02:23.593818+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/prices/2026-12-03.json",
+      "git_blob_sha": "b33dc40bb0da8d408aca4bee9676f017d3143103",
+      "rows": 1996,
+      "capture_utc": null,
+      "issuer_pit_verified": null
+    }
+  ],
+  "method": "Classic earnings-to-price value screen. Approximate TTM EPS = 2025 FY basic EPS - 2025 Q3 cumulative basic EPS + 2026 Q3 cumulative basic EPS; E/P = approximate TTM EPS / 2026-12-03 close. Sort descending positive E/P. No optimization, forecasts or analyst estimates.",
+  "universe_quote_rows": 1996,
+  "matched_finite_inputs": 1819,
+  "positive_eps_candidates": 1429,
+  "exclusions": {
+    "missing_financial_period": 147,
+    "missing_or_nonpositive_price": 30,
+    "missing_eps": 0,
+    "nonpositive_approx_eps": 390
+  },
+  "top20_diagnostic": [
+    {
+      "market": "TWSE",
+      "code": "2911",
+      "name": "麗嬰房",
+      "price": 5,
+      "eps_2025_q3_ytd": -3.49,
+      "eps_2025_fy": 2.15,
+      "eps_2026_q3_ytd": -1.06,
+      "approx_ttm_eps": 4.58,
+      "earnings_yield_pct": 91.6
+    },
+    {
+      "market": "TWSE",
+      "code": "2102",
+      "name": "泰豐",
+      "price": 13.7,
+      "eps_2025_q3_ytd": -2.22,
+      "eps_2025_fy": 6.28,
+      "eps_2026_q3_ytd": -0.04,
+      "approx_ttm_eps": 8.46,
+      "earnings_yield_pct": 61.751825
+    },
+    {
+      "market": "TWSE",
+      "code": "1456",
+      "name": "怡華",
+      "price": 14.05,
+      "eps_2025_q3_ytd": -0.9,
+      "eps_2025_fy": 3.41,
+      "eps_2026_q3_ytd": 3.17,
+      "approx_ttm_eps": 7.48,
+      "earnings_yield_pct": 53.238434
+    },
+    {
+      "market": "TWSE",
+      "code": "2442",
+      "name": "新美齊",
+      "price": 11.3,
+      "eps_2025_q3_ytd": 0.65,
+      "eps_2025_fy": 5.24,
+      "eps_2026_q3_ytd": 1.1,
+      "approx_ttm_eps": 5.69,
+      "earnings_yield_pct": 50.353982
+    },
+    {
+      "market": "TWSE",
+      "code": "3049",
+      "name": "精金",
+      "price": 10.8,
+      "eps_2025_q3_ytd": -0.66,
+      "eps_2025_fy": -0.64,
+      "eps_2026_q3_ytd": 5.26,
+      "approx_ttm_eps": 5.28,
+      "earnings_yield_pct": 48.888889
+    },
+    {
+      "market": "TWSE",
+      "code": "2491",
+      "name": "吉祥全",
+      "price": 30.15,
+      "eps_2025_q3_ytd": 0.49,
+      "eps_2025_fy": 1.43,
+      "eps_2026_q3_ytd": 13.32,
+      "approx_ttm_eps": 14.26,
+      "earnings_yield_pct": 47.296849
+    },
+    {
+      "market": "TPEX",
+      "code": "5864",
+      "name": "致和證",
+      "price": 24.45,
+      "eps_2025_q3_ytd": 1.17,
+      "eps_2025_fy": 2.56,
+      "eps_2026_q3_ytd": 9.95,
+      "approx_ttm_eps": 11.34,
+      "earnings_yield_pct": 46.380368
+    },
+    {
+      "market": "TPEX",
+      "code": "5529",
+      "name": "鉅陞",
+      "price": 18.25,
+      "eps_2025_q3_ytd": -0.73,
+      "eps_2025_fy": 2.01,
+      "eps_2026_q3_ytd": 5.45,
+      "approx_ttm_eps": 8.19,
+      "earnings_yield_pct": 44.876712
+    },
+    {
+      "market": "TWSE",
+      "code": "4967",
+      "name": "十銓",
+      "price": 239,
+      "eps_2025_q3_ytd": 3.47,
+      "eps_2025_fy": 13.06,
+      "eps_2026_q3_ytd": 90.95,
+      "approx_ttm_eps": 100.54,
+      "earnings_yield_pct": 42.066946
+    },
+    {
+      "market": "TPEX",
+      "code": "4116",
+      "name": "明基醫",
+      "price": 40.6,
+      "eps_2025_q3_ytd": 1.34,
+      "eps_2025_fy": 1.75,
+      "eps_2026_q3_ytd": 16.65,
+      "approx_ttm_eps": 17.06,
+      "earnings_yield_pct": 42.019704
+    },
+    {
+      "market": "TPEX",
+      "code": "3260",
+      "name": "威剛",
+      "price": 282,
+      "eps_2025_q3_ytd": 10.08,
+      "eps_2025_fy": 23.18,
+      "eps_2026_q3_ytd": 101.47,
+      "approx_ttm_eps": 114.57,
+      "earnings_yield_pct": 40.62766
+    },
+    {
+      "market": "TWSE",
+      "code": "3708",
+      "name": "上緯投控",
+      "price": 89.8,
+      "eps_2025_q3_ytd": 0.53,
+      "eps_2025_fy": 35.57,
+      "eps_2026_q3_ytd": -0.91,
+      "approx_ttm_eps": 34.13,
+      "earnings_yield_pct": 38.006682
+    },
+    {
+      "market": "TPEX",
+      "code": "5386",
+      "name": "青雲",
+      "price": 146,
+      "eps_2025_q3_ytd": 3.03,
+      "eps_2025_fy": 8.61,
+      "eps_2026_q3_ytd": 49.19,
+      "approx_ttm_eps": 54.77,
+      "earnings_yield_pct": 37.513699
+    },
+    {
+      "market": "TPEX",
+      "code": "6016",
+      "name": "康和證",
+      "price": 17.6,
+      "eps_2025_q3_ytd": 1.11,
+      "eps_2025_fy": 1.98,
+      "eps_2026_q3_ytd": 5.33,
+      "approx_ttm_eps": 6.2,
+      "earnings_yield_pct": 35.227273
+    },
+    {
+      "market": "TWSE",
+      "code": "8271",
+      "name": "宇瞻",
+      "price": 154,
+      "eps_2025_q3_ytd": 3.45,
+      "eps_2025_fy": 6.7,
+      "eps_2026_q3_ytd": 50.83,
+      "approx_ttm_eps": 54.08,
+      "earnings_yield_pct": 35.116883
+    },
+    {
+      "market": "TWSE",
+      "code": "1432",
+      "name": "大魯閣",
+      "price": 13.85,
+      "eps_2025_q3_ytd": -0.36,
+      "eps_2025_fy": 6.03,
+      "eps_2026_q3_ytd": -1.53,
+      "approx_ttm_eps": 4.86,
+      "earnings_yield_pct": 35.090253
+    },
+    {
+      "market": "TWSE",
+      "code": "9946",
+      "name": "三發地產",
+      "price": 13.45,
+      "eps_2025_q3_ytd": -0.32,
+      "eps_2025_fy": 1.52,
+      "eps_2026_q3_ytd": 2.86,
+      "approx_ttm_eps": 4.7,
+      "earnings_yield_pct": 34.944238
+    },
+    {
+      "market": "TPEX",
+      "code": "6265",
+      "name": "方土昶",
+      "price": 32.05,
+      "eps_2025_q3_ytd": -0.24,
+      "eps_2025_fy": 0.68,
+      "eps_2026_q3_ytd": 9.78,
+      "approx_ttm_eps": 10.7,
+      "earnings_yield_pct": 33.385335
+    },
+    {
+      "market": "TPEX",
+      "code": "6015",
+      "name": "宏遠證",
+      "price": 14.1,
+      "eps_2025_q3_ytd": 0.26,
+      "eps_2025_fy": 0.76,
+      "eps_2026_q3_ytd": 4.13,
+      "approx_ttm_eps": 4.63,
+      "earnings_yield_pct": 32.836879
+    },
+    {
+      "market": "TWSE",
+      "code": "2816",
+      "name": "旺旺保",
+      "price": 37.15,
+      "eps_2025_q3_ytd": 2.67,
+      "eps_2025_fy": 4.66,
+      "eps_2026_q3_ytd": 10.12,
+      "approx_ttm_eps": 12.11,
+      "earnings_yield_pct": 32.597577
+    }
+  ],
+  "historical_PIT_verified": false,
+  "company_action_and_weighted_share_denominator_reviewed": false,
+  "limitations": [
+    "Input files are normalized archive snapshots; underlying raw bytes and filing revisions not independently verified.",
+    "Cumulative EPS subtraction is an approximation; changes in weighted average shares, retrospective restatements, splits and capital reductions can invalidate it.",
+    "No liquidity, instrument eligibility, corporate action, execution or nonrecurring earnings review. This is a diagnostic cross-section, not an investable portfolio or a certified ranking.",
+    "No realized returns or OOS claims."
+  ],
+  "actual_net_total_return": null,
+  "formal_Aplus_created": 0,
+  "no_orders": true
+}
