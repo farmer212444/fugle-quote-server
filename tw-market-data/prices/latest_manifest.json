@@ -4,16 +4,16 @@
   "TPEX_rows": 898,
   "total": 1997,
   "path": "tw-market-data/prices/2026-12-09.json",
-  "normalized_sha256": "0455487e6e50920b67fac250b2278cc95d69f667b18eb761888e45c4df5064fc",
+  "normalized_sha256": "1f22e09a262c5cbb881c7c90310b1680f97085ce55f17c3cbaf02150c9670f56",
   "raw_source_sha256": {
-    "TWSE": "eb63b482fa0169041881a9f62edf5e57d569c6fd41711ceb9cc60feddf0abde2",
+    "TWSE": "26187457ef937284e637d2446c5efe38bd5e7cbf87db1630302e969ee587a0f2",
     "TPEX": "78bf20f409efb675cb8610663353eda0237d3436be727c02ccbf2f24eab6c9d2"
   },
   "sources": {
-    "TWSE": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261209&type=ALLBUT0999&response=json",
+    "TWSE": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
     "TPEX": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
   },
-  "original_receipt_path": "originals/2026-12-09/ae45a1cea2c7f36b8379.json",
+  "original_receipt_path": "originals/2026-12-09/bd539f1180d84a17d0ff.json",
   "unadjusted_quotes": true,
   "security_master_verified": false,
   "note": "Latest daily unadjusted close; not adjusted for cash dividends, splits or corporate actions."
