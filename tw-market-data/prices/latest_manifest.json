@@ -6,14 +6,14 @@
   "path": "tw-market-data/prices/2026-12-11.json",
   "normalized_sha256": "b1bd92bb62fba3bf799ea9876ea0be6023518ce10e54ac8d45eded38a02c10ee",
   "raw_source_sha256": {
-    "TWSE": "8479fd7ba66cd08a248271f9db2f38a82ba82471a496181d040c5bdf7c205e08",
+    "TWSE": "2d4c82deccdc7c112f0ba36a9c0f04cfd16c404d52b3ba4316e4f0fd28e25ef6",
     "TPEX": "38c479bbee77fca30618d719c519add53345892f9ca8b4f2ea99cebcd0743255"
   },
   "sources": {
-    "TWSE": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261211&type=ALLBUT0999&response=json",
+    "TWSE": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
     "TPEX": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
   },
-  "original_receipt_path": "originals/2026-12-11/6e72633599d7a6798774.json",
+  "original_receipt_path": "originals/2026-12-11/8cdd15ed54aec8756c9b.json",
   "unadjusted_quotes": true,
   "security_master_verified": false,
   "note": "Latest daily unadjusted close; not adjusted for cash dividends, splits or corporate actions."
