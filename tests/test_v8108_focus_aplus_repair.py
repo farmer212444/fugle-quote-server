@@ -147,6 +147,48 @@ class CertificationFocusTests(unittest.TestCase):
             self.assertFalse(eight["review_completed"])
             self.assertFalse(report["review_pack_not_written"] is False)
 
+    def rollover_fixture(self,root):
+        fixture(root)
+        put(root/"rankings/v886_9802_early_q3.json",
+            dict(status="QUARTER_ALREADY_IN_MAIN_MODEL",code="9802",certified_Aplus=False,
+                 estimate_vintage=STAMP,asof_price_date=DATE,financial_last_quarter="2026-Q3"))
+        path=root/"rankings/v891_6206_gate_triage.json"
+        t=json.loads(path.read_text())
+        t.update(status="INDEPENDENT_6206_VALUATION_PENDING",formal_Aplus=False,
+                 newly_certified_gates=0,independent_2027_base_price=None,
+                 source_valuation_status="6206_EVIDENCE_OR_VINTAGE_PENDING",
+                 pending_reason="6206_NOT_IN_EVIDENCE_FOCUS; ValueError:REVENUE_MONTH_NOT_2026_09")
+        put(path,t)
+
+    def test_superseded_q3_does_not_reuse_stale_margin_hurdle(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);self.rollover_fixture(root)
+            result=publish(root)
+            self.assertEqual(result["status"],"PENDING_HISTORICAL_SCENARIO_ROLLOVER")
+            self.assertIsNone(result["second_focus"])
+            self.assertEqual(result["formal_pass_added"],0)
+            self.assertEqual(result["review_starter"]["originals_sha256_checked"],1)
+            self.assertIn("待更新",markdown(result))
+            p=root/"rankings/latest_aplus_decision_lanes.json"
+            d=json.loads(p.read_text());d["issuers"]=[];put(p,d)
+            result=publish(root)
+            self.assertIsNone(result["review_starter"]["originals_sha256_checked"])
+            self.assertIsNone(result["review_starter"]["gate_review_starter"])
+            self.assertEqual(result["formal_Aplus_certificates_issued_by_this_report"],0)
+
+    def test_rollover_still_rejects_bad_vintage_and_unknown_pending_reason(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);self.rollover_fixture(root)
+            p=root/"rankings/v886_9802_early_q3.json"
+            d=json.loads(p.read_text());d["estimate_vintage"]="OLD";put(p,d)
+            with self.assertRaisesRegex(ValueError,"INPUT_ESTIMATE_VINTAGE_MISMATCH"):
+                build(root)
+            self.rollover_fixture(root)
+            p=root/"rankings/v891_6206_gate_triage.json"
+            d=json.loads(p.read_text());d["pending_reason"]="ValueError:BAD_HASH";put(p,d)
+            with self.assertRaisesRegex(ValueError,"INVALID_FLYTECH_ROLLOVER_PENDING"):
+                build(root)
+
     def test_tampering_original_pdf_is_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);rel,_=fixture(root)
