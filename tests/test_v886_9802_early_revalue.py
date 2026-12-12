@@ -86,6 +86,11 @@ class EarlyQ3Tests(unittest.TestCase):
         result=revalue(research,full,{}, {})
         self.assertEqual(result["status"],"QUARTER_ALREADY_IN_MAIN_MODEL")
         self.assertFalse(result["certified_Aplus"])
+        self.assertEqual(result["estimate_vintage"],research["estimate_vintage"])
+        self.assertEqual(result["asof_price_date"],research["asof_price_date"])
+        self.assertEqual(result["financial_last_quarter"],"2026-Q3")
+        with self.assertRaisesRegex(ValueError,"INVALID_EARLY_Q3_ROLLOVER_PERIOD"):
+            revalue(research,dict(full,financial_last_quarter="2026-Q1"),{}, {})
 
     def test_wrong_quarter_receipt_fails_closed(self):
         research=dict(model="V8.8.2",estimate_vintage="2026-10-19T18:00:00+08:00",
