@@ -217,13 +217,56 @@ def build(root):
     cogs,h6=load(root,"evidence/v880/factory_ramp/9802_disclosed_cogs.json")
     vintage=official.get("estimate_vintage")
     date=official.get("asof_price_date")
-    require(all(x==vintage for x in (
+    require(bool(vintage) and all(x==vintage for x in (
         triage.get("estimate_vintage"),footwear.get("estimate_vintage"),
         early.get("estimate_vintage"))),"INPUT_ESTIMATE_VINTAGE_MISMATCH")
     require(all(x==date for x in (triage.get("price_date"),
                                  footwear.get("asof_price_date"))),
             "INPUT_REFERENCE_PRICE_DATE_MISMATCH")
     rows={x["code"]:x for x in official["issuers"] if x.get("code") in ("6206","9802")}
+    # A superseded press-release scenario is not a current forecast. Keep
+    # the official lane ledger authoritative and never replay the old hurdle.
+    if early.get("status")=="QUARTER_ALREADY_IN_MAIN_MODEL":
+        from tw_model_v880.math import quarter_key
+        require(early.get("code")=="9802" and early.get("certified_Aplus") is False
+                and early.get("asof_price_date")==date
+                and quarter_key(early["financial_last_quarter"])>=(2026,3),
+                "INVALID_9802_SUPERSESSION")
+        require(len([x for x in official["issuers"] if x.get("code") in ("6206","9802")])==len(rows),
+                "DUPLICATE_FOCUS_COMPANY")
+        pending_flytech=triage.get("status")=="INDEPENDENT_6206_VALUATION_PENDING"
+        if pending_flytech:
+            require(triage.get("issuer")=="6206" and triage.get("formal_Aplus") is False
+                    and triage.get("newly_certified_gates")==0
+                    and triage.get("independent_2027_base_price") is None
+                    and triage.get("source_valuation_status")=="6206_EVIDENCE_OR_VINTAGE_PENDING"
+                    and triage.get("pending_reason") in (
+                        "ValueError:REVENUE_MONTH_NOT_2026_09",
+                        "6206_NOT_IN_EVIDENCE_FOCUS; ValueError:REVENUE_MONTH_NOT_2026_09",
+                        "ValueError:Q3_FINANCIAL_MODEL_ROLLOVER_REQUIRES_NEW_ASSUMPTIONS",
+                        "6206_NOT_IN_EVIDENCE_FOCUS; ValueError:Q3_FINANCIAL_MODEL_ROLLOVER_REQUIRES_NEW_ASSUMPTIONS"),
+                    "INVALID_FLYTECH_ROLLOVER_PENDING")
+        else:
+            require("6206" in rows,"MISSING_FOCUS_COMPANIES")
+        # Where a current issuer lane exists, rehash existing Flytech originals
+        # as before. Absence of a current lane is not a zero or a review.
+        starter=full_6206_starter(root,triage,rows["6206"],manifest) if "6206" in rows else None
+        if starter is None:
+            starter=dict(schema="V8108_6206_13_GATE_REVIEW_STARTER_NOT_CERTIFICATE",
+                         code="6206",estimate_vintage=vintage,
+                         status="PENDING_NO_CURRENT_ISSUER_LANE",
+                         gate_review_starter=None,originals_sha256_checked=None,
+                         review_packs_written=False,formal_Aplus=None)
+        return dict(schema=SCHEMA,model=official["model"],asof_price_date=date,
+                    estimate_vintage=vintage,status="PENDING_HISTORICAL_SCENARIO_ROLLOVER",
+                    reasons=["9802_QUARTER_ALREADY_IN_MAIN_MODEL"]+
+                        ([triage["pending_reason"]] if pending_flytech else []),
+                    review_source_hashes=dict(triage=h1,aplus_lanes=h2,footwear=h3,
+                        self_report_q3=h4,flytech_original_manifest=h5,footwear_cost_bridge=h6),
+                    formal_Aplus_certificates_issued_by_this_report=0,formal_pass_added=0,
+                    no_trading_or_position_changes=True,review_pack_not_written=True,
+                    first_review_candidate=None,second_focus=None,review_starter=starter,
+                    strategy_gate="PENDING_PIT_WALK_FORWARD_AND_TRANSACTION_COSTS")
     require(set(rows)=={"6206","9802"},"MISSING_FOCUS_COMPANIES")
     for code in rows:
         require(type(rows[code].get("company_gates_passed")) is int
@@ -287,6 +330,10 @@ def build(root):
         assessment="EVIDENCE_PREPARED_NOT_SIGNED_OR_CERTIFIED")
 
 def markdown(doc):
+    if doc.get("status")=="PENDING_HISTORICAL_SCENARIO_ROLLOVER":
+        return ("# 飛捷／鈺齊專項審查待更新\n\n"
+                +doc["estimate_vintage"]+"；"+"；".join(doc["reasons"])
+                +"\n\n舊自結估值已不適用；本報告沒有新增PASS或A+。正式狀態依同版本主模型帳本。\n")
     a=doc["first_review_candidate"]
     b=doc["second_focus"]
     h=b["operating_hurdle"]
@@ -341,6 +388,10 @@ def main():
     ap.add_argument("--data-root",default="tw-market-data")
     args=ap.parse_args()
     r=publish(args.data_root)
+    if r.get("status")=="PENDING_HISTORICAL_SCENARIO_ROLLOVER":
+        print(json.dumps(dict(status=r["status"],reasons=r["reasons"],
+                              new_quality_pass=0,new_Aplus=0),ensure_ascii=False))
+        return
     print(json.dumps(dict(date=r["asof_price_date"],flytech_sources=
         r["first_review_candidate"]["verified_presentation_pdf_count"],
         footwear_required_margin_pct=
