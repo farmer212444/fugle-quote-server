@@ -1,0 +1,55 @@
+{
+  "schema": "META_ALPHA_DEC09_FORWARD_ENTRY_ADMISSION_V1",
+  "status": "QUOTE_DIAGNOSTIC_ONLY_FILL_AND_ACTIONS_PENDING",
+  "registration": {
+    "commit": "84c913b1e817dd9fc1f302b98f769b19df28dc96",
+    "commit_timestamp": "2026-12-09T04:35:08Z",
+    "signal_date": "2026-12-09",
+    "first_candidate_entry": "2026-12-10T09:00:00+08:00"
+  },
+  "source": {
+    "commit": "0b3226a8c559a4c1d1f751238aad60b803da12cd",
+    "path": "tw-market-data/benchmarks/0050/months/2026-12.json",
+    "blob": "78ab23d6950cd8140006aafe70ecd3c4ccbe8741",
+    "original_response_sha256": "efb48fceef3d3a5c6c6e0eba5d6649cd50513016712d559c05a50ec0713a2b9b",
+    "original_bytes_independently_rehashed": false,
+    "archive_source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=0050&response=json"
+  },
+  "etf0050": {
+    "entry_quote": 92.75,
+    "entry_date": "2026-12-10",
+    "entry_daily_volume_shares": 86152923,
+    "mark_date": "2026-12-11",
+    "mark_close": 86.15,
+    "raw_price_change": -0.07115902964959564,
+    "verified_opening_auction_volume_shares": null,
+    "opening_auction_fillability_verified": false,
+    "corporate_actions_verified": false,
+    "actual_net_total_return": null,
+    "actual_net_nav": null
+  },
+  "execution_contract_gap": {
+    "existing_engine_path": "tw_model_v880/execution.py",
+    "existing_engine_blob": "1766460362e7294c47a41861a8f1e89818dfd0d9",
+    "observed": [
+      "net_trade uses full-session turnover for entry participation, not opening-auction shares",
+      "net_trade rejects excess participation rather than allocating partial fills and holding residual cash",
+      "net_trade adds buy commission to requested notional; registered portfolio is cash-budget constrained"
+    ],
+    "diagnostic_cash_budget_ntd": 10000000,
+    "assumed_commission_rate": 0.00035625,
+    "assumed_slippage_rate": 0.001,
+    "illustrative_max_full_budget_fractional_shares": 107670.64492045587,
+    "minimum_auction_shares_for_full_budget_at_one_percent": 10767065,
+    "not_a_fill_estimate": true
+  },
+  "test_scope": "Read pinned existing engine source and execute arithmetic and cutoff assertions against archived unadjusted ETF quotes; not engine integration or official auction verification.",
+  "other_cohorts": {
+    "value_quality": null,
+    "value_quality_momentum": null,
+    "matched_equal_weight": null
+  },
+  "actual_oos_return": null,
+  "formal_policy_changed": false,
+  "orders_created": false
+}
