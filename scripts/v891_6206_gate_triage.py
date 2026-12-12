@@ -225,7 +225,38 @@ def check_report(probe, value, ir, history, independently_verified_daily_archive
                 gates=gates, note="Evidence reconciliation only. No synthetic/original-source claims, no gate PASS, no trade orders.")
 
 
+def pending_triage(progress, value, reason):
+    """Local diagnostic only: unavailable valuation is not a formal gate decision."""
+    require(value.get("issuer") == CODE, "WRONG_ISSUER_VALUATION")
+    require(progress.get("estimate_vintage") and progress.get("asof_price_date"),
+            "PENDING_SOURCE_VINTAGE_MISSING")
+    return dict(schema="V891_6206_EVIDENCE_TRIAGE", issuer=CODE,
+                status="INDEPENDENT_6206_VALUATION_PENDING",
+                estimate_vintage=progress["estimate_vintage"],
+                price_date=progress["asof_price_date"], pending_reason=reason,
+                source_valuation_status=value.get("status"),
+                reference_close=None, common_2027_base_price=None,
+                independent_2027_base_price=None, common_upside_pct=None,
+                issuer_presentation_receipts_matched=None,
+                twenty_day_turnover_reconciled=False,
+                formal_Aplus=False, newly_certified_gates=0,
+                gates=[dict(gate=gate, source_coverage="MISSING_OR_UNVERIFIED",
+                            formal_status="PENDING", next_action=PLAN[gate][1],
+                            automation_route=PLAN[gate][0], automatically_certified=False)
+                       for gate in GATES],
+                note="Local review queue only; authoritative formal ledger unchanged; no stale valuation.")
+
+
 def render_md(data):
+    if data.get("status") == "INDEPENDENT_6206_VALUATION_PENDING":
+        lines = ["# 6206 飛捷｜獨立估值待補（非正式認證）", "",
+                 "形成：" + data["estimate_vintage"] + "；參考日：" + data["price_date"],
+                 "原因：" + data["pending_reason"],
+                 "本診斷不沿用舊估值、不核發PASS，正式帳本不變。", "",
+                 "|門檻|診斷|下一步|", "|---|---|---|"]
+        for gate in data["gates"]:
+            lines.append("|%s|%s|%s|" % (gate["gate"], gate["formal_status"], gate["next_action"]))
+        return "\n".join(lines) + "\n"
     lines = ["# 6206 飛捷｜13項A+認證障礙自動查核", "",
              "估值形成：" + data["estimate_vintage"] + "；官方參考股價日：" + data["price_date"] + "。", "",
              "共同模型2027 Base價 %.2f元、研究價差 %+.2f%%；獨立Base價 %.2f元。" %
@@ -271,21 +302,34 @@ def main():
         return json.loads((root / path).read_text(encoding="utf-8"))
     p884 = load("rankings/v884_evidence_progress.json")
     value = load("rankings/v888_6206_independent_valuation.json")
-    ir = load("ir/6206/manifest.json")
-    history = load("prices/issuer_history/TWSE/6206.json")
+    require(value.get("issuer") == CODE, "WRONG_ISSUER_VALUATION")
     probe = next((r for r in p884["top_priority_evidence"] if r["code"] == CODE), None)
-    require(probe is not None, "6206_NOT_IN_EVIDENCE_FOCUS")
     common = value.get("original_common_model", {})
-    require(common.get("model_vintage") == p884.get("estimate_vintage")
-            and common.get("price_date") == p884.get("asof_price_date"),
-            "STALE_6206_EVIDENCE_MIX")
-    # Cross-check v884's proposed appended reference days against official
-    # daily bytes again, independent of the model's cached probe result.
-    from scripts.v884_evidence_probe import price_archive
-    manifest = load("prices/latest_manifest.json")
-    official_days, _ = price_archive(root, common["price_date"], manifest)
-    result = check_report(probe, value, ir, history,
-                          independently_verified_daily_archives=official_days)
+    # Reuse the explicit pending contract proposed in PR #192; a focused
+    # issuer may also be absent from the rankable evidence dispatch.
+    if value.get("status") == "6206_EVIDENCE_OR_VINTAGE_PENDING":
+        reason = str(value.get("error") or value["status"])
+        if probe is None:
+            reason = "6206_NOT_IN_EVIDENCE_FOCUS; " + reason
+        result = pending_triage(p884, value, reason)
+    elif probe is None:
+        require(value.get("status") == "SOURCE_RECONCILED_RESEARCH_ONLY_UNCERTIFIED",
+                "UNKNOWN_6206_VALUATION_STATUS")
+        result = pending_triage(p884, value, "6206_NOT_IN_EVIDENCE_FOCUS")
+    else:
+        require(value.get("status") == "SOURCE_RECONCILED_RESEARCH_ONLY_UNCERTIFIED",
+                "UNKNOWN_6206_VALUATION_STATUS")
+        require(common.get("model_vintage") == p884.get("estimate_vintage")
+                and common.get("price_date") == p884.get("asof_price_date"),
+                "STALE_6206_EVIDENCE_MIX")
+        ir = load("ir/6206/manifest.json")
+        history = load("prices/issuer_history/TWSE/6206.json")
+        # Integrity mismatches in the admitted valuation path still fail closed.
+        from scripts.v884_evidence_probe import price_archive
+        manifest = load("prices/latest_manifest.json")
+        official_days, _ = price_archive(root, common["price_date"], manifest)
+        result = check_report(probe, value, ir, history,
+                              independently_verified_daily_archives=official_days)
     dst = root / "rankings"
     (dst / "v891_6206_gate_triage.json").write_text(
         json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
