@@ -40,8 +40,8 @@ def prepare(top,gate,price_manifest,focus=None,etf_overlay=None,*,main_update=No
     require(asof and asof==gate.get("asof_price_date")==price_manifest.get("date"),
             "DECISION_LANE_VINTAGE_MISMATCH")
     rows=top.get("issuer_ranked")
-    pending=top.get("status")=="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED"
-    if pending:
+    shortlist_pending=top.get("status")=="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED"
+    if shortlist_pending:
         available=top.get("available_candidate_count")
         required=top.get("required_candidate_count")
         require(isinstance(rows,list) and not rows and top.get("top20_count")==0
@@ -174,7 +174,7 @@ def prepare(top,gate,price_manifest,focus=None,etf_overlay=None,*,main_update=No
             "CB terms and industry peer PE require dated original evidence; ranking never grants A+.",
             "ETF constituent index changes are not actual ETF fund orders, never automatically promote A+ or Exit; incomplete coverage is not zero ETF exposure.",
         ])
-    if pending:
+    if shortlist_pending:
         report.update(status="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED",
                       available_candidate_count=available,required_candidate_count=required,
                       diagnostic_complete=False)
