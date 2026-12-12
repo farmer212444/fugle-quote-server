@@ -141,6 +141,23 @@ class PipelineTiming(unittest.TestCase):
             self.assertEqual(len(calls),1)
 
 
+class ResearchWorkflowShellRegression(unittest.TestCase):
+    def test_flytech_archive_and_locator_are_separate_commands_in_both_paths(self):
+        workflow=(Path(__file__).resolve().parents[1]/".github/workflows/tw_v877_research_rank.yml").read_text(encoding="utf-8")
+        lines=workflow.splitlines()
+        archive="python scripts/flytech_full_original_statements.py "
+        locator="python scripts/flytech_original_pdf_locator.py "
+        positions=[i for i,line in enumerate(lines) if archive in line]
+        self.assertEqual(len(positions),2)
+        first,retry=positions
+        self.assertEqual(lines[first-1].strip(),"run: |")
+        self.assertTrue(lines[first].startswith("          "+archive))
+        self.assertTrue(lines[first+1].startswith("          "+locator))
+        self.assertTrue(lines[retry].startswith("              "+archive))
+        self.assertTrue(lines[retry+1].startswith("              "+locator))
+        self.assertTrue(lines[retry+2].startswith("              python scripts/v891_gate_certification.py"))
+
+
 class EvidenceQueue(unittest.TestCase):
     def inputs(self):
         research=dict(model='TEST',estimate_vintage=ASOF,asof_price_date='2026-10-21',
