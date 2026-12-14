@@ -324,7 +324,7 @@ def verify_archive(root,manifest,window):
             "FORGED_FORMAL_PASS_OR_PIT")
     return record
 
-def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_season,twse_fetcher=twse_fetch,twse_max_probes=3):
+def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_season,twse_fetcher=twse_fetch,twse_max_probes=3,resume_parked=()):
     root=Path(root);window=quarter_window(last)
     require(type(max_new)==int and 0<=max_new<=5,"UNBOUNDED_FETCH_REQUEST")
     require(type(twse_max_probes)==int and 0<=twse_max_probes<=8,
@@ -333,12 +333,32 @@ def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_se
     require(now.tzinfo is not None,"NAIVE_TIME")
     manifest=prior_manifest(root)
     verified=verify_archive(root,manifest,window)
+    # Persist a bounded budget for optional original acquisition, not quality.
+    # One failed cycle may contain the existing bounded official fallback.
+    ledger=manifest.setdefault("optional_backfill_attempts",{})
+    require(isinstance(ledger,dict),"BAD_BACKFILL_LEDGER")
+    for period,row in ledger.items():
+        require(isinstance(row,dict) and type(row.get("failed_cycles")) is int
+                and 0<=row["failed_cycles"]<=3,"BAD_BACKFILL_ATTEMPT_COUNT")
+    for period in resume_parked:
+        require(period in window and period not in verified and
+                ledger.get(period,{}).get("failed_cycles")==3,
+                "RESUME_REQUIRES_PARKED_QUARTER")
+        row=ledger[period]
+        row.setdefault("previous_exhaustions",[]).append(dict(
+            failed_cycles=row["failed_cycles"],last_failure=row.get("last_failure"),
+            resumed_at=now.isoformat()))
+        row["failed_cycles"]=0
+        row["resumed_at"]=now.isoformat()
+    eligible={p for p in window if p not in verified and
+              ledger.get(p,{}).get("failed_cycles",0)<3}
+    failures={}
     urls={}
     errors=[]
     index_total=0
     # The website can change its select widget: each PDF must prove its own
     # period. Never use capture timestamp as historical source availability.
-    for year in sorted({int(p[:4]) for p in window},reverse=True):
+    for year in sorted({int(p[:4]) for p in eligible},reverse=True):
         url=DIRECTORY+"&year="+str(year)
         try:
             body=fetcher(url,MAX_INDEX)
@@ -393,7 +413,7 @@ def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_se
                     receipt_kind="SANITIZED_PUBLIC_SELECTOR_ONLY_NO_CSRF_ORIGINAL_HTML",
                     captured_at_utc=now.isoformat()))
             for period,pdf in discovered.items():
-                if period not in window:continue
+                if period not in eligible:continue
                 if period in urls and urls[period]!=pdf:
                     raise ValueError("FLYTECH_FULL_REPORT_CONFLICTING_DISCOVERY")
                 urls[period]=pdf
@@ -411,7 +431,7 @@ def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_se
     # its exact filename must first appear in the official issuer-quarter
     # index, then be resolved by TWSE's own step=9 endpoint.
     twse_receipts={}
-    pending_twse=[p for p in reversed(window) if p not in urls and p not in verified]
+    pending_twse=[p for p in reversed(window) if p in eligible and p not in urls]
     # Bounded official TWSE website load. As quarters become archived,
     # the next runs naturally reach older gaps; never hammer all eight at once.
     for period in pending_twse[:twse_max_probes]:
@@ -432,8 +452,9 @@ def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_se
                 response_link_checked=True,
                 original_publication_timestamp_verified=False)
         except Exception as exc:
-            errors.append(dict(period=period,reason="TWSE_"+type(exc).__name__,
-                               detail=str(exc)[:170]))
+            error=dict(period=period,reason="TWSE_"+type(exc).__name__,
+                       detail=str(exc)[:170])
+            errors.append(error);failures[period]=error
     added=0;bytes_used=0
     for period in sorted(set(urls)-set(verified),reverse=True):
         if added>=max_new:break
@@ -459,8 +480,15 @@ def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_se
                 formal_gate_pass=False))
             added+=1
         except Exception as exc:
-            errors.append(dict(period=period,reason="PDF_"+type(exc).__name__,
-                               detail=str(exc)[:160],url=urls[period]))
+            error=dict(period=period,reason="PDF_"+type(exc).__name__,
+                       detail=str(exc)[:160],url=urls[period])
+            errors.append(error);failures[period]=error
+    for period,error in failures.items():
+        row=ledger.setdefault(period,dict(failed_cycles=0))
+        # Replaying a single timestamp must not consume the budget twice.
+        if row.get("last_failed_at")!=now.isoformat():
+            row["failed_cycles"]+=1
+        row.update(last_failed_at=now.isoformat(),last_failure=error)
     manifest["documents"].sort(key=lambda d:d["period"])
     manifest["last_evidence_collection_utc"]=now.isoformat()
     manifest["last_fetch_errors"]=errors
@@ -474,6 +502,9 @@ def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_se
         required_quarters=window,archived_quarters=sorted(verified),
         original_full_statements_archived=len(verified),
         original_quarters_missing=[p for p in window if p not in verified],
+        optional_backfill_parked_quarters=[p for p in window if p not in verified and
+                                          ledger.get(p,{}).get("failed_cycles")==3],
+        optional_backfill_network_years=sorted({int(p[:4]) for p in eligible}),
         newly_downloaded_quarters=added,source_period_links_discovered=len(urls),
         twse_quarters_attempted=pending_twse[:twse_max_probes],
         index_origin_capture_is_not_issuer_publication_PIT=True,
@@ -485,13 +516,15 @@ def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_se
     md=["# 6206 飛捷｜八季完整原始財報補檔（非正式PASS）","",
         "目標期："+last+"；已封存可重驗完整PDF："+str(len(verified))+"/8",
         "原件仍缺："+", ".join(summary["original_quarters_missing"]),
+        "選擇性補檔已擱置："+", ".join(summary["optional_backfill_parked_quarters"]),
         "源網頁連結已辨識："+str(len(urls))+"；本次新增："+str(added)+"份",
         "來源頁取得時間不能代替原始公告發布時間；全文附註、會計師意見、13項關卡未完成正式核閱。",
         "","|季度|原始檔SHA|狀態|","|---|---|---|"]
     for p in window:
         row=verified.get(p)
         md.append("|"+p+"|"+(row["sha256"][:18] if row else "—")+"|"+
-                  ("原始PDF已重驗，待核閱" if row else "待補官方財報")+"|")
+                  ("原始PDF已重驗，待核閱" if row else
+                   "擱置，證據待補" if p in summary["optional_backfill_parked_quarters"] else "待補官方財報")+"|")
     if errors:
         md.extend(["","來源缺漏或下載錯誤均已登錄 JSON，不當作已完成。"])
     md.extend(["","新增正式PASS：0；新增A+：0；沒有交易指令。",""])
@@ -505,13 +538,16 @@ def main():
     ap.add_argument("--last",default="2026-Q2")
     ap.add_argument("--max-new",type=int,default=3)
     ap.add_argument("--max-twse-probes",type=int,default=3)
+    ap.add_argument("--resume-parked",action="append",default=[],metavar="YYYY-QN",
+                    help="Explicitly reopen a parked optional original after documenting a new approach.")
     args=ap.parse_args()
     result=collect(args.data_root,last=args.last,max_new=args.max_new,
-                   twse_max_probes=args.max_twse_probes)
+                   twse_max_probes=args.max_twse_probes,resume_parked=args.resume_parked)
     print(json.dumps(dict(original_pdf_quarters=result["original_full_statements_archived"],
         found_links=result["source_period_links_discovered"],
         new=result["newly_downloaded_quarters"],
         missing=result["original_quarters_missing"],
+        parked=result["optional_backfill_parked_quarters"],
         formal_gate_passes=0),ensure_ascii=False))
 if __name__=="__main__":
     main()
