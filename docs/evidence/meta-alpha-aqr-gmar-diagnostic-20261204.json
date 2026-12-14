@@ -1,0 +1,250 @@
+{
+  "schema": "AQR_QMJ_GMAR_COMPONENT_ARCHIVE_DIAGNOSTIC_V1",
+  "status": "ONE_PUBLISHED_COMPONENT_COMPUTED_FULL_QMJ_BLOCKED",
+  "source_main_commit": "9c1a4f3bc21ffe22d41c3d400eacb831c03405fb",
+  "price_date": "2026-12-03",
+  "inputs": [
+    {
+      "path": "tw-market-data/fundamentals/2025-Q3/TWSE_income.json",
+      "git_blob_sha": "3d0c94824424ced926fec0ffbd567ba3b76fa7e9",
+      "rows": 1080,
+      "capture_utc": "2026-10-17T21:16:10.669469+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2025-Q3/TPEX_income.json",
+      "git_blob_sha": "d177273463f9cac9c1c4878d76e1bf27d69744a3",
+      "rows": 887,
+      "capture_utc": "2026-10-17T21:16:18.406256+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2025-Q4/TWSE_income.json",
+      "git_blob_sha": "5a5ec86741d75800b911f889c48d896d59e83eae",
+      "rows": 1085,
+      "capture_utc": "2026-10-17T15:38:25.526540+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2025-Q4/TPEX_income.json",
+      "git_blob_sha": "4cb2ef8639c386326aa2eba6d747e095ea64e624",
+      "rows": 892,
+      "capture_utc": "2026-10-17T15:38:46.399184+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2026-Q3/TWSE_income.json",
+      "git_blob_sha": "ef759f12525b002e25406d108ef3c734556d1f9b",
+      "rows": 1020,
+      "capture_utc": "2026-11-15T18:02:17.042474+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/fundamentals/2026-Q3/TPEX_income.json",
+      "git_blob_sha": "d7d6b55d4704c56343d069e4f96b856fb91cdbc9",
+      "rows": 848,
+      "capture_utc": "2026-11-15T18:02:23.593818+00:00",
+      "issuer_pit_verified": false
+    },
+    {
+      "path": "tw-market-data/prices/2026-12-03.json",
+      "git_blob_sha": "b33dc40bb0da8d408aca4bee9676f017d3143103",
+      "rows": 1996,
+      "capture_utc": null,
+      "issuer_pit_verified": null
+    }
+  ],
+  "reference": "https://doi.org/10.1007/s11142-018-9470-2",
+  "method": "Gross margin (GMAR), a published profitability component of Quality Minus Junk. TTM gross profit / TTM revenue; TTM = 2025 FY - 2025 Q3 YTD + 2026 Q3 YTD. Raw diagnostic only; no standardized combined QMJ score or original portfolio construction.",
+  "universe_quote_rows": 1996,
+  "calculated": 1791,
+  "excluded": {
+    "missing_period": 147,
+    "missing_or_nonpositive_price": 30,
+    "missing_revenue_or_gross_profit": 26,
+    "nonpositive_ttm_revenue": 2
+  },
+  "negative_gross_margin_count": 58,
+  "above_one_gross_margin_count": 1,
+  "median_gross_margin_pct": 25.1846678443778,
+  "components": {
+    "GMAR": "RAW_DIAGNOSTIC_COMPUTED",
+    "GPOA": null,
+    "ROE": null,
+    "ROA": null,
+    "CFOA": null,
+    "ACC": null
+  },
+  "full_qmj_score": null,
+  "top20_raw_margin_diagnostic": [
+    {
+      "market": "TWSE",
+      "code": "1453",
+      "name": "大將",
+      "ttm_revenue_k": 1490,
+      "ttm_gross_profit_k": 4288,
+      "gross_margin": 2.877852348993289
+    },
+    {
+      "market": "TPEX",
+      "code": "3115",
+      "name": "富榮綱",
+      "ttm_revenue_k": 7190,
+      "ttm_gross_profit_k": 7190,
+      "gross_margin": 1
+    },
+    {
+      "market": "TPEX",
+      "code": "3529",
+      "name": "力旺",
+      "ttm_revenue_k": 4449172,
+      "ttm_gross_profit_k": 4449172,
+      "gross_margin": 1
+    },
+    {
+      "market": "TPEX",
+      "code": "6643",
+      "name": "M31",
+      "ttm_revenue_k": 1856070,
+      "ttm_gross_profit_k": 1856070,
+      "gross_margin": 1
+    },
+    {
+      "market": "TPEX",
+      "code": "7777",
+      "name": "能率亞洲",
+      "ttm_revenue_k": 137145,
+      "ttm_gross_profit_k": 137145,
+      "gross_margin": 1
+    },
+    {
+      "market": "TWSE",
+      "code": "6901",
+      "name": "鑽石投資",
+      "ttm_revenue_k": 2561703,
+      "ttm_gross_profit_k": 2561703,
+      "gross_margin": 1
+    },
+    {
+      "market": "TWSE",
+      "code": "6533",
+      "name": "晶心科",
+      "ttm_revenue_k": 1780748,
+      "ttm_gross_profit_k": 1779518,
+      "gross_margin": 0.9993092790220739
+    },
+    {
+      "market": "TPEX",
+      "code": "6423",
+      "name": "億而得",
+      "ttm_revenue_k": 265246,
+      "ttm_gross_profit_k": 261972,
+      "gross_margin": 0.9876567412892183
+    },
+    {
+      "market": "TPEX",
+      "code": "6482",
+      "name": "弘煜科",
+      "ttm_revenue_k": 383360,
+      "ttm_gross_profit_k": 378471,
+      "gross_margin": 0.9872469741235392
+    },
+    {
+      "market": "TPEX",
+      "code": "3293",
+      "name": "鈊象",
+      "ttm_revenue_k": 25117843,
+      "ttm_gross_profit_k": 24542196,
+      "gross_margin": 0.9770821483357468
+    },
+    {
+      "market": "TPEX",
+      "code": "4162",
+      "name": "智擎",
+      "ttm_revenue_k": 1050318,
+      "ttm_gross_profit_k": 982618,
+      "gross_margin": 0.9355433306865159
+    },
+    {
+      "market": "TWSE",
+      "code": "6446",
+      "name": "藥華藥",
+      "ttm_revenue_k": 24617911,
+      "ttm_gross_profit_k": 22812367,
+      "gross_margin": 0.9266573024819206
+    },
+    {
+      "market": "TPEX",
+      "code": "6986",
+      "name": "和迅",
+      "ttm_revenue_k": 305128,
+      "ttm_gross_profit_k": 282314,
+      "gross_margin": 0.9252313783068089
+    },
+    {
+      "market": "TWSE",
+      "code": "2702",
+      "name": "華園",
+      "ttm_revenue_k": 1510369,
+      "ttm_gross_profit_k": 1349978,
+      "gross_margin": 0.8938067452390773
+    },
+    {
+      "market": "TWSE",
+      "code": "6902",
+      "name": "GOGOLOOK",
+      "ttm_revenue_k": 1249046,
+      "ttm_gross_profit_k": 1114478,
+      "gross_margin": 0.8922633754081115
+    },
+    {
+      "market": "TPEX",
+      "code": "5523",
+      "name": "豐謙",
+      "ttm_revenue_k": 4504,
+      "ttm_gross_profit_k": 3970,
+      "gross_margin": 0.8814387211367674
+    },
+    {
+      "market": "TPEX",
+      "code": "3546",
+      "name": "宇峻",
+      "ttm_revenue_k": 1966543,
+      "ttm_gross_profit_k": 1726862,
+      "gross_margin": 0.8781206411454009
+    },
+    {
+      "market": "TWSE",
+      "code": "2910",
+      "name": "統領",
+      "ttm_revenue_k": 544128,
+      "ttm_gross_profit_k": 472576,
+      "gross_margin": 0.8685015290519877
+    },
+    {
+      "market": "TWSE",
+      "code": "3130",
+      "name": "一零四",
+      "ttm_revenue_k": 2859441,
+      "ttm_gross_profit_k": 2474792,
+      "gross_margin": 0.8654810503171774
+    },
+    {
+      "market": "TPEX",
+      "code": "6785",
+      "name": "昱展新藥",
+      "ttm_revenue_k": 3000,
+      "ttm_gross_profit_k": 2592,
+      "gross_margin": 0.864
+    }
+  ],
+  "limitations": [
+    "No complete verified assets, equity, working capital and capex inputs for full profitability block; no growth/safety/payout block.",
+    "Financials are archived normalized mirrors, not independently verified PIT. No sector comparability checks; financial institutions and unusual gross margins may require exclusion or reconciliation.",
+    "Gross margin alone cannot detect one-off gains or cash-flow quality; no combination with E/P, no optimization, no investment recommendation.",
+    "No realized return or OOS evidence."
+  ],
+  "actual_net_total_return": null,
+  "formal_Aplus_created": 0,
+  "no_orders": true
+}
