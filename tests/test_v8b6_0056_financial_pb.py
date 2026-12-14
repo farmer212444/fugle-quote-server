@@ -1,7 +1,7 @@
 """0056 nine financials: official price/H1 EPS and dated secondary BVPS.
 
 This is a reverse ROE/PB hurdle research screen only. It must never certify
-2027 fair value or mix conditional financial rows into the 34 price-upsides.
+2027 fair value or mix conditional financial rows into the dated price-upsides.
 """
 import copy
 import hashlib
@@ -50,12 +50,20 @@ class FinancialNine0056Tests(unittest.TestCase):
         else:
             self.assertEqual(screen(ROOT,ASOF),self.data)
 
-    def test_all_nine_guarded_and_seven_other_issuers_remain_missing(self):
+    def test_all_nine_guarded_and_missing_count_reconciles(self):
         a=self.data
         self.assertEqual(a['total_constituents'],50)
-        self.assertEqual(a['other_sector_base_price_comparable_count'],34)
+        holdings,_,full=load_inputs(ROOT)
+        codes={p['code'] for p in holdings['positions']}
+        ranked={r['code'] for r in full['all_model_rows']
+                if r['code'] in codes and r.get('rankable') is True}
+        financials={r['code'] for r in a['financials_sorted_by_conditional_hurdle_gap']}
+        self.assertEqual(len(codes),50)
+        self.assertEqual(len(financials),9)
+        self.assertTrue(financials<=codes-ranked)
+        self.assertEqual(a['other_sector_base_price_comparable_count'],len(ranked))
         self.assertEqual(a['nine_financial_ROE_PB_hurdle_only_count'],9)
-        self.assertEqual(a['remaining_missing_comparable_count'],7)
+        self.assertEqual(a['remaining_missing_comparable_count'],len(codes-ranked-financials))
         self.assertEqual(len(a['financials_sorted_by_conditional_hurdle_gap']),9)
         self.assertTrue(a['finance_ranking_is_not_a_2027_return_ranking'])
         self.assertTrue(a['exact_historical_original_BVPS_unverified'])
@@ -110,7 +118,7 @@ class FinancialNine0056Tests(unittest.TestCase):
             write_report(self.data,p)
             self.assertEqual(before,p.read_bytes())
             t=p.with_suffix('.md').read_text(encoding='utf-8')
-            self.assertIn('尚不可比 7檔',t)
+            self.assertIn(f"尚不可比 {self.data['remaining_missing_comparable_count']}檔",t)
             self.assertIn('不屬2027合理價',t)
             self.assertIn('正式2027 EPS',t)
             self.assertIn('凱基金',t)

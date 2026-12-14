@@ -33,7 +33,13 @@ def revalue(research,full,receipt,prior):
         research.get("asof_price_date")!=full.get("asof_price_date")):
         raise ValueError("FROZEN_RESEARCH_MODEL_VINTAGE_MISMATCH")
     if full.get("financial_last_quarter")!="2026-Q2":
-        return dict(status="QUARTER_ALREADY_IN_MAIN_MODEL",code="9802",certified_Aplus=False)
+        from tw_model_v880.math import quarter_key
+        if quarter_key(full["financial_last_quarter"]) < (2026,3):
+            raise ValueError("INVALID_EARLY_Q3_ROLLOVER_PERIOD")
+        return dict(status="QUARTER_ALREADY_IN_MAIN_MODEL",code="9802",certified_Aplus=False,
+                    estimate_vintage=research["estimate_vintage"],
+                    asof_price_date=research["asof_price_date"],
+                    financial_last_quarter=full["financial_last_quarter"])
     if any((receipt.get("code")!="9802",receipt.get("market")!="TWSE",
             receipt.get("financial_period")!="2026-Q3",receipt.get("source_url")!=SOURCE,
             receipt.get("quarter_title_checked") is not True,

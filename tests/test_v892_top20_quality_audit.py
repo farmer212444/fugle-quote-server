@@ -1,7 +1,7 @@
 import unittest
 from tw_model_v880 import VERSION
 
-from scripts.v892_top20_quality_audit import validate, indexed, priority
+from scripts.v892_top20_quality_audit import validate, indexed, priority, pending_shortlist, render
 
 
 def fixture():
@@ -63,6 +63,33 @@ class Top20AuditTests(unittest.TestCase):
         r["top30_provisional"].pop()
         with self.assertRaisesRegex(ValueError,"TOP20_SOURCE_INCOMPLETE"):
             validate(r,d)
+
+    def test_shortlist_pending_is_not_a_completed_top20(self):
+        r,d=fixture()
+        for count in (0,19):
+            r["top30_provisional"]=fixture()[0]["top30_provisional"][:count]
+            report=pending_shortlist(r,d)
+            self.assertEqual(report["available_candidate_count"],count)
+            self.assertEqual(report["top20_count"],0)
+            self.assertEqual(report["issuer_ranked"],[])
+            self.assertEqual(report["automatically_certified_Aplus"],0)
+            self.assertIn("未完成Top20審查",render(report))
+        r["top30_provisional"]=None
+        with self.assertRaisesRegex(ValueError,"TOP20_SOURCE_MALFORMED"):
+            pending_shortlist(r,d)
+        r["top30_provisional"]=[]
+        d["cash"]["asof_price_date"]="2026-10-17"
+        with self.assertRaisesRegex(ValueError,"AUDIT_VINTAGE_OR_MODEL_MISMATCH_cash"):
+            pending_shortlist(r,d)
+
+    def test_shortlist_pending_rejects_duplicates_and_full_list(self):
+        r,d=fixture()
+        with self.assertRaisesRegex(ValueError,"TOP20_PENDING_REQUIRES_SHORTLIST"):
+            pending_shortlist(r,d)
+        r["top30_provisional"]=r["top30_provisional"][:2]
+        r["top30_provisional"][1]["code"]="1000"
+        with self.assertRaisesRegex(ValueError,"DUPLICATE_TOP20"):
+            pending_shortlist(r,d)
 
     def test_mirror_issuer_codes_are_unique(self):
         self.assertEqual(list(indexed([{"code":"6206"}],"cash")),["6206"])

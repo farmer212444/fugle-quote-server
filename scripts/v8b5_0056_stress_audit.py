@@ -136,7 +136,7 @@ def write_report(data,path):
                 f"{r['combined_eps_pe_minus20_price_ntd']:.2f}|"
                 f"{r['combined_eps_pe_minus20_upside_pct']:+.1f}%|"
                 f"{'是' if r['original_current_issuer_numeric_checked'] else '否'}|")
-        lines+=['',f"34檔可比股中，2027 Base EPS 高於2026上半年EPS簡單年化30%以上："
+        lines+=['',f"{data['base_price_rankable_count']}檔可比股中，2027 Base EPS 高於2026上半年EPS簡單年化30%以上："
                 f"{data['higher_than_h1_annualized_by_30pct_count']} 檔。",
                 '「簡單年化」未校正季節性，不能視為正式2026全年預測。'
                 '公司原始主表、年度量價利潤橋接、股本稀釋及正式PE同業驗證仍需逐檔複核。',

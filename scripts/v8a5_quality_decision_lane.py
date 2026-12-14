@@ -39,8 +39,25 @@ def prepare(top,gate,price_manifest,focus=None,etf_overlay=None,*,main_update=No
     asof=top.get("asof_price_date")
     require(asof and asof==gate.get("asof_price_date")==price_manifest.get("date"),
             "DECISION_LANE_VINTAGE_MISMATCH")
-    require(isinstance(top.get("issuer_ranked"),list) and len(top["issuer_ranked"])>=10,
-            "DECISION_LANE_TOP20_MISSING")
+    rows=top.get("issuer_ranked")
+    shortlist_pending=top.get("status")=="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED"
+    if shortlist_pending:
+        available=top.get("available_candidate_count")
+        required=top.get("required_candidate_count")
+        require(isinstance(rows,list) and not rows and top.get("top20_count")==0
+                and type(available) is int and required==20 and 0<=available<required
+                and top.get("verification_priority")==[]
+                and top.get("top20_base_rank_unchanged") is True
+                and top.get("next_quarter_revenue_status")=="NOT_EVALUATED"
+                and bool(top.get("estimate_vintage"))
+                and top["estimate_vintage"]==gate.get("estimate_vintage")
+                and top.get("model")==gate.get("model")
+                and bool(top.get("financial_last_quarter"))
+                and top["financial_last_quarter"]==gate.get("financial_period"),
+                "DECISION_LANE_INVALID_PENDING_TOP20")
+    else:
+        require(isinstance(rows,list) and len(rows)>=10,
+                "DECISION_LANE_TOP20_MISSING")
     require(top.get("automatically_certified_Aplus")==0,"DECISION_LANE_UNEXPECTED_NEW_CERTIFICATION_REVIEW")
     gate_index={x["code"]:x for x in gate.get("issuer_diagnostics",[])}
     require(len(gate_index)==len(gate.get("issuer_diagnostics",[])),
@@ -157,6 +174,11 @@ def prepare(top,gate,price_manifest,focus=None,etf_overlay=None,*,main_update=No
             "CB terms and industry peer PE require dated original evidence; ranking never grants A+.",
             "ETF constituent index changes are not actual ETF fund orders, never automatically promote A+ or Exit; incomplete coverage is not zero ETF exposure.",
         ])
+    if shortlist_pending:
+        report.update(status="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED",
+                      available_candidate_count=available,required_candidate_count=required,
+                      diagnostic_complete=False)
+        report["limits"].append("Insufficient comparable candidates; no Top20 quality review performed.")
     if focus:
         report["9802_Q3_self_report"]=dict(period=focus.get("period"),
            status=focus.get("status"),disclosed_at=focus.get("disclosed_at"),
@@ -175,6 +197,8 @@ def markdown(report):
         "**第一軌是既有Base潛在漲幅；第二軌僅作證據查核優先序，不是買進信心或實證勝率排名。**",
         "","|查核順位|股票|原Base序|Base漲幅|EPS與PE各-20%|原始當期數字|主要障礙|狀態|",
         "|---:|---|---:|---:|---:|---|---|---|"]
+    if report.get("status")=="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED":
+        lines += ["",f"**Top20未完成：可比候選 {report['available_candidate_count']}／{report['required_candidate_count']}；未核發任何新增認證。**",""]
     for x in report["verification_order"]:
         flags=(x["operating_evidence_gaps"]+x["capital_evidence_gaps"]+
                x["pe_evidence_gaps"]+x["other_critical_gaps"])
@@ -196,7 +220,7 @@ def markdown(report):
             f"訊號：{x['research_review_status']}。2025歷史剔除不能充作今日的新撤退警示。",
             "未驗證ETF實際下單、全市場歷史成分股、真實PIT回測，僅作風險查核，不能調整Base或正式A+。"]
     lines+=["","## 適用限制","",
-        "這是20檔研究估值的**查核排程**，未將任何股票認證為安全或可重押。",
+        ("本期Top20來源不足，未完成品質查核，不能解讀為全市場無候選。" if report.get("status")=="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED" else "這是研究估值的**查核排程**，未將任何股票認證為安全或可重押。"),
         "Q3營收明顯減速／現金流缺口／CB條款及PE未核者顯示警戒，**不機械下修Base**，以免製造沒有事實支持的新版EPS。",
         "正式A+需要13項原始證據全數通過；目前全部個股仍列未完成。",
         "完整數值、核對原因、未簽核的13項情況見同名JSON。",""]

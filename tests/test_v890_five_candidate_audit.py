@@ -1,10 +1,12 @@
 import datetime as dt
 import math
 import unittest
+from unittest.mock import patch
+from pathlib import Path
 
 from scripts.v890_five_candidate_audit import (
     FOCUS, scenario_stress, equity_watch, flags_and_next,
-    validate_vintage, markdown
+    validate_vintage, period_contract, conduct, markdown
 )
 
 class FiveCandidateAuditTests(unittest.TestCase):
@@ -59,6 +61,89 @@ class FiveCandidateAuditTests(unittest.TestCase):
           financial_last_quarter="2026-Q2",formal_Aplus_count=0)
         with self.assertRaisesRegex(ValueError,"VINTAGE_MISMATCH"):
             validate_vintage(research,{"cash":financial})
+    def test_q3_period_contract_and_mixed_documents(self):
+        research=dict(estimate_vintage="2026-12-04T14:30:00+08:00",
+            asof_price_date="2026-12-04",financial_last_quarter="2026-Q3",
+            revenue_month="2026-10",formal_Aplus_count=0)
+        self.assertEqual(period_contract(research),("2026-Q3","2025-Q3","2025-Q4",3))
+        validate_vintage(research,{"cash":dict(research)})
+        with self.assertRaisesRegex(ValueError,"FINANCIAL_PERIOD_MISMATCH"):
+            validate_vintage(research,{"cash":dict(research,financial_last_quarter="2026-Q2")})
+        for month in ("2026-08","2027-01","2026-13"):
+            with self.assertRaises(ValueError):
+                period_contract(dict(research,revenue_month=month))
+        with self.assertRaisesRegex(ValueError,"PERIOD_ROLLOVER"):
+            period_contract(dict(research,financial_last_quarter="2026-Q4"))
+
+    def test_q3_conduct_uses_q3_mirrors_and_period_labels(self):
+        row=dict(code="3305",name="fixture",market="TWSE",formal_Aplus=False,
+                 reference_close=100,base=dict(eps=10,pe=15,target_price=150))
+        research=dict(model="fixture",estimate_vintage="2026-12-04T14:30:00+08:00",
+            asof_price_date="2026-12-04",financial_last_quarter="2026-Q3",
+            revenue_month="2026-10",formal_Aplus_count=0,top30_provisional=[row])
+        shares=dict(base_shares=100,conversion_price_down_10pct_full_conversion_shares=100,
+                    bonds=[],unresolved_terms=[],fully_diluted_shares_certified=False,
+                    cb_additional_shares=0)
+        audit=dict(research,rows=[dict(code="3305",share_bridge=shares,
+                   cash=dict(ocf_k=200000),certification=dict(gates_pending=["PIT"]))])
+        def fake_load(path):
+            if path.name=="latest_research.json":return research
+            if path.name=="top3_20261020.json":return dict(review_date="2026-10-20")
+            return audit
+        calls=[]
+        def fake_source(root,period,market,kind):
+            calls.append((period,market,kind))
+            return {"3305":dict(code="3305",revenue_ytd_k=1000000,
+                gross_profit_ytd_k=300000,operating_profit_ytd_k=200000,
+                net_income_ytd_k=150000,basic_eps_ytd=6,
+                operating_cashflow_ytd_k=200000)},dict(captured_at_utc="2026-12-03T00:00:00Z")
+        with patch("scripts.v890_five_candidate_audit.load",side_effect=fake_load), patch(
+             "scripts.v890_five_candidate_audit.index_source",side_effect=fake_source), patch(
+             "scripts.v890_five_candidate_audit.check_post_financial_quarter_revenue",
+             return_value=dict(status="NEXT_QUARTER_MONTH_NOT_PUBLISHED",issuer_checks=[])):
+            report=conduct(Path("fixture"))
+        self.assertEqual(len(calls),8)
+        self.assertIn(("2026-Q3","TWSE","cashflow"),calls)
+        self.assertIn(("2025-Q3","TPEX","income"),calls)
+        self.assertNotIn(("2026-Q2","TWSE","income"),calls)
+        record=report["securities"][0]
+        self.assertEqual(record["observed_financial_period"],"2026-Q3")
+        self.assertEqual(record["observed_ytd_ocf_ntd_100m"],2)
+        self.assertNotIn("observed_H1_eps",record)
+        self.assertNotIn("q3_revenue_yoy",record)
+        self.assertIn("Q4營收年增",markdown(report))
+        self.assertTrue(report["no_formal_Aplus_added"])
+
+    def test_no_legacy_focus_matches_is_explicit_pending_without_stale_values(self):
+        research=dict(model="fixture",estimate_vintage="2026-12-04T14:30:00+08:00",
+            asof_price_date="2026-12-04",financial_last_quarter="2026-Q3",
+            revenue_month="2026-10",formal_Aplus_count=0,
+            top30_provisional=[dict(code="2330",formal_Aplus=False)])
+        with patch("scripts.v890_five_candidate_audit.load",return_value=research), patch(
+             "scripts.v890_five_candidate_audit.index_source",
+             return_value=({},dict(captured_at_utc="2026-12-03T00:00:00Z"))) as source, patch(
+             "scripts.v890_five_candidate_audit.check_post_financial_quarter_revenue") as revenue:
+            report=conduct(Path("fixture"))
+            self.assertEqual(source.call_count,8)
+            revenue.assert_not_called()
+            self.assertEqual(report["status"],"V890_NO_CURRENT_FOCUS_MATCHES_NOT_CERTIFIED")
+            self.assertEqual(report["securities"],[])
+            self.assertEqual(report["issuer_count"],0)
+            self.assertEqual(report["legacy_focus_not_in_current_top30"],list(FOCUS))
+            self.assertTrue(report["no_formal_Aplus_added"])
+            self.assertTrue(report["unchanged_market_ranking"])
+            self.assertFalse(report["publication_PIT_documented"])
+            self.assertIn("未估值",markdown(report))
+            research["top30_provisional"]=[]
+            self.assertEqual(conduct(Path("fixture"))["issuer_count"],0)
+            research["top30_provisional"]=None
+            with self.assertRaisesRegex(ValueError,"MALFORMED_CURRENT_TOP30"):
+                conduct(Path("fixture"))
+            research["top30_provisional"]=[]
+            source.return_value=({},dict(captured_at_utc="2026-12-05T00:00:00Z"))
+            with self.assertRaisesRegex(ValueError,"SOURCE_CAPTURE_AFTER_ESTIMATE"):
+                conduct(Path("fixture"))
+
     def test_total_focus_unique(self):
         self.assertEqual(len(FOCUS),5)
         self.assertEqual(len(set(FOCUS)),5)

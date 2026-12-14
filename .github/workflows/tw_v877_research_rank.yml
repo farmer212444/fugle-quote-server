@@ -352,6 +352,9 @@ jobs:
           python scripts/flytech_original_pdf_locator.py --data-root tw-market-data
       - name: Admit verified original-source review packs before valuation
         run: python scripts/v891_gate_certification.py --issue-only
+      - name: Stage paired offline income fixtures only on a stale PR checkout
+        if: github.event_name == 'pull_request'
+        run: python scripts/current_bulk_rollover_probe.py --disposable-checkout --stage-pr-income
       - name: Produce dated scenarios and evidence decisions
         run: python scripts/run_research_pipeline.py --phase core
       - name: Prepare SHA-verified 2317 eight-quarter auditor review locations without a PASS

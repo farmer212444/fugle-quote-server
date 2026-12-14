@@ -86,9 +86,20 @@ class EarningsVersionReview(unittest.TestCase):
         before=model_source_state(self.root);self.review['review_note']='receipt update';self.save();after=model_source_state(self.root)
         self.assertNotEqual(before[REVIEW],after[REVIEW])
         for doc in self.docs:self.assertIn(doc['archive_path'],after)
-        # Keep the historical review tests above fixed; this is a current-source smoke check.
+        # Historical originals must invalidate caches even when a later formal
+        # quarterly filing supersedes the unaudited press event. Consumption
+        # receipts, however, must describe only inputs actually used.
         data=MarketData(ROOT,dt.datetime.now(dt.timezone.utc).isoformat());paths={r['path'] for r in data.input_receipts}
-        self.assertIn(REVIEW,paths)
-        for doc in self.docs:self.assertIn(doc['archive_path'],paths)
+        sources=[REVIEW]+[doc['archive_path'] for doc in self.docs]
+        for source in sources:
+            self.assertEqual(data.model_source_state[source],
+                             hashlib.sha256((ROOT/source).read_bytes()).hexdigest())
+        from tw_model_v880.math import quarter_key
+        if quarter_key(data.period)>=quarter_key('2026-Q3'):
+            self.assertNotIn('9802',data.earnings_events)
+            for source in sources:self.assertNotIn(source,paths)
+        else:
+            self.assertIn('9802',data.earnings_events)
+            for source in sources:self.assertIn(source,paths)
 
 if __name__=='__main__':unittest.main()

@@ -42,6 +42,49 @@ class QualityLaneTests(unittest.TestCase):
         self.assertEqual(out["formal_Aplus_added"],0)
         self.assertEqual(out["issuer_count"],10)
         self.assertNotEqual(out["verification_order"][0]["code"],first["code"])
+    def incomplete_fixture(self,available=0):
+        a,b,c=fixtures()
+        a.update(status="TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED",model="TEST",
+                 top20_count=0,available_candidate_count=available,required_candidate_count=20,
+                 issuer_ranked=[],verification_priority=[],top20_base_rank_unchanged=True,
+                 next_quarter_revenue_status="NOT_EVALUATED")
+        b.update(model=a["model"],estimate_vintage=a["estimate_vintage"],
+                 financial_period=a["financial_last_quarter"])
+        return a,b,c
+
+    def test_explicit_incomplete_top20_publishes_pending_not_certified(self):
+        for available in (0,9,19):
+            a,b,c=self.incomplete_fixture(available)
+            a["governance_watch"]=[dict(code="1714",name="watch")]
+            result=prepare(a,b,c)
+            self.assertEqual(result["status"],"TOP20_SOURCE_INCOMPLETE_NOT_CERTIFIED")
+            self.assertFalse(result["diagnostic_complete"])
+            self.assertEqual(result["available_candidate_count"],available)
+            self.assertEqual(result["issuer_count"],0)
+            self.assertEqual(result["verification_order"],[])
+            self.assertEqual(result["base_upside_order"],[])
+            self.assertEqual(result["formal_Aplus_added"],0)
+            self.assertEqual(result["governance_watch"],a["governance_watch"])
+            self.assertIn("Top20未完成",markdown(result))
+
+    def test_incomplete_top20_rejects_inconsistent_or_stale_contract(self):
+        for key,value in (("available_candidate_count",20),("required_candidate_count",19),
+                          ("available_candidate_count",True),("issuer_ranked",[{}]),
+                          ("top20_count",1),("verification_priority",[{}]),
+                          ("next_quarter_revenue_status","PASS"),("estimate_vintage","OLD")):
+            a,b,c=self.incomplete_fixture()
+            a[key]=value
+            with self.assertRaisesRegex(ValueError,"INVALID_PENDING_TOP20"):
+                prepare(a,b,c)
+        a,b,c=self.incomplete_fixture()
+        a["automatically_certified_Aplus"]=1
+        with self.assertRaisesRegex(ValueError,"UNEXPECTED_NEW_CERTIFICATION"):
+            prepare(a,b,c)
+        a,b,c=self.incomplete_fixture()
+        del a["status"]
+        with self.assertRaisesRegex(ValueError,"TOP20_MISSING"):
+            prepare(a,b,c)
+
     def test_date_mismatch_rejected(self):
         a,b,c=fixtures();b["asof_price_date"]="2026-10-19"
         with self.assertRaisesRegex(ValueError,"VINTAGE_MISMATCH"):prepare(a,b,c)

@@ -147,6 +147,90 @@ class CertificationFocusTests(unittest.TestCase):
             self.assertFalse(eight["review_completed"])
             self.assertFalse(report["review_pack_not_written"] is False)
 
+    def rollover_fixture(self,root):
+        fixture(root)
+        put(root/"rankings/v886_9802_early_q3.json",
+            dict(status="QUARTER_ALREADY_IN_MAIN_MODEL",code="9802",certified_Aplus=False,
+                 estimate_vintage=STAMP,asof_price_date=DATE,financial_last_quarter="2026-Q3"))
+        path=root/"rankings/v891_6206_gate_triage.json"
+        t=json.loads(path.read_text())
+        t.update(status="INDEPENDENT_6206_VALUATION_PENDING",formal_Aplus=False,
+                 newly_certified_gates=0,independent_2027_base_price=None,
+                 source_valuation_status="6206_EVIDENCE_OR_VINTAGE_PENDING",
+                 pending_reason="6206_NOT_IN_EVIDENCE_FOCUS; ValueError:REVENUE_MONTH_NOT_2026_09")
+        put(path,t)
+
+    def test_superseded_q3_does_not_reuse_stale_margin_hurdle(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);self.rollover_fixture(root)
+            result=publish(root)
+            self.assertEqual(result["status"],"PENDING_HISTORICAL_SCENARIO_ROLLOVER")
+            self.assertIsNone(result["second_focus"])
+            self.assertEqual(result["formal_pass_added"],0)
+            self.assertEqual(result["review_starter"]["originals_sha256_checked"],1)
+            self.assertIn("待更新",markdown(result))
+            p=root/"rankings/latest_aplus_decision_lanes.json"
+            d=json.loads(p.read_text());d["issuers"]=[];put(p,d)
+            result=publish(root)
+            self.assertIsNone(result["review_starter"]["originals_sha256_checked"])
+            self.assertIsNone(result["review_starter"]["gate_review_starter"])
+            self.assertEqual(result["formal_Aplus_certificates_issued_by_this_report"],0)
+
+    def test_pending_rollover_verifies_expired_pdf_but_does_not_count_it(self):
+        from scripts.flytech_full_original_statements import MANIFEST, prior_manifest, quarter_window
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            self.rollover_fixture(root)
+            path=root/"rankings/latest_aplus_decision_lanes.json"
+            data=json.loads(path.read_text())
+            lane=next(x for x in data["issuers"] if x["code"]=="6206")
+            lane.update(reviewed_period="2026-Q3",valuation_period="2026-Q3")
+            put(path,data)
+            archive=prior_manifest(root)
+            for period in quarter_window("2026-Q2"):
+                raw=period.encode()
+                rel="evidence/v880/originals/6206/"+period+".pdf"
+                (root/rel).write_bytes(raw)
+                archive["documents"].append(dict(period=period,archive_path=rel,
+                    source_url="https://www.flytech.com.tw/data/investor_season/attached/1234567890123456789.pdf",
+                    sha256=hashlib.sha256(raw).hexdigest(),captured_at_utc=STAMP))
+            put(root/MANIFEST,archive)
+            with patch("scripts.flytech_full_original_statements.identity",
+                       return_value=dict(complete_statements_headings_observed=True)) as verify:
+                result=publish(root)
+                self.assertEqual(verify.call_count,8)
+                starter=result["review_starter"]
+                self.assertEqual(starter["historical_quarters_excluded"],["2024-Q3"])
+                self.assertEqual(starter["original_quarters_missing"],["2026-Q3"])
+                self.assertEqual(starter["original_eight_quarter_full_pdf_count_verified"],7)
+                self.assertEqual(result["formal_pass_added"],0)
+                self.assertEqual(len(starter["gate_review_starter"]),13)
+                for gate in starter["gate_review_starter"].values():
+                    self.assertEqual(gate["status"],"PENDING")
+                    self.assertNotIn("2024-Q3",[s["period"] for s in gate["sources"]])
+                old=archive["documents"][0]
+                for change,reason in (({"sha256":"0"*64},"PDF_ARCHIVE_HASH_MISMATCH"),
+                                      ({"source_url":"https://invalid.example/report.pdf"},"UNTRUSTED_ARCHIVE_RECORD"),
+                                      ({"period":"2024-Q2"},"UNTRUSTED_ARCHIVE_RECORD"),
+                                      ({"period":"2026-Q4"},"UNTRUSTED_ARCHIVE_RECORD")):
+                    archive["documents"][0]={**old,**change}
+                    put(root/MANIFEST,archive)
+                    with self.assertRaisesRegex(ValueError,reason):
+                        build(root)
+
+    def test_rollover_still_rejects_bad_vintage_and_unknown_pending_reason(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);self.rollover_fixture(root)
+            p=root/"rankings/v886_9802_early_q3.json"
+            d=json.loads(p.read_text());d["estimate_vintage"]="OLD";put(p,d)
+            with self.assertRaisesRegex(ValueError,"INPUT_ESTIMATE_VINTAGE_MISMATCH"):
+                build(root)
+            self.rollover_fixture(root)
+            p=root/"rankings/v891_6206_gate_triage.json"
+            d=json.loads(p.read_text());d["pending_reason"]="ValueError:BAD_HASH";put(p,d)
+            with self.assertRaisesRegex(ValueError,"INVALID_FLYTECH_ROLLOVER_PENDING"):
+                build(root)
+
     def test_tampering_original_pdf_is_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);rel,_=fixture(root)
