@@ -241,6 +241,7 @@ class FlytechOriginalsTest(unittest.TestCase):
             r=collect(root,fetcher=no_network,ajaxer=no_network,twse_fetcher=no_network)
             self.assertEqual(r["original_full_statements_archived"],8)
             self.assertEqual(r["optional_backfill_network_years"],[])
+            self.assertEqual(r["collection_errors"],[])
             self.assertEqual(r["newly_downloaded_quarters"],0)
             self.assertEqual(r["formal_gate_passes_issued"],0)
 
@@ -259,6 +260,7 @@ class FlytechOriginalsTest(unittest.TestCase):
             r=collect(root,now=now+dt.timedelta(hours=3),fetcher=no_network,
                       ajaxer=no_network,twse_fetcher=no_network)
             self.assertEqual(r["optional_backfill_network_years"],[])
+            self.assertEqual(r["collection_errors"],[])
             self.assertEqual(r["original_quarters_missing"],quarter_window())
             self.assertFalse(r["formal_Aplus"])
             r=collect(root,now=now+dt.timedelta(hours=4),fetcher=empty,
