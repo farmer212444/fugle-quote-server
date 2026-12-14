@@ -1,0 +1,212 @@
+{
+  "status": "DIAGNOSTIC_ONLY_NO_RERANKING",
+  "registration": "84c913b1e817dd9fc1f302b98f769b19df28dc96",
+  "registration_sha256": "43f85f43d14f7050c2a0a03246695549da30ec73a05ddd803f813a41bde1039c",
+  "runs": [
+    {
+      "commit": "7097548d18c0559dd4455004df92ddf6bd15dbf4",
+      "run_id": 49210103280,
+      "artifact_id": 16716292298,
+      "zip_sha256": "2dc2b5ce880221e4fd2c646bf65f64a52dd90b694160fd9cde737a5f0f23489e",
+      "report_sha256": "03dc64bf265d80ef794de6831541e2f7bbe1557e9efabf00889fb1e2104d00d3",
+      "estimate_vintage": "2026-12-14T12:09:19.637238+08:00"
+    },
+    {
+      "commit": "6cfe41fca766fd17400edd1ccd97ff64c52078ef",
+      "run_id": 49211106616,
+      "artifact_id": 16716529015,
+      "zip_sha256": "a3e5cfcee43a6983b4d7458eee0dcecd5f148cb1dd2fdc150732006cf4f30dbd",
+      "report_sha256": "119d772530c76cdd7431ad1cc01c8a65463f13a4ddc157a7a49f6b15dc482c74",
+      "estimate_vintage": "2026-12-14T12:17:32.382796+08:00"
+    }
+  ],
+  "report_path": "after/v880_full_results.json.gz",
+  "method": "Verify ZIP and both income originals. Use the isolated live probe, not the offline PR smoke fixture. Join all_model_rows on market/code. Require rankable, same vintage, target and close date, reference close equal to Dec 11 Git blob 5112c1369907034d0b17cc4a4e5cff52d316bb86 and tw_model_v880.expected_returns.prices(row) to pass. Keep all original cohort members and all exclusion reasons.",
+  "limits": "Two replays of the same sources, not independent samples. No November monthly refresh, no prospective execution evidence, no change to certified rankings, positions or registered weights.",
+  "observed": {
+    "model": "V8.10.8",
+    "model_code_sha256": "90396d21b1d2d0e6a8806836d0805f2c8974bd920825f3db95dc3a4ea3ca92b8",
+    "income_sha256": {
+      "TWSE_income": "994018c8b53c128dccd41de968b4761a7dd8e0eb7bf546c3315dd8bb92eb7321",
+      "TPEX_income": "717bfe1fab072931b70317133c851deee1a8203788a808cfc18b03c9056777df"
+    },
+    "reference_close": "2026-12-11",
+    "financial_period": "2026-Q3",
+    "revenue_month": "2026-10",
+    "tracked": 2007,
+    "before_rankable": 0,
+    "after_rankable": 773,
+    "issuer_originals_current_rankable": 0,
+    "valid_scenario_prices": 744,
+    "nonpositive_bear_eps_missing_bear_price": 29,
+    "top20_price_coverage": {
+      "value_quality": 5,
+      "value_quality_momentum": 2
+    },
+    "union_n": 28,
+    "union_price_coverage": 6,
+    "union_members": {
+      "TPEX/1593": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "TURNOVER_FILTER_BELOW_1M_TWD"
+        ]
+      },
+      "TPEX/3217": {
+        "scenario_prices_valid": true,
+        "exclusions": []
+      },
+      "TPEX/3303": {
+        "scenario_prices_valid": true,
+        "exclusions": []
+      },
+      "TPEX/4973": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      },
+      "TPEX/5351": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TPEX/6265": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "DISTRIBUTOR_UNIT_SPREAD_INVENTORY_CYCLE_REQUIRED",
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TPEX/6419": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      },
+      "TPEX/6716": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      },
+      "TPEX/6903": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "TAX_PARENT_EARNINGS_COMPONENTS_MISSING"
+        ]
+      },
+      "TPEX/8299": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      },
+      "TPEX/8390": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      },
+      "TPEX/8927": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TWSE/1307": {
+        "scenario_prices_valid": true,
+        "exclusions": []
+      },
+      "TWSE/2248": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TWSE/2344": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TWSE/2408": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TWSE/2451": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      },
+      "TWSE/3006": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TWSE/3617": {
+        "scenario_prices_valid": true,
+        "exclusions": []
+      },
+      "TWSE/4949": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TWSE/4967": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      },
+      "TWSE/6177": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PROJECT_DELIVERY_BACKLOG_REVENUE_SCHEDULE_REQUIRED",
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      },
+      "TWSE/6505": {
+        "scenario_prices_valid": true,
+        "exclusions": []
+      },
+      "TWSE/6902": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TWSE/6924": {
+        "scenario_prices_valid": true,
+        "exclusions": []
+      },
+      "TWSE/7750": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PE_SAMPLE_INSUFFICIENT"
+        ]
+      },
+      "TWSE/8271": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      },
+      "TWSE/9946": {
+        "scenario_prices_valid": false,
+        "exclusions": [
+          "PROJECT_DELIVERY_BACKLOG_REVENUE_SCHEDULE_REQUIRED",
+          "NEGATIVE_EXTRAPOLATED_OPEX_NOT_AN_ADMISSIBLE_BASE",
+          "EXTREME_VALUATION_OPERATING_BRIDGE_REQUIRED"
+        ]
+      }
+    }
+  },
+  "actual_net_return": null
+}
