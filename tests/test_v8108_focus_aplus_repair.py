@@ -176,6 +176,48 @@ class CertificationFocusTests(unittest.TestCase):
             self.assertIsNone(result["review_starter"]["gate_review_starter"])
             self.assertEqual(result["formal_Aplus_certificates_issued_by_this_report"],0)
 
+    def test_pending_rollover_verifies_expired_pdf_but_does_not_count_it(self):
+        from scripts.flytech_full_original_statements import MANIFEST, prior_manifest, quarter_window
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            self.rollover_fixture(root)
+            path=root/"rankings/latest_aplus_decision_lanes.json"
+            data=json.loads(path.read_text())
+            lane=next(x for x in data["issuers"] if x["code"]=="6206")
+            lane.update(reviewed_period="2026-Q3",valuation_period="2026-Q3")
+            put(path,data)
+            archive=prior_manifest(root)
+            for period in quarter_window("2026-Q2"):
+                raw=period.encode()
+                rel="evidence/v880/originals/6206/"+period+".pdf"
+                (root/rel).write_bytes(raw)
+                archive["documents"].append(dict(period=period,archive_path=rel,
+                    source_url="https://www.flytech.com.tw/data/investor_season/attached/1234567890123456789.pdf",
+                    sha256=hashlib.sha256(raw).hexdigest(),captured_at_utc=STAMP))
+            put(root/MANIFEST,archive)
+            with patch("scripts.flytech_full_original_statements.identity",
+                       return_value=dict(complete_statements_headings_observed=True)) as verify:
+                result=publish(root)
+                self.assertEqual(verify.call_count,8)
+                starter=result["review_starter"]
+                self.assertEqual(starter["historical_quarters_excluded"],["2024-Q3"])
+                self.assertEqual(starter["original_quarters_missing"],["2026-Q3"])
+                self.assertEqual(starter["original_eight_quarter_full_pdf_count_verified"],7)
+                self.assertEqual(result["formal_pass_added"],0)
+                self.assertEqual(len(starter["gate_review_starter"]),13)
+                for gate in starter["gate_review_starter"].values():
+                    self.assertEqual(gate["status"],"PENDING")
+                    self.assertNotIn("2024-Q3",[s["period"] for s in gate["sources"]])
+                old=archive["documents"][0]
+                for change,reason in (({"sha256":"0"*64},"PDF_ARCHIVE_HASH_MISMATCH"),
+                                      ({"source_url":"https://invalid.example/report.pdf"},"UNTRUSTED_ARCHIVE_RECORD"),
+                                      ({"period":"2024-Q2"},"UNTRUSTED_ARCHIVE_RECORD"),
+                                      ({"period":"2026-Q4"},"UNTRUSTED_ARCHIVE_RECORD")):
+                    archive["documents"][0]={**old,**change}
+                    put(root/MANIFEST,archive)
+                    with self.assertRaisesRegex(ValueError,reason):
+                        build(root)
+
     def test_rollover_still_rejects_bad_vintage_and_unknown_pending_reason(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);self.rollover_fixture(root)

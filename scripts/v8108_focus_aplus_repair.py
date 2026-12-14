@@ -74,8 +74,15 @@ def full_6206_starter(root,triage,lanes,manifest):
             "ORIGINALS_OR_TRIAGE_MISSING")
     # Quarterly FULL statements are a separate source class from presentations.
     # A signed eight-quarter gate must never be inferred from the three IR decks.
-    archived=verify_archive(root,prior_manifest(root),
-                            quarter_window(lanes["reviewed_period"]))
+    window=quarter_window(lanes["reviewed_period"])
+    # During a pending rollover the durable archive can lag exactly one
+    # quarter. Recheck *every* original, including the expired quarter.
+    # Only the current eight quarters may supply gate evidence.
+    allowed=window
+    if triage.get("status")=="INDEPENDENT_6206_VALUATION_PENDING":
+        allowed=quarter_window(window[-2])+[window[-1]]
+    verified=verify_archive(root,prior_manifest(root),allowed)
+    archived={p:doc for p,doc in verified.items() if p in window}
     full_documents=[]
     for period,item in sorted(archived.items()):
         full_documents.append(dict(
@@ -130,8 +137,8 @@ def full_6206_starter(root,triage,lanes,manifest):
         official_full_statement_originals=full_documents,
         gate_review_starter=starter,
         original_eight_quarter_full_pdf_count_verified=len(full_documents),
-        original_quarters_missing=[p for p in quarter_window(lanes["reviewed_period"])
-                                   if p not in archived],
+        historical_quarters_excluded=sorted(set(verified)-set(window)),
+        original_quarters_missing=[p for p in window if p not in archived],
         original_pdf_presentations_are_not_quarterly_statements=True,
         issuer_publication_PIT_verified=False,
         named_reviewer_complete=False,review_packs_written=False,
