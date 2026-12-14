@@ -2,6 +2,41 @@
   "status": "ARCHIVED_QUOTES_ONLY",
   "registration": "84c913b1e817dd9fc1f302b98f769b19df28dc96",
   "portfolio_reference_ntd": 10000000,
+  "tpex_opening_band_check": {
+    "source_captured_at": "2026-12-09T11:07:42.385516+00:00",
+    "source_sha256": "78bf20f409efb675cb8610663353eda0237d3436be727c02ccbf2f24eab6c9d2",
+    "examined": 625,
+    "missing_open": [
+      "TPEX/3115",
+      "TPEX/3171",
+      "TPEX/6512",
+      "TPEX/6542",
+      "TPEX/6692",
+      "TPEX/6929",
+      "TPEX/8284",
+      "TPEX/8444"
+    ],
+    "open_at_limit": {
+      "TPEX/3581": {
+        "side": "upper",
+        "open": 77.2
+      },
+      "TPEX/4577": {
+        "side": "upper",
+        "open": 104.0
+      },
+      "TPEX/5474": {
+        "side": "upper",
+        "open": 136.0
+      },
+      "TPEX/8088": {
+        "side": "upper",
+        "open": 33.55
+      }
+    },
+    "twse_checked": false,
+    "queue_position_verified": false
+  },
   "single_action_cross_check": {
     "id": "TWSE/6994",
     "cohort": "matched_equal_weight",

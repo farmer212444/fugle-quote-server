@@ -7,6 +7,7 @@ meta_alpha_dec10_capacity.BLOBS. The exchange payloads are gzip files.
 """
 import argparse
 import csv
+import datetime as dt
 import gzip
 import hashlib
 import io
@@ -21,6 +22,8 @@ from meta_alpha_paired_csv_replay import replay
 
 
 ARCHIVE = {
+    "09-receipt.json": "6dcbd942d2052f6137c63eb711ead2ee36108811",
+    "09-TPEX.gz": "3dd2df60f659f25317fde27e5968b861bea13e86",
     "10-early.json": "3b5c188a9ee3f1584383204476d900524fc887eb",
     "10-api-receipt.json": "afe3399e418a3c7f480c9ad91acf9cd8c695bcc4",
     "10-api-TWSE.gz": "68afd86bbb512756187ee922a6075a3239c325e9",
@@ -161,6 +164,39 @@ def verify_market(day, folder, etf, universe):
                        raw_sha256=identity["raw_hashes"], differences=differences)
 
 
+def tpex_opening_limits(folder, first, universe):
+    """Use the prior session's published bands, never infer queue priority."""
+    rec = archive("09-receipt.json", folder)
+    meta = rec["raw_archives"]["TPEX"]
+    stamp = dt.datetime.fromisoformat(rec["captured_at"])
+    check(rec["identity"]["date"] == "2026-12-09" and stamp.tzinfo is not None
+          and stamp < dt.datetime.fromisoformat("2026-12-10T09:00:00+08:00")
+          and meta["original_sha256"] == rec["identity"]["raw_hashes"]["TPEX"],
+          "Missing pre-entry limits")
+    expected = {k for k in universe if k.startswith("TPEX/")}
+    seen, limits, missing = set(), {}, []
+    for row in archive("09-TPEX.gz", folder, meta):
+        key = "TPEX/" + row["SecuritiesCompanyCode"]
+        if key not in expected:
+            continue
+        check(key not in seen and row["Date"] == "1151209", "Limit key " + key)
+        seen.add(key)
+        low, high = number(row["NextLimitDown"]), number(row["NextLimitUp"])
+        check(low is not None and high is not None and 0 < low < high, "Invalid band " + key)
+        quote = first[key]["open"]
+        if quote is None:
+            missing.append(key)
+            continue
+        price = Decimal(str(quote))
+        check(low <= price <= high, "Price outside prior band " + key)
+        if price in (low, high):
+            limits[key] = dict(side="upper" if price == high else "lower", open=quote)
+    check(seen == expected, "Incomplete TPEx limit coverage")
+    return dict(source_captured_at=rec["captured_at"], source_sha256=meta["original_sha256"],
+                examined=len(seen)-len(missing), missing_open=sorted(missing),
+                open_at_limit=limits, twse_checked=False, queue_position_verified=False)
+
+
 def report(folder):
     reg = json.loads(read_blob("registration.json", folder))
     p = reg["portfolios"]
@@ -203,6 +239,7 @@ def report(folder):
                  manual_lookup=True, entitlement_shares=None, cash_receivable=None)
     return dict(status="ARCHIVED_QUOTES_ONLY", registration=REGISTRATION,
                 portfolio_reference_ntd=reg["portfolio_reference_ntd"],
+                tpex_opening_band_check=tpex_opening_limits(folder, first, universe),
                 single_action_cross_check=event,
                 ordered_top20_matches=list(names), overlap=len(overlap), fields=FIELDS,
                 etf_original_sha256=etf_receipt["original_response_sha256"],
