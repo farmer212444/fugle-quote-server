@@ -223,6 +223,56 @@ class FlytechOriginalsTest(unittest.TestCase):
                 collect(root,max_new=6,fetcher=fake_fetch,
                         twse_fetcher=unavailable_twse)
 
+    def test_completed_original_window_skips_all_network_but_checks_archive(self):
+        def all_links(url,cap):
+            if url.endswith(".pdf"):
+                return b"%PDF-1.4 test pdf with signed synthetic hash %%EOF"
+            year=int(url[-4:])
+            quarters={2026:[1,2],2025:[1,2,3,4],2024:[3,4]}[year]
+            return b"<html>"+b"".join(table("一二三四"[q-1],str(year)+str(q)+"1234567890")
+                                      for q in quarters)+b"</html>"
+        def no_network(*args,**kwargs):
+            self.fail("Completed window must not request network data")
+        with tempfile.TemporaryDirectory() as tmp,patch(
+            "scripts.flytech_full_original_statements.identity",side_effect=ident):
+            root=Path(tmp)
+            for _ in range(2):
+                collect(root,max_new=5,fetcher=all_links,twse_fetcher=no_network)
+            r=collect(root,fetcher=no_network,ajaxer=no_network,twse_fetcher=no_network)
+            self.assertEqual(r["original_full_statements_archived"],8)
+            self.assertEqual(r["optional_backfill_network_years"],[])
+            self.assertEqual(r["collection_errors"],[])
+            self.assertEqual(r["newly_downloaded_quarters"],0)
+            self.assertEqual(r["formal_gate_passes_issued"],0)
+
+    def test_failed_quarters_park_persistently_and_resume_only_by_explicit_period(self):
+        def empty(url,cap):
+            return b"<html>No usable quarterly links</html>"
+        def no_network(*args,**kwargs):
+            self.fail("Parked quarters must not request network data")
+        now=dt.datetime(2026,12,14,1,tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            for i in range(3):
+                r=collect(root,now=now+dt.timedelta(hours=i),fetcher=empty,
+                          twse_fetcher=unavailable_twse,twse_max_probes=8)
+            self.assertEqual(r["optional_backfill_parked_quarters"],quarter_window())
+            r=collect(root,now=now+dt.timedelta(hours=3),fetcher=no_network,
+                      ajaxer=no_network,twse_fetcher=no_network)
+            self.assertEqual(r["optional_backfill_network_years"],[])
+            self.assertEqual(r["collection_errors"],[])
+            self.assertEqual(r["original_quarters_missing"],quarter_window())
+            self.assertFalse(r["formal_Aplus"])
+            r=collect(root,now=now+dt.timedelta(hours=4),fetcher=empty,
+                      twse_fetcher=unavailable_twse,resume_parked=["2026-Q2"])
+            self.assertEqual(r["optional_backfill_network_years"],[2026])
+            self.assertEqual(r["twse_quarters_attempted"],["2026-Q2"])
+            self.assertEqual(len(r["optional_backfill_parked_quarters"]),7)
+            m=json.loads((root/"evidence/v880/originals/6206/full_statements/manifest.json").read_text())
+            row=m["optional_backfill_attempts"]["2026-Q2"]
+            self.assertEqual(row["failed_cycles"],1)
+            self.assertEqual(row["previous_exhaustions"][0]["failed_cycles"],3)
+
     def test_no_source_links_is_evidence_pending_not_zero_quality(self):
         def empty_index(url,cap):
             return b"<html>Year 2026, records not reachable in static HTML</html>"
