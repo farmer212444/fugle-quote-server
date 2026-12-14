@@ -2,7 +2,7 @@
 """9 0056 financial constituents: dated, secondary BVPS plus *reverse* ROE hurdle.
 
 No fair-price, return target, actual clean-surplus ROE, A+ upgrade or bank PB
-certification is produced. Financial sector remains outside the 34-stock Base
+certification is produced. Financial sector remains outside the dated Base
 ranking until original common-equity and sustainable 2027 ROE are certified.
 """
 import argparse
@@ -185,7 +185,7 @@ def write_report(data,path):
         lines+=["","BVPS為第三方StatementDog對2026Q2財報的整理（非原始MOPS稽核簽章），"
             "各來源由紀錄中的發行人網址核對；H1 EPS及表列日期收盤價係本模型具SHA的官方標準化資料。",
             "保險業OCI、持股淨值、資本適足率、稀釋及除權息使跨產業P/B不可直接排名。",
-            "正式2027 EPS、BVPS、合理P/B、合理價與漲幅**全部維持空值**；不變更原34檔排名、A+或宣稱勝過0056。",""]
+            "正式2027 EPS、BVPS、合理P/B、合理價與漲幅**全部維持空值**；不變更原可比股排名、A+或宣稱勝過0056。",""]
         text="\n".join(lines)
     path.write_text(text,encoding="utf-8")
 

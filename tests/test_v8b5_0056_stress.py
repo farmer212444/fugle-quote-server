@@ -15,12 +15,22 @@ class Fund0056EPSStressTests(unittest.TestCase):
     def setUpClass(cls):
         cls.report=audit_0056(ROOT)
 
-    def test_all_34_rows_present_exact_constituents(self):
+    def test_exact_constituent_partition_at_each_vintage(self):
         r=self.report
         self.assertEqual(r['tracked_etf_holdings_count'],50)
-        self.assertEqual(r['base_price_rankable_count'],34)
-        self.assertEqual(r['not_rankable_count'],16)
-        self.assertEqual(len(r['all_34_ranked']),34)
+        holdings,compact,full=load_inputs(ROOT)
+        codes={x['code'] for x in holdings['positions']}
+        self.assertEqual(len(codes),50)
+        expected={x['code'] for x in full['all_model_rows']
+                  if x['code'] in codes and x.get('rankable') is True}
+        # all_34_ranked is a legacy key, not a constant coverage promise.
+        self.assertCountEqual([x['code'] for x in r['all_34_ranked']],expected)
+        self.assertCountEqual([x['code'] for x in r['not_rankable']],codes-expected)
+        self.assertEqual(r['base_price_rankable_count'],len(expected))
+        self.assertEqual(r['not_rankable_count'],50-len(expected))
+        if compact['full_results']['sha256']=='2bf3f2e253a048d9b5187022d3d2a465b7c3f8f1ab0319b2b5c20a91a1f3dbac':
+            self.assertEqual(len(expected),34)
+            self.assertTrue({'2317','2376','2382'}<=expected)
         self.assertEqual(len(r['top10']),10)
         self.assertTrue(r['original_base_ranking_and_targets_unchanged'])
         self.assertTrue(r['no_formal_gate_pass_granted'])
@@ -33,8 +43,18 @@ class Fund0056EPSStressTests(unittest.TestCase):
         rows={x['code']:x for x in self.report['all_34_ranked']}
         _,_,full=load_inputs(ROOT)
         forecasts={r['code']:r for r in full['all_model_rows']}
+        import json
+        source=json.loads((ROOT/'fundamentals/2026-Q2/TWSE_income.json').read_text())
+        historical={r['code']:r['basic_eps_ytd'] for r in source['rows']}
+        excluded={r['code']:r for r in self.report['not_rankable']}
         for code,h1 in {'2317':7.84,'2376':17.73,'2382':12.93}.items():
-            row=rows[code]
+            self.assertEqual(historical[code],h1)
+            if code not in rows:
+                self.assertFalse(forecasts[code]['rankable'])
+                self.assertTrue(excluded[code]['reason'])
+                self.assertEqual(excluded[code]['reason'],forecasts[code]['exclusion_reasons'])
+        for code,row in rows.items():
+            h1=historical[code]
             self.assertEqual(row['h1_2026_basic_eps'],h1)
             self.assertEqual(row['forward_2027_eps'],forecasts[code]['base']['eps'])
             stretch=100*(forecasts[code]['base']['eps']/(2*h1)-1)
@@ -71,7 +91,8 @@ class Fund0056EPSStressTests(unittest.TestCase):
             write_report(self.report,path)
             self.assertEqual(first,path.read_bytes())
             text=path.with_suffix('.md').read_text(encoding='utf-8')
-            self.assertIn('鴻海',text)
+            self.assertIn(self.report['top10'][0]['name'],text)
+            self.assertIn(f"{self.report['base_price_rankable_count']}檔可比股中",text)
             self.assertIn('EPS和合理PE各下修20%',text)
             self.assertIn('正式A+沒有新增',text)
 
