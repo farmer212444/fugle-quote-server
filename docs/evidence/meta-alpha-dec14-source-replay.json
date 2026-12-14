@@ -1,0 +1,174 @@
+{
+  "status": "ARCHIVED_QUOTES_ONLY",
+  "registration": "84c913b1e817dd9fc1f302b98f769b19df28dc96",
+  "portfolio_reference_ntd": 10000000,
+  "single_action_cross_check": {
+    "id": "TWSE/6994",
+    "cohort": "matched_equal_weight",
+    "ex_date": "2026-12-11",
+    "prior_close": 15.65,
+    "gross_dividend_ntd_per_share": "0.606700",
+    "source": "https://www.twse.com.tw/rwd/zh/exRight/TWT49U?endDate=20261211&response=html&startDate=20261211",
+    "manual_lookup": true,
+    "entitlement_shares": null,
+    "cash_receivable": null
+  },
+  "ordered_top20_matches": [
+    "value_quality",
+    "value_quality_momentum"
+  ],
+  "overlap": 12,
+  "fields": [
+    "open",
+    "close",
+    "volume_shares",
+    "turnover_ntd"
+  ],
+  "etf_original_sha256": "efb48fceef3d3a5c6c6e0eba5d6649cd50513016712d559c05a50ec0713a2b9b",
+  "etf_captured_at": "2026-12-11T16:17:34.001640+00:00",
+  "etf_rows_checked": 9,
+  "etf_source": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=0050&response=json",
+  "entry_20261210": {
+    "captured_at": "2026-12-10T14:20:11.849209+00:00",
+    "sources": {
+      "TWSE": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261210&type=ALLBUT0999&response=json",
+      "TPEX": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+    },
+    "api_captured_at": "2026-12-10T22:56:38.719743+00:00",
+    "api_twse": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
+    "api_twse_sha256": "70edebbce712f8e63e90d7f69152b997334c2ce67ef42997d7d676e8b71fbe63",
+    "rows_by_market": {
+      "TPEX": 898,
+      "TWSE": 1097
+    },
+    "checked_registered_instruments": 1472,
+    "raw_sha256": {
+      "TWSE": "3bb31086b5e4bbb3da632933ab4f7cc9c735c2a193cda5dc175b4ad579709749",
+      "TPEX": "b41618ca9276933bd85e6bb861823888a35146a31257a66c60f9c161dc685320"
+    },
+    "differences": [
+      {
+        "id": "TWSE/1470",
+        "outside_registered_cohorts": true,
+        "MI_INDEX_volume_turnover": [
+          0,
+          0
+        ],
+        "STOCK_DAY_ALL_volume_turnover": [
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  "mark_20261211": {
+    "captured_at": "2026-12-11T14:56:20.346718+00:00",
+    "sources": {
+      "TWSE": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261211&type=ALLBUT0999&response=json",
+      "TPEX": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+    },
+    "api_captured_at": "2026-12-11T23:39:04.413828+00:00",
+    "api_twse": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
+    "api_twse_sha256": "2d4c82deccdc7c112f0ba36a9c0f04cfd16c404d52b3ba4316e4f0fd28e25ef6",
+    "rows_by_market": {
+      "TPEX": 898,
+      "TWSE": 1097
+    },
+    "checked_registered_instruments": 1472,
+    "raw_sha256": {
+      "TWSE": "8479fd7ba66cd08a248271f9db2f38a82ba82471a496181d040c5bdf7c205e08",
+      "TPEX": "38c479bbee77fca30618d719c519add53345892f9ca8b4f2ea99cebcd0743255"
+    },
+    "differences": []
+  },
+  "cohorts": {
+    "value_quality": {
+      "n": 20,
+      "quote_pairs": 20,
+      "provably_below_target_count": 13,
+      "minimum_residual_cash_ntd": 4954158.28,
+      "unassessed_capacity_count": 0,
+      "missing_entry_open": [],
+      "missing_mark_close": [],
+      "verified_auction_shares": null,
+      "actual_fills": null,
+      "actual_cash": null,
+      "net_nav": null,
+      "net_total_return": null,
+      "excess_return": null
+    },
+    "value_quality_momentum": {
+      "n": 20,
+      "quote_pairs": 20,
+      "provably_below_target_count": 10,
+      "minimum_residual_cash_ntd": 3333958.14,
+      "unassessed_capacity_count": 0,
+      "missing_entry_open": [],
+      "missing_mark_close": [],
+      "verified_auction_shares": null,
+      "actual_fills": null,
+      "actual_cash": null,
+      "net_nav": null,
+      "net_total_return": null,
+      "excess_return": null
+    },
+    "matched_equal_weight": {
+      "n": 1471,
+      "quote_pairs": 1448,
+      "provably_below_target_count": 291,
+      "minimum_residual_cash_ntd": 1118631.24,
+      "unassessed_capacity_count": 10,
+      "missing_entry_open": [
+        "TPEX/3115",
+        "TPEX/3171",
+        "TPEX/6512",
+        "TPEX/6542",
+        "TPEX/6692",
+        "TPEX/6929",
+        "TPEX/8284",
+        "TPEX/8444",
+        "TWSE/1423",
+        "TWSE/8482"
+      ],
+      "missing_mark_close": [
+        "TPEX/3492",
+        "TPEX/3646",
+        "TPEX/4183",
+        "TPEX/4728",
+        "TPEX/5310",
+        "TPEX/5345",
+        "TPEX/6228",
+        "TPEX/6246",
+        "TPEX/6856",
+        "TPEX/6904",
+        "TPEX/6953",
+        "TPEX/8416",
+        "TPEX/9950"
+      ],
+      "verified_auction_shares": null,
+      "actual_fills": null,
+      "actual_cash": null,
+      "net_nav": null,
+      "net_total_return": null,
+      "excess_return": null
+    },
+    "etf": {
+      "n": 1,
+      "quote_pairs": 1,
+      "provably_below_target_count": 0,
+      "minimum_residual_cash_ntd": 0.0,
+      "unassessed_capacity_count": 0,
+      "missing_entry_open": [],
+      "missing_mark_close": [],
+      "verified_auction_shares": null,
+      "actual_fills": null,
+      "actual_cash": null,
+      "net_nav": null,
+      "net_total_return": null,
+      "excess_return": null
+    }
+  },
+  "corporate_actions_complete": false,
+  "certification": false,
+  "interpretation": "Opening auction volume, eligibility, queues and actions unverified. Daily volume only bounds capacity. Cash floors are lower bounds, not balances. Missing opens do not roll forward. No result at 21/63 sessions or 12 months."
+}
