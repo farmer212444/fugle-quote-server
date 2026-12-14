@@ -420,7 +420,7 @@ def build_progress(root):
         if is_high and not evaluated["formal_Aplus"]:
             counts["high_upside_formal_pending"]+=1
         if evaluated["formal_Aplus"]:counts["formal_Aplus_total"]+=1
-        if (is_high or profile is not None or code in ("2330","6206","9802")):
+        if (is_high or profile is not None or code in ("2317","6206","2330","2376","9802")):
             issuer_reports.append(dict(code=code,name=item.get("name"),market=item.get("market"),
                  research_upside_pct=round(upside,2) if upside is not None else None,
                  financial_period=issuer_period,reviewed_financial_period=row.get("reviewed_financial_period",period),
@@ -487,7 +487,7 @@ def render_md(r, admitted):
       "## 個股工作進度（前30檔及指定關注）","",
       "|股票|模型漲幅|正式通過|正式失敗|待驗|目前已有的資料|",
       "|---|---:|---:|---:|---:|---|"]
-    keep=rows[:30]+[x for x in rows[30:] if x["code"] in ("2330","6206","9802")]
+    keep=rows[:30]+[x for x in rows[30:] if x["code"] in ("2317","6206","2330","2376","9802")]
     for x in keep:
         stages=x["gate_stage"]
         observable=[]
