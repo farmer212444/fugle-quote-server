@@ -194,6 +194,23 @@ class GateAdmissionTests(unittest.TestCase):
         self.assertEqual(report['gate_summary']['forecast_bridge']['NOT_EVALUATED'],1)
         self.assertIn('無可比估值',mod.render_md(report,[]))
 
+    def test_all_five_focus_issuers_remain_visible_without_comparable_valuation(self):
+        research=dict(model='V8.10.2',estimate_vintage=STAMP,financial_last_quarter='2026-Q2',
+                      asof_price_date='2026-10-19',formal_Aplus_count=0,data_scope={'model_rows':6})
+        codes=['2317','6206','2330','2376','9802','1111']
+        dispatch=dict(vintage=STAMP,price_date='2026-10-19',tracked_issuer_count=6,
+                      eligible_research_count=0,
+                      all_issuer_jobs=[dict(code=code,name=code,market='TWSE',research_upside_pct=None)
+                                       for code in codes])
+        probe=dict(estimate_vintage=STAMP,asof_price_date='2026-10-19',top_priority_evidence=[])
+        self.save_snapshot(research,dispatch,probe)
+        report=mod.build_progress(self.root)
+        self.assertEqual({x['code'] for x in report['issuer_diagnostics']},set(codes[:-1]))
+        self.assertEqual(report['not_evaluated_issuer_count'],6)
+        self.assertEqual(report['formally_certified_Aplus_in_report'],0)
+        self.assertTrue(all(not x['formal_Aplus'] and x['research_upside_pct'] is None
+                            for x in report['issuer_diagnostics']))
+
     def test_progress_rejects_modified_full_snapshot(self):
         self.progress_fixture()
         (self.root/'rankings/v880_full_results.json.gz').write_bytes(b'tampered')
