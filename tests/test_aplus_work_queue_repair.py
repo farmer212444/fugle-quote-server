@@ -31,6 +31,20 @@ class AplusQueueRepairTests(unittest.TestCase):
         ]
         return progress,research
 
+    def test_five_focus_issuers_use_explicit_review_order_not_price_order(self):
+        progress,research=self.make_inputs()
+        template=progress['issuer_diagnostics'][0]
+        for code,upside in [('2317',5.0),('2376',10.0),('1111',150.0)]:
+            item=copy.deepcopy(template)
+            item.update(code=code,name=code,research_upside_pct=upside)
+            progress['issuer_diagnostics'].append(item)
+        report=build_queue(progress,research)
+        self.assertEqual([r['code'] for r in report['issuer_jobs']],
+                         ['2317','6206','2330','2376','9802','1111'])
+        self.assertEqual(report['certificates_issued'],0)
+        self.assertEqual(report['formal_gate_decisions_changed'],0)
+        self.assertNotIn('2376',[r['code'] for r in report['aplus_repair']['verification_priority']])
+
     def test_captured_originals_are_reviewed_instead_of_recollected(self):
         progress,research=self.make_inputs()
         original=copy.deepcopy(progress)
