@@ -1,8 +1,8 @@
 {
   "schema": "RETURN_MODEL_SEARCH_STATUS_V1",
-  "observed_at": "2026-12-15T07:15:21.047230+00:00",
+  "observed_at": "2026-12-15T09:09:14.352570+00:00",
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-15T15:14:33.954182+08:00",
+  "estimate_vintage": "2026-12-15T17:08:07.714472+08:00",
   "asof_price_date": "2026-12-15",
   "experiment_id": "search-1bd7a00c1991103076642296",
   "registered_at": "2026-11-10T01:49:47.010246+00:00",
@@ -2939,23 +2939,23 @@
     }
   ],
   "family_count": 5,
-  "source_universe_count": 721,
+  "source_universe_count": 717,
   "feature_coverage": {
-    "forward_upside_pct": 721,
-    "revenue_acceleration_pp": 721,
-    "gross_margin_delta_pp": 721,
-    "ocf_to_sales": 721,
+    "forward_upside_pct": 717,
+    "revenue_acceleration_pp": 717,
+    "gross_margin_delta_pp": 717,
+    "ocf_to_sales": 717,
     "momentum_63_21_pct": 0
   },
-  "adv20_coverage": 371,
+  "adv20_coverage": 369,
   "input_coverage_by_market": {
     "TPEX": {
-      "source_universe_count": 271,
-      "adv20_coverage": 256
+      "source_universe_count": 269,
+      "adv20_coverage": 255
     },
     "TWSE": {
-      "source_universe_count": 450,
-      "adv20_coverage": 115
+      "source_universe_count": 448,
+      "adv20_coverage": 114
     }
   },
   "horizon_reports": [
@@ -5492,11 +5492,6 @@
       "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
     },
     {
-      "code": "6274",
-      "feature": "adv20_ntd",
-      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
-    },
-    {
       "code": "6664",
       "feature": "adv20_ntd",
       "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
@@ -7967,17 +7962,6 @@
     },
     {
       "market": "TPEX",
-      "code": "6274",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "6275",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -8500,16 +8484,6 @@
     {
       "market": "TPEX",
       "code": "6821",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "6844",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -9184,16 +9158,6 @@
     },
     {
       "market": "TWSE",
-      "code": "1459",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "1464",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -9700,16 +9664,6 @@
       "code": "1786",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1795",
-      "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -10838,17 +10792,6 @@
     },
     {
       "market": "TWSE",
-      "code": "2608",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "2609",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -11495,6 +11438,16 @@
       "code": "3257",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TWSE",
+      "code": "3305",
+      "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -13788,17 +13741,17 @@
     }
   ],
   "input_repair_counts": {
-    "OFFICIAL_20_SESSION_TURNOVER_HISTORY": 350,
-    "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW": 721
+    "OFFICIAL_20_SESSION_TURNOVER_HISTORY": 348,
+    "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW": 717
   },
   "input_repair_queue_is_not_certified_source_data": true,
   "all_registered_search_trials": 8880,
   "current_research_screens": {
     "schema": "CURRENT_REGISTERED_RESEARCH_SCREENS_V1",
     "model": "V8.10.8",
-    "estimate_vintage": "2026-12-15T15:14:33.954182+08:00",
+    "estimate_vintage": "2026-12-15T17:08:07.714472+08:00",
     "asof_price_date": "2026-12-15",
-    "features_checked_at": "2026-12-15T07:15:19.699470+00:00",
+    "features_checked_at": "2026-12-15T09:09:12.295851+00:00",
     "experiment_id": "search-1bd7a00c1991103076642296",
     "screens": [
       {
@@ -13823,7 +13776,7 @@
         "positions": [],
         "cash_weight": null,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 517,
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 513,
           "REQUIRED_FEATURE_MISSING": 204
         },
         "status": "INPUT_COVERAGE_INCOMPLETE_NOT_A_PERFORMANCE_CANDIDATE"
@@ -13846,208 +13799,23 @@
         "inputs_ready": true,
         "positions": [
           {
-            "code": "1709",
-            "market": "TWSE",
-            "industry": "化學工業",
-            "weight": 0.1,
-            "score": 0.9458128078817734,
-            "name": "和益",
-            "reference_close": 33.35,
-            "price_date": "2026-12-15",
-            "financial_period": "2026-Q3",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 86.67578176079986,
-            "bear_price_upside_pct": -3.0722370353637563,
-            "eps_pe_each_minus20_price_upside_pct": 19.472500326911923,
-            "adv20_ntd": 248169671.0,
-            "features": {
-              "forward_upside_pct": 86.67578176079986,
-              "revenue_acceleration_pp": 52.85912832220008,
-              "gross_margin_delta_pp": 14.328491029628701,
-              "ocf_to_sales": 0.0852170071256071,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "6505",
-            "market": "TWSE",
-            "industry": "油電燃氣業",
-            "weight": 0.1,
-            "score": 0.9359605911330049,
-            "name": "台塑化",
-            "reference_close": 70.9,
-            "price_date": "2026-12-15",
-            "financial_period": "2026-Q3",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 110.5262330770783,
-            "bear_price_upside_pct": -73.55110819055423,
-            "eps_pe_each_minus20_price_upside_pct": 34.736789169330116,
-            "adv20_ntd": 1342365816.5,
-            "features": {
-              "forward_upside_pct": 110.5262330770783,
-              "revenue_acceleration_pp": 49.45007508899163,
-              "gross_margin_delta_pp": 12.022915978014858,
-              "ocf_to_sales": 0.08126480500736918,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "6538",
-            "market": "TPEX",
-            "industry": "電子零組件業",
-            "weight": 0.1,
-            "score": 0.9285714285714286,
-            "name": "倉和",
-            "reference_close": 182.5,
-            "price_date": "2026-12-15",
-            "financial_period": "2026-Q3",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -58.819154426210886,
-            "bear_price_upside_pct": -86.70033984440529,
-            "eps_pe_each_minus20_price_upside_pct": -73.64425883277497,
-            "adv20_ntd": 443812524.5,
-            "features": {
-              "forward_upside_pct": -58.819154426210886,
-              "revenue_acceleration_pp": 48.203057208691206,
-              "gross_margin_delta_pp": 11.249245911132022,
-              "ocf_to_sales": 0.029773819223019075,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
-              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "3219",
-            "market": "TPEX",
-            "industry": "其他電子業",
-            "weight": 0.1,
-            "score": 0.9187192118226601,
-            "name": "倚強科",
-            "reference_close": 68.7,
-            "price_date": "2026-12-15",
-            "financial_period": "2026-Q3",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 79.07038774856454,
-            "bear_price_upside_pct": -11.979525129897228,
-            "eps_pe_each_minus20_price_upside_pct": 14.605048159081303,
-            "adv20_ntd": 73723987.5,
-            "features": {
-              "forward_upside_pct": 79.07038774856454,
-              "revenue_acceleration_pp": 144.78841492763945,
-              "gross_margin_delta_pp": 5.042217125937376,
-              "ocf_to_sales": 0.000659695686699479,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
-              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
             "code": "1303",
             "market": "TWSE",
             "industry": "塑膠工業",
             "weight": 0.1,
-            "score": 0.8990147783251232,
+            "score": 0.9261083743842364,
             "name": "南亞",
             "reference_close": 186.5,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -59.99544411746933,
-            "bear_price_upside_pct": -86.79067944888834,
-            "eps_pe_each_minus20_price_upside_pct": -74.39708423518037,
+            "base_price_upside_pct": -57.63551359349422,
+            "bear_price_upside_pct": -86.01427150922994,
+            "eps_pe_each_minus20_price_upside_pct": -72.8867286998363,
             "adv20_ntd": 18721801028.5,
             "features": {
-              "forward_upside_pct": -59.99544411746933,
-              "revenue_acceleration_pp": 34.08465940041312,
+              "forward_upside_pct": -57.63551359349422,
+              "revenue_acceleration_pp": 45.515614526458805,
               "gross_margin_delta_pp": 11.131299408529074,
               "ocf_to_sales": 0.10207101278119086,
               "momentum_63_21_pct": null
@@ -14077,25 +13845,162 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "6532",
-            "market": "TPEX",
-            "industry": "半導體業",
+            "code": "1709",
+            "market": "TWSE",
+            "industry": "化學工業",
             "weight": 0.1,
-            "score": 0.8866995073891626,
-            "name": "瑞耘",
-            "reference_close": 71.8,
+            "score": 0.9211822660098522,
+            "name": "和益",
+            "reference_close": 33.35,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 101.29683945643548,
-            "bear_price_upside_pct": 55.48329953070545,
-            "eps_pe_each_minus20_price_upside_pct": 28.82997725211871,
-            "adv20_ntd": 27367674.5,
+            "base_price_upside_pct": 96.24012592733023,
+            "bear_price_upside_pct": 2.0289560804735984,
+            "eps_pe_each_minus20_price_upside_pct": 25.593680593491342,
+            "adv20_ntd": 248169671.0,
             "features": {
-              "forward_upside_pct": 101.29683945643548,
-              "revenue_acceleration_pp": 71.60200282014722,
-              "gross_margin_delta_pp": 4.721649719174604,
-              "ocf_to_sales": 0.1469075769917475,
+              "forward_upside_pct": 96.24012592733023,
+              "revenue_acceleration_pp": 41.54876324276896,
+              "gross_margin_delta_pp": 14.328491029628701,
+              "ocf_to_sales": 0.0852170071256071,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "5536",
+            "market": "TPEX",
+            "industry": "其他電子業",
+            "weight": 0.1,
+            "score": 0.9088669950738917,
+            "name": "聖暉*",
+            "reference_close": 634.0,
+            "price_date": "2026-12-15",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 97.35401113764237,
+            "bear_price_upside_pct": 15.906167963362838,
+            "eps_pe_each_minus20_price_upside_pct": 26.306567128091118,
+            "adv20_ntd": 633306599.5,
+            "features": {
+              "forward_upside_pct": 97.35401113764237,
+              "revenue_acceleration_pp": 92.27708032007371,
+              "gross_margin_delta_pp": 4.978358403437596,
+              "ocf_to_sales": 0.11296755902020655,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "3624",
+            "market": "TPEX",
+            "industry": "電子零組件業",
+            "weight": 0.1,
+            "score": 0.896551724137931,
+            "name": "光頡",
+            "reference_close": 87.6,
+            "price_date": "2026-12-15",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 61.61458855052777,
+            "bear_price_upside_pct": -10.695266769297074,
+            "eps_pe_each_minus20_price_upside_pct": 3.4333366723377834,
+            "adv20_ntd": 518680323.0,
+            "features": {
+              "forward_upside_pct": 61.61458855052777,
+              "revenue_acceleration_pp": 42.254811182895814,
+              "gross_margin_delta_pp": 7.917854557051962,
+              "ocf_to_sales": 0.23978558622108573,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "6505",
+            "market": "TWSE",
+            "industry": "油電燃氣業",
+            "weight": 0.1,
+            "score": 0.8817733990147782,
+            "name": "台塑化",
+            "reference_close": 70.9,
+            "price_date": "2026-12-15",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 117.70910603019429,
+            "bear_price_upside_pct": -72.70843838435245,
+            "eps_pe_each_minus20_price_upside_pct": 39.33382785932436,
+            "adv20_ntd": 1342365816.5,
+            "features": {
+              "forward_upside_pct": 117.70910603019429,
+              "revenue_acceleration_pp": 24.654868081388926,
+              "gross_margin_delta_pp": 12.022915978014858,
+              "ocf_to_sales": 0.08126480500736918,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
@@ -14126,19 +14031,19 @@
             "market": "TPEX",
             "industry": "其他",
             "weight": 0.1,
-            "score": 0.8842364532019704,
+            "score": 0.8719211822660098,
             "name": "大甲",
             "reference_close": 127.5,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -54.17055904397849,
-            "bear_price_upside_pct": -74.16258188722094,
-            "eps_pe_each_minus20_price_upside_pct": -70.66915778814624,
+            "base_price_upside_pct": -50.52747312846142,
+            "bear_price_upside_pct": -72.03914565899325,
+            "eps_pe_each_minus20_price_upside_pct": -68.33758280221531,
             "adv20_ntd": 313059716.0,
             "features": {
-              "forward_upside_pct": -54.17055904397849,
-              "revenue_acceleration_pp": 58.52842511532481,
+              "forward_upside_pct": -50.52747312846142,
+              "revenue_acceleration_pp": 54.0485499347136,
               "gross_margin_delta_pp": 4.985913498590044,
               "ocf_to_sales": -0.012780611996132361,
               "momentum_63_21_pct": null
@@ -14169,25 +14074,25 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "3624",
+            "code": "6173",
             "market": "TPEX",
             "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.8842364532019704,
-            "name": "光頡",
-            "reference_close": 87.6,
+            "score": 0.8669950738916257,
+            "name": "信昌電",
+            "reference_close": 139.0,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 53.047635449556374,
-            "bear_price_upside_pct": -15.544208021239637,
-            "eps_pe_each_minus20_price_upside_pct": -2.0495133122839237,
-            "adv20_ntd": 518680323.0,
+            "base_price_upside_pct": 8.74557623431218,
+            "bear_price_upside_pct": -30.06333763108584,
+            "eps_pe_each_minus20_price_upside_pct": -30.402831210040205,
+            "adv20_ntd": 800709151.5,
             "features": {
-              "forward_upside_pct": 53.047635449556374,
-              "revenue_acceleration_pp": 34.60514280284306,
-              "gross_margin_delta_pp": 7.917854557051962,
-              "ocf_to_sales": 0.23978558622108573,
+              "forward_upside_pct": 8.74557623431218,
+              "revenue_acceleration_pp": 30.560542712968857,
+              "gross_margin_delta_pp": 6.898241979867192,
+              "ocf_to_sales": 0.1664738424293353,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
@@ -14214,23 +14119,119 @@
             "calibrated_win_probability": null
           },
           {
+            "code": "3455",
+            "market": "TPEX",
+            "industry": "光電業",
+            "weight": 0.1,
+            "score": 0.8620689655172413,
+            "name": "由田",
+            "reference_close": 124.0,
+            "price_date": "2026-12-15",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": -91.12907846358218,
+            "bear_price_upside_pct": -97.31674284114558,
+            "eps_pe_each_minus20_price_upside_pct": -94.3226102166926,
+            "adv20_ntd": 101267356.5,
+            "features": {
+              "forward_upside_pct": -91.12907846358218,
+              "revenue_acceleration_pp": 68.31738818459931,
+              "gross_margin_delta_pp": 3.9969404866102787,
+              "ocf_to_sales": -0.23520937945208678,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "TAX_RATE_20PCT_SENSITIVITY_NOT_VERIFIED",
+              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
+              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE",
+              "BASE_PROFIT_MAJORITY_FROM_NONOPERATING_ASSUMPTION_COMPONENT_REVIEW_REQUIRED",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "6221",
+            "market": "TPEX",
+            "industry": "資訊服務業",
+            "weight": 0.1,
+            "score": 0.8620689655172413,
+            "name": "晉泰",
+            "reference_close": 50.1,
+            "price_date": "2026-12-15",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": -30.22109519015568,
+            "bear_price_upside_pct": -67.7511370912654,
+            "eps_pe_each_minus20_price_upside_pct": -55.34150092169963,
+            "adv20_ntd": 156854487.5,
+            "features": {
+              "forward_upside_pct": -30.22109519015568,
+              "revenue_acceleration_pp": 184.1823910989219,
+              "gross_margin_delta_pp": 3.342562789095788,
+              "ocf_to_sales": 0.10058361195968538,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
             "code": "3141",
             "market": "TPEX",
             "industry": "半導體業",
             "weight": 0.1,
-            "score": 0.8768472906403941,
+            "score": 0.8571428571428572,
             "name": "晶宏",
             "reference_close": 55.5,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 25.308766292754846,
-            "bear_price_upside_pct": -65.34348728210757,
-            "eps_pe_each_minus20_price_upside_pct": -19.80238957263689,
+            "base_price_upside_pct": 29.529052052169135,
+            "bear_price_upside_pct": -64.18208996251172,
+            "eps_pe_each_minus20_price_upside_pct": -17.101406686611753,
             "adv20_ntd": 64513731.0,
             "features": {
-              "forward_upside_pct": 25.308766292754846,
-              "revenue_acceleration_pp": 25.89970991499842,
+              "forward_upside_pct": 29.529052052169135,
+              "revenue_acceleration_pp": 22.248154881636275,
               "gross_margin_delta_pp": 10.95423577751014,
               "ocf_to_sales": 0.3023305891039674,
               "momentum_63_21_pct": null
@@ -14258,58 +14259,11 @@
             "formal_Aplus": false,
             "expected_net_return": null,
             "calibrated_win_probability": null
-          },
-          {
-            "code": "9933",
-            "market": "TWSE",
-            "industry": "其他",
-            "weight": 0.1,
-            "score": 0.8596059113300493,
-            "name": "中鼎",
-            "reference_close": 51.7,
-            "price_date": "2026-12-15",
-            "financial_period": "2026-Q3",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 45.447408113899044,
-            "bear_price_upside_pct": -27.754410365115987,
-            "eps_pe_each_minus20_price_upside_pct": -6.913658807104605,
-            "adv20_ntd": 906874556.0,
-            "features": {
-              "forward_upside_pct": 45.447408113899044,
-              "revenue_acceleration_pp": 60.558585854691216,
-              "gross_margin_delta_pp": 4.060469956264839,
-              "ocf_to_sales": 0.3275892141749358,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
-              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
           }
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 517
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 513
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       },
@@ -14331,7 +14285,7 @@
         "positions": [],
         "cash_weight": null,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 517,
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 513,
           "REQUIRED_FEATURE_MISSING": 204
         },
         "status": "INPUT_COVERAGE_INCOMPLETE_NOT_A_PERFORMANCE_CANDIDATE"
@@ -14364,13 +14318,13 @@
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -40.01801719589213,
-            "bear_price_upside_pct": -61.62721583801808,
-            "eps_pe_each_minus20_price_upside_pct": -61.611531005370956,
+            "base_price_upside_pct": -40.933536435511755,
+            "bear_price_upside_pct": -62.22012467426923,
+            "eps_pe_each_minus20_price_upside_pct": -62.19746331872752,
             "adv20_ntd": 19040057.5,
             "features": {
-              "forward_upside_pct": -40.01801719589213,
-              "revenue_acceleration_pp": -14.384367879755036,
+              "forward_upside_pct": -40.933536435511755,
+              "revenue_acceleration_pp": -12.331581737306374,
               "gross_margin_delta_pp": 9.647407514102458,
               "ocf_to_sales": 0.5319798326873212,
               "momentum_63_21_pct": null
@@ -14409,13 +14363,13 @@
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -6.510743824211729,
-            "bear_price_upside_pct": -39.830976054138226,
-            "eps_pe_each_minus20_price_upside_pct": -40.166876047495506,
+            "base_price_upside_pct": -6.278233054393989,
+            "bear_price_upside_pct": -39.75650488479388,
+            "eps_pe_each_minus20_price_upside_pct": -40.01806915481215,
             "adv20_ntd": 123494297.0,
             "features": {
-              "forward_upside_pct": -6.510743824211729,
-              "revenue_acceleration_pp": -1.8563016863136161,
+              "forward_upside_pct": -6.278233054393989,
+              "revenue_acceleration_pp": -10.629395155590576,
               "gross_margin_delta_pp": 7.769490221136543,
               "ocf_to_sales": 0.6672532864762827,
               "momentum_63_21_pct": null
@@ -14455,13 +14409,13 @@
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 25.308766292754846,
-            "bear_price_upside_pct": -65.34348728210757,
-            "eps_pe_each_minus20_price_upside_pct": -19.80238957263689,
+            "base_price_upside_pct": 29.529052052169135,
+            "bear_price_upside_pct": -64.18208996251172,
+            "eps_pe_each_minus20_price_upside_pct": -17.101406686611753,
             "adv20_ntd": 64513731.0,
             "features": {
-              "forward_upside_pct": 25.308766292754846,
-              "revenue_acceleration_pp": 25.89970991499842,
+              "forward_upside_pct": 29.529052052169135,
+              "revenue_acceleration_pp": 22.248154881636275,
               "gross_margin_delta_pp": 10.95423577751014,
               "ocf_to_sales": 0.3023305891039674,
               "momentum_63_21_pct": null
@@ -14501,13 +14455,13 @@
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 46.030020941183004,
-            "bear_price_upside_pct": -11.175068017641365,
-            "eps_pe_each_minus20_price_upside_pct": -6.540786597642878,
+            "base_price_upside_pct": 50.463199042794415,
+            "bear_price_upside_pct": -8.394902962799,
+            "eps_pe_each_minus20_price_upside_pct": -3.7035526126115714,
             "adv20_ntd": 1490546123.0,
             "features": {
-              "forward_upside_pct": 46.030020941183004,
-              "revenue_acceleration_pp": 11.075299616698247,
+              "forward_upside_pct": 50.463199042794415,
+              "revenue_acceleration_pp": 17.25330457185767,
               "gross_margin_delta_pp": 5.950344963849546,
               "ocf_to_sales": 0.37218362630532353,
               "momentum_63_21_pct": null
@@ -14540,19 +14494,19 @@
             "market": "TPEX",
             "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.9187192118226601,
+            "score": 0.916256157635468,
             "name": "亞泰金屬",
             "reference_close": 248.0,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 13.508894340333155,
-            "bear_price_upside_pct": -52.52812972199652,
-            "eps_pe_each_minus20_price_upside_pct": -27.35430762218678,
+            "base_price_upside_pct": 11.144744653192685,
+            "bear_price_upside_pct": -53.925721120894096,
+            "eps_pe_each_minus20_price_upside_pct": -28.867363421956682,
             "adv20_ntd": 272035313.5,
             "features": {
-              "forward_upside_pct": 13.508894340333155,
-              "revenue_acceleration_pp": 38.7883119844091,
+              "forward_upside_pct": 11.144744653192685,
+              "revenue_acceleration_pp": -30.84464322691096,
               "gross_margin_delta_pp": 4.574974680038016,
               "ocf_to_sales": 1.8433821137844113,
               "momentum_63_21_pct": null
@@ -14592,13 +14546,13 @@
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -48.577266437181606,
-            "bear_price_upside_pct": -70.99366829233016,
-            "eps_pe_each_minus20_price_upside_pct": -67.08945051979623,
+            "base_price_upside_pct": -48.05622651635265,
+            "bear_price_upside_pct": -70.70401536635416,
+            "eps_pe_each_minus20_price_upside_pct": -66.7559849704657,
             "adv20_ntd": 1420012726.5,
             "features": {
-              "forward_upside_pct": -48.577266437181606,
-              "revenue_acceleration_pp": 5.192596872039445,
+              "forward_upside_pct": -48.05622651635265,
+              "revenue_acceleration_pp": 4.477084616496141,
               "gross_margin_delta_pp": 7.420073702631269,
               "ocf_to_sales": 0.2668100260857277,
               "momentum_63_21_pct": null
@@ -14633,19 +14587,19 @@
             "market": "TWSE",
             "industry": "綠能環保",
             "weight": 0.1,
-            "score": 0.8866995073891626,
+            "score": 0.8842364532019704,
             "name": "日友",
             "reference_close": 70.1,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 64.38368519405209,
-            "bear_price_upside_pct": -13.071512099899307,
-            "eps_pe_each_minus20_price_upside_pct": 5.205558524193332,
+            "base_price_upside_pct": 63.02980734942514,
+            "bear_price_upside_pct": -13.802444528879231,
+            "eps_pe_each_minus20_price_upside_pct": 4.339076703632094,
             "adv20_ntd": 12036537.0,
             "features": {
-              "forward_upside_pct": 64.38368519405209,
-              "revenue_acceleration_pp": -7.620648508034936,
+              "forward_upside_pct": 63.02980734942514,
+              "revenue_acceleration_pp": -9.561665540529267,
               "gross_margin_delta_pp": 4.216394152459807,
               "ocf_to_sales": 0.4205051714616475,
               "momentum_63_21_pct": null
@@ -14684,13 +14638,13 @@
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 53.047635449556374,
-            "bear_price_upside_pct": -15.544208021239637,
-            "eps_pe_each_minus20_price_upside_pct": -2.0495133122839237,
+            "base_price_upside_pct": 61.61458855052777,
+            "bear_price_upside_pct": -10.695266769297074,
+            "eps_pe_each_minus20_price_upside_pct": 3.4333366723377834,
             "adv20_ntd": 518680323.0,
             "features": {
-              "forward_upside_pct": 53.047635449556374,
-              "revenue_acceleration_pp": 34.60514280284306,
+              "forward_upside_pct": 61.61458855052777,
+              "revenue_acceleration_pp": 42.254811182895814,
               "gross_margin_delta_pp": 7.917854557051962,
               "ocf_to_sales": 0.23978558622108573,
               "momentum_63_21_pct": null
@@ -14723,26 +14677,25 @@
             "market": "TWSE",
             "industry": "電機機械",
             "weight": 0.1,
-            "score": 0.8571428571428572,
+            "score": 0.854679802955665,
             "name": "華城",
             "reference_close": 483.0,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -44.939172325334496,
-            "bear_price_upside_pct": -72.76303762714294,
-            "eps_pe_each_minus20_price_upside_pct": -64.76107028821407,
+            "base_price_upside_pct": -41.81478510814649,
+            "bear_price_upside_pct": -71.15950955529303,
+            "eps_pe_each_minus20_price_upside_pct": -62.76146246921375,
             "adv20_ntd": 700300581.0,
             "features": {
-              "forward_upside_pct": -44.939172325334496,
-              "revenue_acceleration_pp": -12.887945180811206,
+              "forward_upside_pct": -41.81478510814649,
+              "revenue_acceleration_pp": 32.40733200929281,
               "gross_margin_delta_pp": 4.468789467837225,
               "ocf_to_sales": 0.3029532358662003,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -14769,19 +14722,19 @@
             "market": "TWSE",
             "industry": "其他",
             "weight": 0.1,
-            "score": 0.854679802955665,
+            "score": 0.8522167487684729,
             "name": "中鼎",
             "reference_close": 51.7,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 45.447408113899044,
-            "bear_price_upside_pct": -27.754410365115987,
-            "eps_pe_each_minus20_price_upside_pct": -6.913658807104605,
+            "base_price_upside_pct": 48.95822537278758,
+            "bear_price_upside_pct": -25.986280368236482,
+            "eps_pe_each_minus20_price_upside_pct": -4.666735761415952,
             "adv20_ntd": 906874556.0,
             "features": {
-              "forward_upside_pct": 45.447408113899044,
-              "revenue_acceleration_pp": 60.558585854691216,
+              "forward_upside_pct": 48.95822537278758,
+              "revenue_acceleration_pp": 25.158471998384684,
               "gross_margin_delta_pp": 4.060469956264839,
               "ocf_to_sales": 0.3275892141749358,
               "momentum_63_21_pct": null
@@ -14814,7 +14767,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 517
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 513
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       },
@@ -14835,30 +14788,30 @@
         "inputs_ready": true,
         "positions": [
           {
-            "code": "8383",
-            "market": "TPEX",
-            "industry": "半導體業",
+            "code": "3305",
+            "market": "TWSE",
+            "industry": "其他電子業",
             "weight": 0.1,
             "score": 1.0,
-            "name": "千附",
-            "reference_close": 56.6,
+            "name": "昇貿",
+            "reference_close": 99.1,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 138.85931747074437,
-            "bear_price_upside_pct": 43.373605204997446,
-            "eps_pe_each_minus20_price_upside_pct": 52.86996318127641,
-            "adv20_ntd": 60455690.0,
+            "base_price_upside_pct": 147.69860657180928,
+            "bear_price_upside_pct": -5.984496068917022,
+            "eps_pe_each_minus20_price_upside_pct": 58.527108205957944,
+            "adv20_ntd": 273875650.5,
             "features": {
-              "forward_upside_pct": 138.85931747074437,
-              "revenue_acceleration_pp": 20.773573032069038,
-              "gross_margin_delta_pp": -2.1671063421270094,
-              "ocf_to_sales": 0.06541698880600084,
+              "forward_upside_pct": 147.69860657180928,
+              "revenue_acceleration_pp": -18.15105853031908,
+              "gross_margin_delta_pp": 4.590215936708511,
+              "ocf_to_sales": -0.06822256183823357,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "YTD_GROSS_MARGIN_DECLINED"
+              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -14881,34 +14834,30 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "1795",
-            "market": "TWSE",
-            "industry": "生技醫療業",
+            "code": "8383",
+            "market": "TPEX",
+            "industry": "半導體業",
             "weight": 0.1,
             "score": 0.9950738916256158,
-            "name": "美時",
-            "reference_close": 140.0,
+            "name": "千附",
+            "reference_close": 56.6,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 133.99423500706257,
-            "bear_price_upside_pct": 8.33453298749145,
-            "eps_pe_each_minus20_price_upside_pct": 49.75631040452004,
-            "adv20_ntd": 263229229.0,
+            "base_price_upside_pct": 142.92899365975646,
+            "bear_price_upside_pct": 45.949906902985084,
+            "eps_pe_each_minus20_price_upside_pct": 55.47455594224413,
+            "adv20_ntd": 60455690.0,
             "features": {
-              "forward_upside_pct": 133.99423500706257,
-              "revenue_acceleration_pp": -81.00603191805979,
-              "gross_margin_delta_pp": -8.456285973503451,
-              "ocf_to_sales": 0.10024607127472544,
+              "forward_upside_pct": 142.92899365975646,
+              "revenue_acceleration_pp": 6.5614214425906425,
+              "gross_margin_delta_pp": -2.1671063421270094,
+              "ocf_to_sales": 0.06541698880600084,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "MARGIN_NORMALIZATION_NEEDS_ISSUER_DRIVER_REVIEW",
-              "YTD_GROSS_MARGIN_DECLINED",
-              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE",
-              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED",
-              "INSIDER_SELL_AND_OPERATING_WEAKNESS_SHADOW_REVIEW"
+              "YTD_GROSS_MARGIN_DECLINED"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -14941,13 +14890,13 @@
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 129.40459847212406,
-            "bear_price_upside_pct": 39.226893114645335,
-            "eps_pe_each_minus20_price_upside_pct": 46.81894302215941,
+            "base_price_upside_pct": 128.75176825668268,
+            "bear_price_upside_pct": 38.71263105322278,
+            "eps_pe_each_minus20_price_upside_pct": 46.40113168427693,
             "adv20_ntd": 37145559.5,
             "features": {
-              "forward_upside_pct": 129.40459847212406,
-              "revenue_acceleration_pp": -18.08984509955455,
+              "forward_upside_pct": 128.75176825668268,
+              "revenue_acceleration_pp": -8.217579380295453,
               "gross_margin_delta_pp": 3.9802343225394887,
               "ocf_to_sales": 0.10585323741007194,
               "momentum_63_21_pct": null
@@ -14986,21 +14935,20 @@
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 126.89853393081734,
-            "bear_price_upside_pct": -14.596636027901532,
-            "eps_pe_each_minus20_price_upside_pct": 45.215061715723095,
+            "base_price_upside_pct": 126.92556998094906,
+            "bear_price_upside_pct": -14.657501019535834,
+            "eps_pe_each_minus20_price_upside_pct": 45.23236478780741,
             "adv20_ntd": 61311299.5,
             "features": {
-              "forward_upside_pct": 126.89853393081734,
-              "revenue_acceleration_pp": -63.34029702180422,
+              "forward_upside_pct": 126.92556998094906,
+              "revenue_acceleration_pp": -11.091939318449317,
               "gross_margin_delta_pp": 3.9988382694069706,
               "ocf_to_sales": -0.11964659696657974,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
-              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
+              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -15033,13 +14981,13 @@
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 121.8222185758337,
-            "bear_price_upside_pct": 43.06453524325098,
-            "eps_pe_each_minus20_price_upside_pct": 41.96621988853357,
+            "base_price_upside_pct": 123.99634861216148,
+            "bear_price_upside_pct": 44.46143455300091,
+            "eps_pe_each_minus20_price_upside_pct": 43.35766311178335,
             "adv20_ntd": 74540365.5,
             "features": {
-              "forward_upside_pct": 121.8222185758337,
-              "revenue_acceleration_pp": -2.1954272448828305,
+              "forward_upside_pct": 123.99634861216148,
+              "revenue_acceleration_pp": -2.6647224296266203,
               "gross_margin_delta_pp": 2.551879625076181,
               "ocf_to_sales": 0.417783010704383,
               "momentum_63_21_pct": null
@@ -15069,23 +15017,68 @@
             "calibrated_win_probability": null
           },
           {
+            "code": "6505",
+            "market": "TWSE",
+            "industry": "油電燃氣業",
+            "weight": 0.1,
+            "score": 0.9753694581280788,
+            "name": "台塑化",
+            "reference_close": 70.9,
+            "price_date": "2026-12-15",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 117.70910603019429,
+            "bear_price_upside_pct": -72.70843838435245,
+            "eps_pe_each_minus20_price_upside_pct": 39.33382785932436,
+            "adv20_ntd": 1342365816.5,
+            "features": {
+              "forward_upside_pct": 117.70910603019429,
+              "revenue_acceleration_pp": 24.654868081388926,
+              "gross_margin_delta_pp": 12.022915978014858,
+              "ocf_to_sales": 0.08126480500736918,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
             "code": "4721",
             "market": "TPEX",
             "industry": "化學工業",
             "weight": 0.1,
-            "score": 0.9753694581280788,
+            "score": 0.9704433497536946,
             "name": "美琪瑪",
             "reference_close": 52.8,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 120.19369006895819,
-            "bear_price_upside_pct": 0.6053116134228542,
-            "eps_pe_each_minus20_price_upside_pct": 40.92396164413326,
+            "base_price_upside_pct": 117.03329162124918,
+            "bear_price_upside_pct": -0.9821256186648197,
+            "eps_pe_each_minus20_price_upside_pct": 38.901306637599475,
             "adv20_ntd": 14354785.0,
             "features": {
-              "forward_upside_pct": 120.19369006895819,
-              "revenue_acceleration_pp": 24.91705340486489,
+              "forward_upside_pct": 117.03329162124918,
+              "revenue_acceleration_pp": -14.690363769974525,
               "gross_margin_delta_pp": 5.502465379905727,
               "ocf_to_sales": -0.030605806892765,
               "momentum_63_21_pct": null
@@ -15121,19 +15114,19 @@
             "market": "TPEX",
             "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.9704433497536946,
+            "score": 0.9655172413793104,
             "name": "臺慶科",
             "reference_close": 147.0,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 112.82491887290851,
-            "bear_price_upside_pct": 27.918666041873585,
-            "eps_pe_each_minus20_price_upside_pct": 36.20794807866146,
+            "base_price_upside_pct": 116.48546757991514,
+            "bear_price_upside_pct": 30.034053707228246,
+            "eps_pe_each_minus20_price_upside_pct": 38.550699251145694,
             "adv20_ntd": 108214868.0,
             "features": {
-              "forward_upside_pct": 112.82491887290851,
-              "revenue_acceleration_pp": 8.271489868495296,
+              "forward_upside_pct": 116.48546757991514,
+              "revenue_acceleration_pp": 7.1463746191283315,
               "gross_margin_delta_pp": 4.883511928900274,
               "ocf_to_sales": 0.0692101424058275,
               "momentum_63_21_pct": null
@@ -15162,23 +15155,71 @@
             "calibrated_win_probability": null
           },
           {
+            "code": "6669",
+            "market": "TWSE",
+            "industry": "電腦及週邊設備業",
+            "weight": 0.1,
+            "score": 0.9556650246305419,
+            "name": "緯穎",
+            "reference_close": 1370.0,
+            "price_date": "2026-12-15",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 110.17630555704558,
+            "bear_price_upside_pct": -20.211296366362674,
+            "eps_pe_each_minus20_price_upside_pct": 34.51283555650917,
+            "adv20_ntd": 6036545382.5,
+            "features": {
+              "forward_upside_pct": 110.17630555704558,
+              "revenue_acceleration_pp": 20.415183093098975,
+              "gross_margin_delta_pp": -0.09691910941436038,
+              "ocf_to_sales": -0.05745693635225793,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
+              "YTD_GROSS_MARGIN_DECLINED"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
             "code": "2377",
             "market": "TWSE",
             "industry": "電腦及週邊設備業",
             "weight": 0.1,
-            "score": 0.9655172413793104,
+            "score": 0.9507389162561576,
             "name": "微星",
             "reference_close": 114.0,
             "price_date": "2026-12-15",
             "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 110.64018825428393,
-            "bear_price_upside_pct": -36.691347569005,
-            "eps_pe_each_minus20_price_upside_pct": 34.80972048274171,
+            "base_price_upside_pct": 109.7698863045379,
+            "bear_price_upside_pct": -36.942039686599394,
+            "eps_pe_each_minus20_price_upside_pct": 34.25272723490427,
             "adv20_ntd": 549929893.5,
             "features": {
-              "forward_upside_pct": 110.64018825428393,
-              "revenue_acceleration_pp": -0.13625944601388731,
+              "forward_upside_pct": 109.7698863045379,
+              "revenue_acceleration_pp": -1.1321458880227022,
               "gross_margin_delta_pp": 5.10957157977676,
               "ocf_to_sales": -0.023489292523636303,
               "momentum_63_21_pct": null
@@ -15207,101 +15248,11 @@
             "formal_Aplus": false,
             "expected_net_return": null,
             "calibrated_win_probability": null
-          },
-          {
-            "code": "6505",
-            "market": "TWSE",
-            "industry": "油電燃氣業",
-            "weight": 0.1,
-            "score": 0.9605911330049262,
-            "name": "台塑化",
-            "reference_close": 70.9,
-            "price_date": "2026-12-15",
-            "financial_period": "2026-Q3",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 110.5262330770783,
-            "bear_price_upside_pct": -73.55110819055423,
-            "eps_pe_each_minus20_price_upside_pct": 34.736789169330116,
-            "adv20_ntd": 1342365816.5,
-            "features": {
-              "forward_upside_pct": 110.5262330770783,
-              "revenue_acceleration_pp": 49.45007508899163,
-              "gross_margin_delta_pp": 12.022915978014858,
-              "ocf_to_sales": 0.08126480500736918,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "2404",
-            "market": "TWSE",
-            "industry": "其他電子業",
-            "weight": 0.1,
-            "score": 0.9556650246305419,
-            "name": "漢唐",
-            "reference_close": 847.0,
-            "price_date": "2026-12-15",
-            "financial_period": "2026-Q3",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 110.45871807999306,
-            "bear_price_upside_pct": 34.01278110289843,
-            "eps_pe_each_minus20_price_upside_pct": 34.69357957119556,
-            "adv20_ntd": 1189060041.0,
-            "features": {
-              "forward_upside_pct": 110.45871807999306,
-              "revenue_acceleration_pp": -5.536592755034231,
-              "gross_margin_delta_pp": 3.200050179665098,
-              "ocf_to_sales": 0.40910841703332596,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
           }
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 517
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 513
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       }
