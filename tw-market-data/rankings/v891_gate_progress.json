@@ -1,10 +1,10 @@
 {
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-15T08:55:04.066051+08:00",
+  "estimate_vintage": "2026-12-15T10:03:51.232451+08:00",
   "asof_price_date": "2026-12-14",
   "financial_period": "2026-Q3",
-  "research_candidates": 722,
-  "high_upside_research_candidates": 241,
+  "research_candidates": 721,
+  "high_upside_research_candidates": 240,
   "tracked_issuer_count": 2007,
   "model_evaluated_issuer_count": 1181,
   "not_evaluated_issuer_count": 826,
@@ -3374,361 +3374,6 @@
         }
       },
       "durable_original_archive": {}
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "market": "TWSE",
-      "research_upside_pct": 111.39,
-      "financial_period": "2026-Q3",
-      "reviewed_financial_period": "2026-Q3",
-      "model_evaluated": true,
-      "model_status": "CERTIFICATION_PENDING",
-      "pre_certification_status": "CERTIFICATION_PENDING",
-      "formally_passed_gates": [],
-      "formally_failed_gates": [],
-      "still_pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ],
-      "formal_Aplus": false,
-      "formal_Aplusplus": false,
-      "gate_stage": {
-        "original_eight_quarter_statements": {
-          "stage": "SOURCE_CAPTURED",
-          "reason": "7/8 period-specific original PDFs SHA-archived, missing 2026-Q3; issuer PDF internal identity, full notes, auditor scope and MOPS publication PIT unreviewed",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "ISSUER",
-          "required_evidence": "逐季原始四表、附註、重編及完整性核對",
-          "invalidates_on": "財報／重編更新",
-          "formal_pass": false
-        },
-        "cash_and_working_capital": {
-          "stage": "MIRROR_CAPTURED",
-          "reason": "Cashflow mirror 8/8; receivable/inventory/capex notes need reconciliation",
-          "decision": "PENDING",
-          "model_reason": "NEGATIVE_OCF_REQUIRES_CYCLE_AND_FUNDING_REVIEW",
-          "scope": "ISSUER",
-          "required_evidence": "應收、存貨、應付、CAPEX與資金來源橋接",
-          "invalidates_on": "新財報／資金事件",
-          "formal_pass": false
-        },
-        "nonoperating_components": {
-          "stage": "REVIEW_PENDING",
-          "reason": "Dated issuer source, analytical bridge and evidence signoff outstanding",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "ISSUER",
-          "required_evidence": "經常性、匯兌、處分、評價與減損分解",
-          "invalidates_on": "業外組成更新",
-          "formal_pass": false
-        },
-        "fully_diluted_shares": {
-          "stage": "REVIEW_PENDING",
-          "reason": "Convertible legal conversion/reset terms remain unverified",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "ISSUER",
-          "required_evidence": "現有股數、CB最新條款、員工股份與分母勾稽",
-          "invalidates_on": "增減資／CB條款更新",
-          "formal_pass": false
-        },
-        "matched_peers_and_cycle": {
-          "stage": "REVIEW_PENDING",
-          "reason": "Dated issuer source, analytical bridge and evidence signoff outstanding",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "ISSUER",
-          "required_evidence": "商業模式相符同業、循環位置與倍數依據",
-          "invalidates_on": "營運模式／循環假設改變",
-          "formal_pass": false
-        },
-        "management_promises": {
-          "stage": "REVIEW_PENDING",
-          "reason": "Dated issuer source, analytical bridge and evidence signoff outstanding",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "ISSUER",
-          "required_evidence": "原始承諾、可驗證指標、時程與後續交付紀錄",
-          "invalidates_on": "新承諾／驗證到期",
-          "formal_pass": false
-        },
-        "auditor_scope": {
-          "stage": "REVIEW_PENDING",
-          "reason": "Dated issuer source, analytical bridge and evidence signoff outstanding",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "ISSUER",
-          "required_evidence": "完整核閱意見、保留範圍及重要性判斷",
-          "invalidates_on": "新核閱／重大事項",
-          "formal_pass": false
-        },
-        "tradability": {
-          "stage": "SOURCE_CAPTURED",
-          "reason": "20 daily turnovers archived; bid/ask spread and actual executable exit not verified",
-          "decision": "PENDING",
-          "model_reason": "SINGLE_DAY_QUOTE_IS_NOT_CONTINUOUS_TRADABILITY_CERTIFICATION",
-          "scope": "EXECUTION",
-          "required_evidence": "多日成交、價差、參與率與清倉能力",
-          "invalidates_on": "股價／成交條件改變",
-          "formal_pass": false
-        },
-        "forecast_bridge": {
-          "stage": "REVIEW_PENDING",
-          "reason": "Dated issuer source, analytical bridge and evidence signoff outstanding",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "ISSUER",
-          "required_evidence": "量價、產能、稼動、成本、折舊及2027EPS推導",
-          "invalidates_on": "經濟輸入／預測方法改變",
-          "formal_pass": false
-        },
-        "insider_claims": {
-          "stage": "REVIEW_PENDING",
-          "reason": "Dated issuer source, analytical bridge and evidence signoff outstanding",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "ISSUER",
-          "required_evidence": "原始申報、身份、實際增減與公告可得時間",
-          "invalidates_on": "新申報／說法變更",
-          "formal_pass": false
-        },
-        "dividend_window": {
-          "stage": "REVIEW_PENDING",
-          "reason": "Dated issuer source, analytical bridge and evidence signoff outstanding",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "CORPORATE_ACTION",
-          "required_evidence": "除權息、支付、股數與估值適用期間",
-          "invalidates_on": "公司行動公告／修正",
-          "formal_pass": false
-        },
-        "point_in_time": {
-          "stage": "REVIEW_PENDING",
-          "reason": "Issuer-specific publication and restatement timestamps not verified",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "SOURCE",
-          "required_evidence": "原始公告、修訂與首次可得時間",
-          "invalidates_on": "來源修訂／可得時間更正",
-          "formal_pass": false
-        },
-        "out_of_sample_validation": {
-          "stage": "REVIEW_PENDING",
-          "reason": "No frozen PIT trading and total-return backtest",
-          "decision": "PENDING",
-          "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
-          "scope": "STRATEGY",
-          "required_evidence": "固定策略版本與適用子群的扣成本樣本外驗證",
-          "invalidates_on": "策略／母體／交易規則改變",
-          "formal_pass": false
-        }
-      },
-      "durable_original_archive": {
-        "issuer": "2317",
-        "records": 8,
-        "document_kinds": {
-          "quarterly": 8
-        },
-        "coverage": {
-          "required_quarters": [
-            "2024-Q4",
-            "2025-Q1",
-            "2025-Q2",
-            "2025-Q3",
-            "2025-Q4",
-            "2026-Q1",
-            "2026-Q2",
-            "2026-Q3"
-          ],
-          "found_quarters": [
-            "2024-Q4",
-            "2025-Q1",
-            "2025-Q2",
-            "2025-Q3",
-            "2025-Q4",
-            "2026-Q1",
-            "2026-Q2"
-          ],
-          "missing_quarters": [
-            "2026-Q3"
-          ],
-          "full_original_pdf_content_reviewed": false,
-          "original_MOPS_PIT_verified": false,
-          "formal_gate_pass": false,
-          "source_window_end": "2026-Q3"
-        },
-        "original_archive_hashes_verified": true,
-        "formal_pass_count": 0,
-        "documents": [
-          {
-            "period": "2025-Q4",
-            "source_url": "https://image.honhai.com/upload/202603/financy_by_quarterly/2025Q4_consolidared_report%28c%29_20260316_8056.pdf",
-            "sha256": "e2c6a9e7b48014ab0139753e6e2f916c8f0129cf8b70c33fc1551d855154461d",
-            "bytes": 4939006,
-            "archive_path": "evidence/v880/originals/2317/full_statements/2025-Q4_e2c6a9e7b48014ab0139.pdf",
-            "captured_at_utc": "2026-11-08T14:36:42.893943+00:00",
-            "pdf_identity": {
-              "page_count": 201,
-              "native_cover_issuer_and_period_verified": true,
-              "contents_four_statements_notes_and_auditor_listed": true,
-              "full_contents_accounting_reviewed": false,
-              "auditor_scope_formally_reviewed": false,
-              "filing_release_PIT_verified": false,
-              "formal_gate_pass": false
-            },
-            "formal_gate_pass": false
-          },
-          {
-            "period": "2024-Q3",
-            "source_url": "https://image.honhai.com/financy_by_quarterly/2024Q3_consolidared_report%28c%29.pdf",
-            "sha256": "5e65fc52ba248ff2deabbab90d06933d000d7eabaa625c46ab0aa2091983cca3",
-            "bytes": 3488294,
-            "archive_path": "evidence/v880/originals/2317/full_statements/2024-Q3_5e65fc52ba248ff2deab.pdf",
-            "captured_at_utc": "2026-11-08T15:47:06.730793+00:00",
-            "pdf_identity": {
-              "page_count": 198,
-              "native_cover_issuer_and_period_verified": true,
-              "contents_four_statements_notes_and_auditor_listed": true,
-              "full_contents_accounting_reviewed": false,
-              "auditor_scope_formally_reviewed": false,
-              "filing_release_PIT_verified": false,
-              "formal_gate_pass": false
-            },
-            "formal_gate_pass": false
-          },
-          {
-            "period": "2024-Q4",
-            "source_url": "https://image.honhai.com/financy_by_quarterly/2024Q4_consolidared_report%28c%29.pdf",
-            "sha256": "c93c08e05c6a458d1a05c47e5514844086ccb1e45f2990e586641a253e95daba",
-            "bytes": 5910730,
-            "archive_path": "evidence/v880/originals/2317/full_statements/2024-Q4_c93c08e05c6a458d1a05.pdf",
-            "captured_at_utc": "2026-11-08T15:47:08.347238+00:00",
-            "pdf_identity": {
-              "page_count": 202,
-              "native_cover_issuer_and_period_verified": true,
-              "contents_four_statements_notes_and_auditor_listed": true,
-              "full_contents_accounting_reviewed": false,
-              "auditor_scope_formally_reviewed": false,
-              "filing_release_PIT_verified": false,
-              "formal_gate_pass": false
-            },
-            "formal_gate_pass": false
-          },
-          {
-            "period": "2025-Q1",
-            "source_url": "https://image.honhai.com/financy_by_quarterly/2025Q1_consolidared_report%28c%29_1747304642.pdf",
-            "sha256": "6a9befcae52f2ec40b35e958f126aff1e2d77c401f6307f8a2e0e9c19b2355fe",
-            "bytes": 5179181,
-            "archive_path": "evidence/v880/originals/2317/full_statements/2025-Q1_6a9befcae52f2ec40b35.pdf",
-            "captured_at_utc": "2026-11-08T15:47:09.942350+00:00",
-            "pdf_identity": {
-              "page_count": 173,
-              "native_cover_issuer_and_period_verified": true,
-              "contents_four_statements_notes_and_auditor_listed": true,
-              "full_contents_accounting_reviewed": false,
-              "auditor_scope_formally_reviewed": false,
-              "filing_release_PIT_verified": false,
-              "formal_gate_pass": false
-            },
-            "formal_gate_pass": false
-          },
-          {
-            "period": "2025-Q3",
-            "source_url": "https://image.honhai.com/upload/202511/financy_by_quarterly/2025Q3_consolidared_report%28c%29_20251114_4728.pdf",
-            "sha256": "381507eac36fdf688e8421011fb85e3bf391bca372405d61dd22e29115731ae2",
-            "bytes": 3915501,
-            "archive_path": "evidence/v880/originals/2317/full_statements/2025-Q3_381507eac36fdf688e84.pdf",
-            "captured_at_utc": "2026-11-08T15:47:11.518985+00:00",
-            "pdf_identity": {
-              "page_count": 199,
-              "native_cover_issuer_and_period_verified": true,
-              "contents_four_statements_notes_and_auditor_listed": true,
-              "full_contents_accounting_reviewed": false,
-              "auditor_scope_formally_reviewed": false,
-              "filing_release_PIT_verified": false,
-              "formal_gate_pass": false
-            },
-            "formal_gate_pass": false
-          },
-          {
-            "period": "2025-Q2",
-            "source_url": "https://image.honhai.com/upload/202508/financy_by_quarterly/2025Q2_consolidared_report%28c%29_20250814_9796.pdf",
-            "sha256": "b93fcdab4258a78a600d737987c63b59fee74734276257e77fa45cde29142afb",
-            "bytes": 4011555,
-            "archive_path": "evidence/v880/originals/2317/full_statements/2025-Q2_b93fcdab4258a78a600d.pdf",
-            "captured_at_utc": "2026-11-08T15:47:12.123695+00:00",
-            "pdf_identity": {
-              "page_count": 185,
-              "native_cover_issuer_and_period_verified": true,
-              "contents_four_statements_notes_and_auditor_listed": true,
-              "full_contents_accounting_reviewed": false,
-              "auditor_scope_formally_reviewed": false,
-              "filing_release_PIT_verified": false,
-              "formal_gate_pass": false
-            },
-            "formal_gate_pass": false
-          },
-          {
-            "period": "2026-Q1",
-            "source_url": "https://image.honhai.com/upload/202605/financy_by_quarterly/2026Q1_consolidared_report%28c%29_20260515_2694.pdf",
-            "sha256": "7d7f1df0d08257f49a1e112ab644665b586ab748609918335a57b4b664925d3d",
-            "bytes": 2252095,
-            "archive_path": "evidence/v880/originals/2317/full_statements/2026-Q1_7d7f1df0d08257f49a1e.pdf",
-            "captured_at_utc": "2026-11-08T15:47:13.457664+00:00",
-            "pdf_identity": {
-              "page_count": 176,
-              "native_cover_issuer_and_period_verified": true,
-              "contents_four_statements_notes_and_auditor_listed": true,
-              "full_contents_accounting_reviewed": false,
-              "auditor_scope_formally_reviewed": false,
-              "filing_release_PIT_verified": false,
-              "formal_gate_pass": false
-            },
-            "formal_gate_pass": false
-          },
-          {
-            "period": "2026-Q2",
-            "source_url": "https://doc.twse.com.tw/server-java/t57sb01?co_id=2317&colorchg=1&mtype=A&step=1&year=115",
-            "sha256": "1eccbaff1bac424f7517931165da7809fb0c4a0b510bb8f416753c715e7378e8",
-            "bytes": 4018369,
-            "archive_path": "evidence/v880/originals/2317/full_statements/2026-Q2_1eccbaff1bac424f7517.pdf",
-            "captured_at_utc": "2026-11-08T21:48:24.462905+00:00",
-            "pdf_identity": {
-              "page_count": 192,
-              "native_cover_issuer_and_period_verified": true,
-              "contents_four_statements_notes_and_auditor_listed": true,
-              "full_contents_accounting_reviewed": false,
-              "auditor_scope_formally_reviewed": false,
-              "filing_release_PIT_verified": false,
-              "formal_gate_pass": false
-            },
-            "formal_gate_pass": false,
-            "twse_provenance": {
-              "official_index_url": "https://doc.twse.com.tw/server-java/t57sb01?co_id=2317&colorchg=1&mtype=A&step=1&year=115",
-              "official_filename": "202602_2317_AI1.pdf",
-              "expected_bytes": 4018369,
-              "resolved_pdf_url": "https://doc.twse.com.tw/pdf/202602_2317_AI1_20261109_054821.pdf",
-              "index_sha256": "fc0cb688d481f2dedb58775fc2fa54cac5e5846c20a8779bc7519c33852a55cd",
-              "index_archive_path": "evidence/v880/originals/2317/full_statements/twse_index_fc0cb688d481f2dedb58.html",
-              "resolution_sha256": "0e0c080e0e2f1849e676f508cf102b3bb71ed88dca3cb8f6bac50be47f870374",
-              "resolution_archive_path": "evidence/v880/originals/2317/full_statements/twse_resolution_0e0c080e0e2f1849e676.html"
-            }
-          }
-        ]
-      }
     },
     {
       "code": "8210",
@@ -13542,7 +13187,7 @@
       "gate_stage": {
         "original_eight_quarter_statements": {
           "stage": "SOURCE_CAPTURED",
-          "reason": "6/8 issuer-directory-linked original PDFs SHA-archived through 2026-Q3; native cover/contents identified for 5/8; scanned pages, full financial contents, auditor scope and MOPS publication PIT remain unreviewed",
+          "reason": "7/8 issuer-directory-linked original PDFs SHA-archived through 2026-Q3; native cover/contents identified for 6/8; scanned pages, full financial contents, auditor scope and MOPS publication PIT remain unreviewed",
           "decision": "PENDING",
           "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
           "scope": "ISSUER",
@@ -13673,9 +13318,9 @@
       },
       "durable_original_archive": {
         "issuer": "2330",
-        "records": 6,
+        "records": 7,
         "document_kinds": {
-          "quarterly": 6
+          "quarterly": 7
         },
         "original_archive_hashes_verified": true,
         "formal_pass_count": 0,
@@ -13699,10 +13344,10 @@
             "2025-Q2",
             "2025-Q3",
             "2025-Q4",
-            "2026-Q1"
+            "2026-Q1",
+            "2026-Q2"
           ],
           "missing_quarters": [
-            "2026-Q2",
             "2026-Q3"
           ],
           "source_title_coverage_complete": false,
@@ -13712,7 +13357,8 @@
             "2025-Q1",
             "2025-Q2",
             "2025-Q3",
-            "2026-Q1"
+            "2026-Q1",
+            "2026-Q2"
           ],
           "native_cover_identity_pending_quarters": [
             "2025-Q4"
@@ -13894,6 +13540,35 @@
                 10,
                 11,
                 12
+              ],
+              "financial_statement_and_note_content_review_complete": false,
+              "auditor_opinion_formally_reviewed": false
+            },
+            "formal_gate_pass": false
+          },
+          {
+            "period": "2026-Q2",
+            "title": "2026年度上半年度",
+            "source_url": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q2%20Consolidated%20Financial%20Statements_C.pdf",
+            "sha256": "a9c56c17cba6ebd9aaaa0579c1e73eea53a14623e62916bbf26a1080107b78a3",
+            "bytes": 9323383,
+            "archive_path": "evidence/v880/originals/2330/full_statements/2026-Q2_a9c56c17cba6ebd9aaaa.pdf",
+            "index_sha256": "4531fd57b7eea3a5056630cbad24c706be972b4e41e245102d31bcbef9c324ba",
+            "captured_at_utc": "2026-12-15T02:03:33.075722+00:00",
+            "pdf_identity": {
+              "page_count": 61,
+              "pdf_cover_issuer_and_period_verified": true,
+              "four_statements_and_notes_listed_in_contents": true,
+              "identity_status": "NATIVE_COVER_AND_CONTENTS_CHECKED",
+              "raster_or_unextractable_core_pages_1based": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
               ],
               "financial_statement_and_note_content_review_complete": false,
               "auditor_opinion_formally_reviewed": false
@@ -40011,23 +39686,23 @@
     }
   ],
   "stage_counts_for_upside_ge30": {
-    "auditor_scope__REVIEW_PENDING": 241,
-    "cash_and_working_capital__MIRROR_CAPTURED": 241,
-    "dividend_window__REVIEW_PENDING": 241,
-    "forecast_bridge__REVIEW_PENDING": 241,
-    "fully_diluted_shares__REVIEW_PENDING": 46,
+    "auditor_scope__REVIEW_PENDING": 240,
+    "cash_and_working_capital__MIRROR_CAPTURED": 240,
+    "dividend_window__REVIEW_PENDING": 240,
+    "forecast_bridge__REVIEW_PENDING": 240,
+    "fully_diluted_shares__REVIEW_PENDING": 45,
     "fully_diluted_shares__SOURCE_CAPTURED": 195,
-    "high_upside_formal_pending": 241,
-    "insider_claims__REVIEW_PENDING": 241,
-    "management_promises__REVIEW_PENDING": 240,
+    "high_upside_formal_pending": 240,
+    "insider_claims__REVIEW_PENDING": 240,
+    "management_promises__REVIEW_PENDING": 239,
     "management_promises__SOURCE_CAPTURED": 1,
-    "matched_peers_and_cycle__REVIEW_PENDING": 241,
-    "nonoperating_components__REVIEW_PENDING": 241,
+    "matched_peers_and_cycle__REVIEW_PENDING": 240,
+    "nonoperating_components__REVIEW_PENDING": 240,
     "original_eight_quarter_statements__MIRROR_CAPTURED": 239,
-    "original_eight_quarter_statements__SOURCE_CAPTURED": 2,
-    "out_of_sample_validation__REVIEW_PENDING": 241,
-    "point_in_time__REVIEW_PENDING": 241,
-    "tradability__SOURCE_CAPTURED": 237,
+    "original_eight_quarter_statements__SOURCE_CAPTURED": 1,
+    "out_of_sample_validation__REVIEW_PENDING": 240,
+    "point_in_time__REVIEW_PENDING": 240,
+    "tradability__SOURCE_CAPTURED": 236,
     "tradability__SOURCE_MISSING": 4
   },
   "formally_certified_Aplus_in_report": 0,
@@ -40062,9 +39737,9 @@
     },
     "2330": {
       "issuer": "2330",
-      "records": 6,
+      "records": 7,
       "document_kinds": {
-        "quarterly": 6
+        "quarterly": 7
       },
       "original_archive_hashes_verified": true,
       "formal_pass_count": 0,
@@ -40088,10 +39763,10 @@
           "2025-Q2",
           "2025-Q3",
           "2025-Q4",
-          "2026-Q1"
+          "2026-Q1",
+          "2026-Q2"
         ],
         "missing_quarters": [
-          "2026-Q2",
           "2026-Q3"
         ],
         "source_title_coverage_complete": false,
@@ -40101,7 +39776,8 @@
           "2025-Q1",
           "2025-Q2",
           "2025-Q3",
-          "2026-Q1"
+          "2026-Q1",
+          "2026-Q2"
         ],
         "native_cover_identity_pending_quarters": [
           "2025-Q4"
@@ -40283,6 +39959,35 @@
               10,
               11,
               12
+            ],
+            "financial_statement_and_note_content_review_complete": false,
+            "auditor_opinion_formally_reviewed": false
+          },
+          "formal_gate_pass": false
+        },
+        {
+          "period": "2026-Q2",
+          "title": "2026年度上半年度",
+          "source_url": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q2%20Consolidated%20Financial%20Statements_C.pdf",
+          "sha256": "a9c56c17cba6ebd9aaaa0579c1e73eea53a14623e62916bbf26a1080107b78a3",
+          "bytes": 9323383,
+          "archive_path": "evidence/v880/originals/2330/full_statements/2026-Q2_a9c56c17cba6ebd9aaaa.pdf",
+          "index_sha256": "4531fd57b7eea3a5056630cbad24c706be972b4e41e245102d31bcbef9c324ba",
+          "captured_at_utc": "2026-12-15T02:03:33.075722+00:00",
+          "pdf_identity": {
+            "page_count": 61,
+            "pdf_cover_issuer_and_period_verified": true,
+            "four_statements_and_notes_listed_in_contents": true,
+            "identity_status": "NATIVE_COVER_AND_CONTENTS_CHECKED",
+            "raster_or_unextractable_core_pages_1based": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
             ],
             "financial_statement_and_note_content_review_complete": false,
             "auditor_opinion_formally_reviewed": false
@@ -40535,10 +40240,10 @@
         "2025-Q2",
         "2025-Q3",
         "2025-Q4",
-        "2026-Q1"
+        "2026-Q1",
+        "2026-Q2"
       ],
       "missing_quarters": [
-        "2026-Q2",
         "2026-Q3"
       ],
       "source_title_coverage_complete": false,
@@ -40548,7 +40253,8 @@
         "2025-Q1",
         "2025-Q2",
         "2025-Q3",
-        "2026-Q1"
+        "2026-Q1",
+        "2026-Q2"
       ],
       "native_cover_identity_pending_quarters": [
         "2025-Q4"

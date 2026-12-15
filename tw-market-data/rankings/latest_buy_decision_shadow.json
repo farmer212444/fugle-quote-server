@@ -2,7 +2,7 @@
   "schema": "V8108_BUY_DECISION_SHADOW_V1",
   "model": "V8.10.8",
   "asof_price_date": "2026-12-14",
-  "estimate_vintage": "2026-12-15T08:55:04.066051+08:00",
+  "estimate_vintage": "2026-12-15T10:03:51.232451+08:00",
   "issuer_count": 20,
   "source_top20_order_preserved": true,
   "formal_13_gates_unchanged": true,
@@ -1194,9 +1194,8 @@
       "source_lane": "FOCUS_ONLY",
       "original_quarter_coverage": {
         "required": 8,
-        "archived": 6,
+        "archived": 7,
         "missing_quarters": [
-          "2026-Q2",
           "2026-Q3"
         ],
         "content_review_complete": false
@@ -1213,26 +1212,8 @@
     },
     {
       "code": "2317",
-      "name": "鴻海",
-      "status": "WORK_QUEUE_RESEARCH_FOCUS_NOT_A_TRADE",
-      "source_lane": "FOCUS_ONLY",
-      "original_quarter_coverage": {
-        "required": 8,
-        "archived": 7,
-        "missing_quarters": [
-          "2026-Q3"
-        ],
-        "content_review_complete": false
-      },
-      "research_upside_pct": 111.39,
-      "company_and_strategy_formal_pass_count": 0,
-      "unresolved_gate_count": 13,
-      "buy_decision": "NOT_AUTHORIZED_UNVERIFIED",
-      "risk_reward_status": "PENDING_VERIFIED_BEAR_LOSS_AND_CALIBRATED_NET_RETURN",
-      "insider_buy_sell": "PENDING_VERIFIED_BUY_SELL_HOLDER_IDENTITY_AND_PIT",
-      "actual_portfolio_capacity": "PENDING_ACTUAL_HOLDINGS_CORRELATIONS_AND_EXECUTION_CAPACITY",
-      "position_size_ntd": null,
-      "formal_Aplus_created": false
+      "status": "NO_CURRENT_WORK_QUEUE_DIAGNOSTIC",
+      "buy_decision": "NOT_AUTHORIZED_UNVERIFIED"
     }
   ],
   "missing_data_requirements": {
@@ -1246,10 +1227,10 @@
   "no_trade_instruction": true,
   "automatic_deployment": false,
   "source_sha256": {
-    "quality": "fff99ce5400aafd7ee1629cecfdf06d03be46161b7cc73d7b02ecf2f5d462361",
-    "readiness": "9d2f6a8444aa935cf467b707302558689398f262d3c9879478eb7a965e5e51e7",
-    "work_queue": "62e51cd7c911bccc47bfa99991d9d74f44fd0b0a7bd6af14b7751bb159e45264",
+    "quality": "6c25fdce2bdd86098a0f10edf55bcaa4bed8e8d8f107873199afdc8d0dbe972a",
+    "readiness": "267b3fe7cb10ff25e1a8f25a23788b64433b435e6893c8e5051d7ab666f5fa1d",
+    "work_queue": "b34673615eee4fd92266aabe9cd6626b2048908d0e0015d38051737ee2a75029",
     "config": "f194399b91ba60882d5750e873dce9e4b60d59b7ff33fc66d74fa3c5ac592ba2",
-    "drawdown": "48f7b64791b0620446816b27562a118b6ade3328f9349b747d36816eaa03728b"
+    "drawdown": "b92c1bb403a397af417e638480ecac52979707a09a017db3229e9cc0910a85a9"
   }
 }

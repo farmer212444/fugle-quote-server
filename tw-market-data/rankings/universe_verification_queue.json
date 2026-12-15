@@ -1,7 +1,7 @@
 {
   "model": "V8.10.8",
   "asof_price_date": "2026-12-14",
-  "source_estimate_vintage": "2026-12-15T08:55:04.066051+08:00",
+  "source_estimate_vintage": "2026-12-15T10:03:51.232451+08:00",
   "universe_priced": 1996,
   "normalized_financial_issuers": 1986,
   "model_issuer_rows": 2007,
@@ -686,32 +686,6 @@
       "name": "海悅",
       "lane": "HIGH_UPSIDE_EVIDENCE_REVIEW",
       "research_upside_pct": 111.78995673536872,
-      "certification": "NOT_CERTIFIED",
-      "required_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ],
-      "review_state": "PENDING_SOURCE_VERIFICATION",
-      "source_status": "CERTIFICATION_PENDING",
-      "exclusion_reasons": []
-    },
-    {
-      "code": "2317",
-      "market": "TWSE",
-      "name": "鴻海",
-      "lane": "HIGH_UPSIDE_EVIDENCE_REVIEW",
-      "research_upside_pct": 111.38840512693697,
       "certification": "NOT_CERTIFIED",
       "required_gates": [
         "original_eight_quarter_statements",
@@ -14257,7 +14231,7 @@
       "market": "TWSE",
       "name": "聯電",
       "lane": "OTHER_VALUED_EVIDENCE_REVIEW",
-      "research_upside_pct": -22.120976428931492,
+      "research_upside_pct": -22.094393861441787,
       "certification": "NOT_CERTIFIED",
       "required_gates": [
         "original_eight_quarter_statements",
@@ -24781,6 +24755,34 @@
       "source_status": "PRICE_FILTER_BELOW_8_TWD",
       "exclusion_reasons": [
         "PRICE_FILTER_BELOW_8_TWD"
+      ]
+    },
+    {
+      "code": "2317",
+      "market": "TWSE",
+      "name": "鴻海",
+      "lane": "UNVALUED_INPUT_REPAIR",
+      "research_upside_pct": null,
+      "certification": "NOT_CERTIFIED",
+      "required_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ],
+      "review_state": "PENDING_SOURCE_VERIFICATION",
+      "source_status": "CERTIFICATION_PENDING",
+      "exclusion_reasons": [
+        "CB_LEGAL_CONVERSION_INPUTS_MISSING"
       ]
     },
     {
@@ -55121,9 +55123,9 @@
     }
   ],
   "counts": {
-    "HIGH_UPSIDE_EVIDENCE_REVIEW": 241,
+    "HIGH_UPSIDE_EVIDENCE_REVIEW": 240,
     "OTHER_VALUED_EVIDENCE_REVIEW": 481,
-    "UNVALUED_INPUT_REPAIR": 1285
+    "UNVALUED_INPUT_REPAIR": 1286
   },
   "blocking_rules": [
     "Never mark PASS without issuer-specific source, publication time, financial period and document hash.",

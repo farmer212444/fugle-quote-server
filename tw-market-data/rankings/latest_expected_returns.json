@@ -1,8 +1,8 @@
 {
   "schema": "EXPECTED_RETURN_STATUS_V1",
   "model": "V8.10.8",
-  "observed_at": "2026-12-15T00:56:09.814969+00:00",
-  "source_estimate_vintage": "2026-12-15T08:55:04.066051+08:00",
+  "observed_at": "2026-12-15T02:04:46.346446+00:00",
+  "source_estimate_vintage": "2026-12-15T10:03:51.232451+08:00",
   "source_price_date": "2026-12-14",
   "target_date": "2027-12-31",
   "return_definition": "HYPOTHETICAL_REFERENCE_CLOSE_TO_TARGET_NET_TOTAL_RETURN",
@@ -23,13 +23,13 @@
   "registration_id": "e90880a9137e449d9c502862340a9aa4417cb73e71a9c581077ef74048eddb56",
   "registration_sha256": "1fe19f7e0d4c4f1c3d31ec08a64abf41e7672952b5a129482e33f48aeebcb2d8",
   "universe_rows": 2007,
-  "comparable_forecasts": 722,
+  "comparable_forecasts": 721,
   "verified_mature_observations": 0,
   "source_errors": [],
   "issuer_status_counts": {
-    "NO_COMPARABLE_FORECAST": 1285,
+    "NO_COMPARABLE_FORECAST": 1286,
     "EXPECTED_RETURN_SCENARIOS_INVALID": 28,
-    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 694
+    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 693
   },
   "issuer_results": [
     {
@@ -17149,30 +17149,9 @@
       "market": "TWSE",
       "code": "2317",
       "name": "鴻海",
-      "schema": "EMPIRICAL_TERMINAL_WEALTH_V1",
-      "return_definition": "HYPOTHETICAL_REFERENCE_CLOSE_TO_TARGET_NET_TOTAL_RETURN",
-      "status": "AWAITING_MATCHED_MATURE_OOS_COHORTS",
-      "holding_calendar_days": 382,
-      "matched_rows": 0,
-      "independent_training_cohorts": 0,
-      "diagnostics": {
-        "status": "AWAITING_MATCHED_MATURE_OOS_COHORTS",
-        "diagnostics_passed": false,
-        "oos_cohorts": 0,
-        "oos_rows": 0,
-        "oos_issuers": 0,
-        "minimum_oos_issuers": 20,
-        "multiclass_brier": null,
-        "reliability_bins": []
-      },
+      "status": "NO_COMPARABLE_FORECAST",
       "scenario_probabilities": null,
-      "expected_net_total_return": null,
-      "annualized_expected_terminal_wealth": null,
-      "formal_Aplus_added": 0,
-      "investment_outperformance_proven": false,
-      "automatic_deployment": false,
-      "cost_policy_sha256": "190426a1b0f516ae170bbf0fe417008635b4c669926292945622210965989d9e",
-      "research_policy_sha256": "9d5335d4569a379971dfba4e4bcacfc6556d4a7a58d2e2a0a31ac06897a77f16"
+      "expected_net_total_return": null
     },
     {
       "market": "TWSE",

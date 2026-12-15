@@ -1,19 +1,19 @@
 {
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-15T08:55:04.066051+08:00",
+  "estimate_vintage": "2026-12-15T10:03:51.232451+08:00",
   "asof_price_date": "2026-12-14",
   "tracked_issuers": 2007,
-  "valued_candidates": 722,
-  "prioritized_count": 242,
-  "high_upside_research_candidates": 241,
-  "high_upside_profiles_probed": 241,
+  "valued_candidates": 721,
+  "prioritized_count": 241,
+  "high_upside_research_candidates": 240,
+  "high_upside_profiles_probed": 240,
   "high_upside_not_probed": 0,
   "market_price_archived_sessions": 40,
   "official_price_archival_receipts": [
     {
       "date": "2026-12-14",
       "path": "tw-market-data/prices/2026-12-14.json",
-      "sha256": "124b364aa786d85ccef2e9f27be6bec4b947ea7296a16187c9f3a8bcfebe94db",
+      "sha256": "1f2d093f04171c6038e1a2d876d7ea3db23c68ae4ef83b8c87c1ec53bc76f42e",
       "raw_official_bytes_independently_authenticated": false,
       "manifest_crosscheck": true
     },
@@ -292,12 +292,12 @@
     }
   ],
   "counts": {
-    "normalized_full_8q_income": 242,
-    "normalized_full_8q_cash": 242,
+    "normalized_full_8q_income": 241,
+    "normalized_full_8q_cash": 241,
     "latest_primary_numbers": 0,
-    "20_sessions_observed": 242,
-    "20_sessions_from_individual_TWSE_history": 158,
-    "unverified_bond_terms_issuers": 47
+    "20_sessions_observed": 241,
+    "20_sessions_from_individual_TWSE_history": 157,
+    "unverified_bond_terms_issuers": 46
   },
   "top_priority_evidence": [
     {
@@ -3438,271 +3438,6 @@
         ],
         "overlapping_sessions_checked": 27,
         "reused_issuer_history_sessions": 78,
-        "original_capture_is_not_authenticated_issuer_PIT": true,
-        "spread_and_limit_price_execution_not_verified": true,
-        "tradability_gate": "PENDING_NOT_CERTIFIED"
-      },
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ],
-      "ready_for_formal_certification": false,
-      "newly_passed_gates": [],
-      "source_tier": "NORMALIZED_ARCHIVE_AND_CAPTURE_RECEIPTS_NOT_INDEPENDENT_ORIGINAL_ATTESTATION"
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "market": "TWSE",
-      "research_upside_pct": 111.38840512693697,
-      "source_status": "CERTIFICATION_PENDING",
-      "financial": {
-        "normalized_income_8q_count": 8,
-        "normalized_cashflow_8q_count": 8,
-        "missing_income_periods": [],
-        "missing_cashflow_periods": [],
-        "latest_primary_key_numbers_checked": false,
-        "full_eight_quarter_original_notes_audit": false,
-        "filing_specific_disclosure_timestamps_verified": false,
-        "original_eight_quarter_gate": "PENDING_NOT_CERTIFIED"
-      },
-      "capital": {
-        "issued_share_master_present": true,
-        "reported_bond_count": 1,
-        "unverified_bond_terms": [
-          "XS2886113278"
-        ],
-        "dated_capital_terms_receipt_present": true,
-        "dated_capital_terms_fully_certified": false,
-        "no_listed_bond_does_not_prove_no_other_dilution": true,
-        "fully_diluted_shares_gate": "PENDING_NOT_CERTIFIED"
-      },
-      "market_history": {
-        "available_market_archives": 40,
-        "observed_20_session_issuer_count": 20,
-        "five_day": {
-          "sessions": 5,
-          "first": "2026-12-08",
-          "last": "2026-12-14",
-          "median_turnover_ntd": 5477700811,
-          "min_turnover_ntd": 4995599871,
-          "zero_turnover_days": 0,
-          "hypothetical_position_ntd": 5000000,
-          "participation_cap": 0.2,
-          "exit_sessions_at_median": 0.0,
-          "estimates_are_idealized_not_fills": true
-        },
-        "twenty_day": {
-          "sessions": 20,
-          "first": "2026-11-17",
-          "last": "2026-12-14",
-          "median_turnover_ntd": 7453483960.5,
-          "min_turnover_ntd": 4401848616,
-          "zero_turnover_days": 0,
-          "hypothetical_position_ntd": 5000000,
-          "participation_cap": 0.2,
-          "exit_sessions_at_median": 0.0,
-          "estimates_are_idealized_not_fills": true
-        },
-        "sixty_day": null,
-        "spread_and_order_book_evidence_available": false,
-        "tradability_gate": "PENDING_NOT_CERTIFIED"
-      },
-      "issuer_historical_market_data": {
-        "status": "SOURCE_CAPTURED_NOT_FULL_TRADABILITY",
-        "available_sessions": 356,
-        "twenty_day": {
-          "sessions": 20,
-          "first": "2026-11-17",
-          "last": "2026-12-14",
-          "median_turnover_ntd": 7453483960.5,
-          "min_turnover_ntd": 4401848616,
-          "zero_turnover_days": 0,
-          "hypothetical_position_ntd": 5000000,
-          "participation_cap": 0.2,
-          "exit_sessions_at_median": 0.0,
-          "estimates_are_idealized_not_fills": true
-        },
-        "five_day": {
-          "sessions": 5,
-          "first": "2026-12-08",
-          "last": "2026-12-14",
-          "median_turnover_ntd": 5477700811,
-          "min_turnover_ntd": 4995599871,
-          "zero_turnover_days": 0,
-          "hypothetical_position_ntd": 5000000,
-          "participation_cap": 0.2,
-          "exit_sessions_at_median": 0.0,
-          "estimates_are_idealized_not_fills": true
-        },
-        "sixty_day": {
-          "sessions": 60,
-          "first": "2026-09-15",
-          "last": "2026-12-14",
-          "median_turnover_ntd": 9145292250.0,
-          "min_turnover_ntd": 3918516707,
-          "zero_turnover_days": 0,
-          "hypothetical_position_ntd": 5000000,
-          "participation_cap": 0.2,
-          "exit_sessions_at_median": 0.0,
-          "estimates_are_idealized_not_fills": true
-        },
-        "validated_archive_additions": 28,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 5262304786,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-11",
-            "turnover_ntd": 7112061428,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-10",
-            "turnover_ntd": 5477700811,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-09",
-            "turnover_ntd": 4995599871,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-08",
-            "turnover_ntd": 6743116769,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-07",
-            "turnover_ntd": 6955896265,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-04",
-            "turnover_ntd": 5194110174,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-03",
-            "turnover_ntd": 5817070460,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-30",
-            "turnover_ntd": 16602549257,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-27",
-            "turnover_ntd": 7501659447,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-26",
-            "turnover_ntd": 11572217309,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-25",
-            "turnover_ntd": 19747591106,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-24",
-            "turnover_ntd": 4401848616,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-23",
-            "turnover_ntd": 16679078973,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-20",
-            "turnover_ntd": 14637730909,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-19",
-            "turnover_ntd": 11263207774,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-18",
-            "turnover_ntd": 9696958881,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-17",
-            "turnover_ntd": 12795399354,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-16",
-            "turnover_ntd": 18232288164,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-13",
-            "turnover_ntd": 9824951148,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-12",
-            "turnover_ntd": 7055150587,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-11",
-            "turnover_ntd": 5873638161,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-10",
-            "turnover_ntd": 11015750342,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-09",
-            "turnover_ntd": 12054513037,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-10-30",
-            "turnover_ntd": 8176481537,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-10-29",
-            "turnover_ntd": 5323436183,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-10-28",
-            "turnover_ntd": 10698110575,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-10-27",
-            "turnover_ntd": 13236331156,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 12,
-        "reused_issuer_history_sessions": 328,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -33706,48 +33441,6 @@
     {
       "code": "2348",
       "name": "海悅",
-      "gate": "out_of_sample_validation",
-      "status": "MANUAL_OR_DATED_ORIGINAL_REVIEW_PENDING",
-      "automatic_pass_prohibited": true
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "gate": "management_promises",
-      "status": "MANUAL_OR_DATED_ORIGINAL_REVIEW_PENDING",
-      "automatic_pass_prohibited": true
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "gate": "auditor_scope",
-      "status": "MANUAL_OR_DATED_ORIGINAL_REVIEW_PENDING",
-      "automatic_pass_prohibited": true
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "gate": "forecast_bridge",
-      "status": "MANUAL_OR_DATED_ORIGINAL_REVIEW_PENDING",
-      "automatic_pass_prohibited": true
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "gate": "matched_peers_and_cycle",
-      "status": "MANUAL_OR_DATED_ORIGINAL_REVIEW_PENDING",
-      "automatic_pass_prohibited": true
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
-      "gate": "point_in_time",
-      "status": "MANUAL_OR_DATED_ORIGINAL_REVIEW_PENDING",
-      "automatic_pass_prohibited": true
-    },
-    {
-      "code": "2317",
-      "name": "鴻海",
       "gate": "out_of_sample_validation",
       "status": "MANUAL_OR_DATED_ORIGINAL_REVIEW_PENDING",
       "automatic_pass_prohibited": true
