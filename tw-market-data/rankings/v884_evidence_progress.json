@@ -1,6 +1,6 @@
 {
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-16T03:33:37.228935+08:00",
+  "estimate_vintage": "2026-12-16T04:19:23.731365+08:00",
   "asof_price_date": "2026-12-15",
   "tracked_issuers": 2007,
   "valued_candidates": 717,
@@ -13,7 +13,7 @@
     {
       "date": "2026-12-15",
       "path": "tw-market-data/prices/2026-12-15.json",
-      "sha256": "63f0130ca18502016bf3049efbcf79e5c0b674db571f46d55b87b217886d62e2",
+      "sha256": "3662adbaf83c75ea9adb8e2d2a8eaea45359bd0c5d247da82823cc3834ded27b",
       "raw_official_bytes_independently_authenticated": false,
       "manifest_crosscheck": true
     },
@@ -303,7 +303,7 @@
     "normalized_full_8q_cash": 265,
     "latest_primary_numbers": 0,
     "20_sessions_observed": 265,
-    "20_sessions_from_individual_TWSE_history": 165,
+    "20_sessions_from_individual_TWSE_history": 172,
     "unverified_bond_terms_issuers": 49
   },
   "top_priority_evidence": [
@@ -665,21 +665,10 @@
           "exit_sessions_at_median": 0.46,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 77927285,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 44320823,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -798,21 +787,10 @@
           "exit_sessions_at_median": 2.62,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 8679413,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 2322939,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -1215,7 +1193,42 @@
         "spread_and_order_book_evidence_available": false,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
       },
-      "issuer_historical_market_data": null,
+      "issuer_historical_market_data": {
+        "status": "SOURCE_CAPTURED_NOT_FULL_TRADABILITY",
+        "available_sessions": 51,
+        "twenty_day": {
+          "sessions": 20,
+          "first": "2026-11-18",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 11497072702.5,
+          "min_turnover_ntd": 267773040,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.0,
+          "estimates_are_idealized_not_fills": true
+        },
+        "five_day": {
+          "sessions": 5,
+          "first": "2026-12-09",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 10260865174,
+          "min_turnover_ntd": 4116989522,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.0,
+          "estimates_are_idealized_not_fills": true
+        },
+        "sixty_day": null,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 51,
+        "original_capture_is_not_authenticated_issuer_PIT": true,
+        "spread_and_limit_price_execution_not_verified": true,
+        "tradability_gate": "PENDING_NOT_CERTIFIED"
+      },
       "pending_gates": [
         "original_eight_quarter_statements",
         "cash_and_working_capital",
@@ -1330,21 +1343,10 @@
           "exit_sessions_at_median": 0.42,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 23986229,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 22556128,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -1463,21 +1465,10 @@
           "exit_sessions_at_median": 0.16,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 37674177,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 33358819,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -1596,21 +1587,10 @@
           "exit_sessions_at_median": 7.54,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1674794,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1813347,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -1977,21 +1957,10 @@
           "exit_sessions_at_median": 2.84,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 7850013,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 9714736,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -2110,21 +2079,10 @@
           "exit_sessions_at_median": 0.19,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 48228377,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 57875197,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -2204,7 +2162,42 @@
         "spread_and_order_book_evidence_available": false,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
       },
-      "issuer_historical_market_data": null,
+      "issuer_historical_market_data": {
+        "status": "SOURCE_CAPTURED_NOT_FULL_TRADABILITY",
+        "available_sessions": 51,
+        "twenty_day": {
+          "sessions": 20,
+          "first": "2026-11-18",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 116830038.5,
+          "min_turnover_ntd": 6657188,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.21,
+          "estimates_are_idealized_not_fills": true
+        },
+        "five_day": {
+          "sessions": 5,
+          "first": "2026-12-09",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 41546825,
+          "min_turnover_ntd": 29314319,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.6,
+          "estimates_are_idealized_not_fills": true
+        },
+        "sixty_day": null,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 51,
+        "original_capture_is_not_authenticated_issuer_PIT": true,
+        "spread_and_limit_price_execution_not_verified": true,
+        "tradability_gate": "PENDING_NOT_CERTIFIED"
+      },
       "pending_gates": [
         "original_eight_quarter_statements",
         "cash_and_working_capital",
@@ -2280,7 +2273,42 @@
         "spread_and_order_book_evidence_available": false,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
       },
-      "issuer_historical_market_data": null,
+      "issuer_historical_market_data": {
+        "status": "SOURCE_CAPTURED_NOT_FULL_TRADABILITY",
+        "available_sessions": 51,
+        "twenty_day": {
+          "sessions": 20,
+          "first": "2026-11-18",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 1532246569.0,
+          "min_turnover_ntd": 171979100,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.02,
+          "estimates_are_idealized_not_fills": true
+        },
+        "five_day": {
+          "sessions": 5,
+          "first": "2026-12-09",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 1341555706,
+          "min_turnover_ntd": 945018326,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.02,
+          "estimates_are_idealized_not_fills": true
+        },
+        "sixty_day": null,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 51,
+        "original_capture_is_not_authenticated_issuer_PIT": true,
+        "spread_and_limit_price_execution_not_verified": true,
+        "tradability_gate": "PENDING_NOT_CERTIFIED"
+      },
       "pending_gates": [
         "original_eight_quarter_statements",
         "cash_and_working_capital",
@@ -2624,7 +2652,42 @@
         "spread_and_order_book_evidence_available": false,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
       },
-      "issuer_historical_market_data": null,
+      "issuer_historical_market_data": {
+        "status": "SOURCE_CAPTURED_NOT_FULL_TRADABILITY",
+        "available_sessions": 51,
+        "twenty_day": {
+          "sessions": 20,
+          "first": "2026-11-18",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 403112870.0,
+          "min_turnover_ntd": 157839495,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.06,
+          "estimates_are_idealized_not_fills": true
+        },
+        "five_day": {
+          "sessions": 5,
+          "first": "2026-12-09",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 255177822,
+          "min_turnover_ntd": 157839495,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.1,
+          "estimates_are_idealized_not_fills": true
+        },
+        "sixty_day": null,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 51,
+        "original_capture_is_not_authenticated_issuer_PIT": true,
+        "spread_and_limit_price_execution_not_verified": true,
+        "tradability_gate": "PENDING_NOT_CERTIFIED"
+      },
       "pending_gates": [
         "original_eight_quarter_statements",
         "cash_and_working_capital",
@@ -3134,21 +3197,10 @@
           "exit_sessions_at_median": 1.08,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 8137212,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 9115379,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -3267,21 +3319,10 @@
           "exit_sessions_at_median": 1.03,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 6389001,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 12638854,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -3400,21 +3441,10 @@
           "exit_sessions_at_median": 0.15,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 50785732,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 64788112,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -3496,7 +3526,42 @@
         "spread_and_order_book_evidence_available": false,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
       },
-      "issuer_historical_market_data": null,
+      "issuer_historical_market_data": {
+        "status": "SOURCE_CAPTURED_NOT_FULL_TRADABILITY",
+        "available_sessions": 51,
+        "twenty_day": {
+          "sessions": 20,
+          "first": "2026-11-18",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 73977649.0,
+          "min_turnover_ntd": 36421313,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.34,
+          "estimates_are_idealized_not_fills": true
+        },
+        "five_day": {
+          "sessions": 5,
+          "first": "2026-12-09",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 53950545,
+          "min_turnover_ntd": 36421313,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.46,
+          "estimates_are_idealized_not_fills": true
+        },
+        "sixty_day": null,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 51,
+        "original_capture_is_not_authenticated_issuer_PIT": true,
+        "spread_and_limit_price_execution_not_verified": true,
+        "tradability_gate": "PENDING_NOT_CERTIFIED"
+      },
       "pending_gates": [
         "original_eight_quarter_statements",
         "cash_and_working_capital",
@@ -3572,7 +3637,42 @@
         "spread_and_order_book_evidence_available": false,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
       },
-      "issuer_historical_market_data": null,
+      "issuer_historical_market_data": {
+        "status": "SOURCE_CAPTURED_NOT_FULL_TRADABILITY",
+        "available_sessions": 51,
+        "twenty_day": {
+          "sessions": 20,
+          "first": "2026-11-18",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 71116394.5,
+          "min_turnover_ntd": 6894225,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.35,
+          "estimates_are_idealized_not_fills": true
+        },
+        "five_day": {
+          "sessions": 5,
+          "first": "2026-12-09",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 45146908,
+          "min_turnover_ntd": 32306307,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.55,
+          "estimates_are_idealized_not_fills": true
+        },
+        "sixty_day": null,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 51,
+        "original_capture_is_not_authenticated_issuer_PIT": true,
+        "spread_and_limit_price_execution_not_verified": true,
+        "tradability_gate": "PENDING_NOT_CERTIFIED"
+      },
       "pending_gates": [
         "original_eight_quarter_statements",
         "cash_and_working_capital",
@@ -3930,21 +4030,10 @@
           "exit_sessions_at_median": 0.38,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 52013447,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 43574632,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -4027,7 +4116,42 @@
         "spread_and_order_book_evidence_available": false,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
       },
-      "issuer_historical_market_data": null,
+      "issuer_historical_market_data": {
+        "status": "SOURCE_CAPTURED_NOT_FULL_TRADABILITY",
+        "available_sessions": 51,
+        "twenty_day": {
+          "sessions": 20,
+          "first": "2026-11-18",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 414706662.0,
+          "min_turnover_ntd": 49473060,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.06,
+          "estimates_are_idealized_not_fills": true
+        },
+        "five_day": {
+          "sessions": 5,
+          "first": "2026-12-09",
+          "last": "2026-12-15",
+          "median_turnover_ntd": 263263529,
+          "min_turnover_ntd": 177698607,
+          "zero_turnover_days": 0,
+          "hypothetical_position_ntd": 5000000,
+          "participation_cap": 0.2,
+          "exit_sessions_at_median": 0.09,
+          "estimates_are_idealized_not_fills": true
+        },
+        "sixty_day": null,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 51,
+        "original_capture_is_not_authenticated_issuer_PIT": true,
+        "spread_and_limit_price_execution_not_verified": true,
+        "tradability_gate": "PENDING_NOT_CERTIFIED"
+      },
       "pending_gates": [
         "original_eight_quarter_statements",
         "cash_and_working_capital",
@@ -4714,21 +4838,10 @@
           "exit_sessions_at_median": 0.01,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2438666641,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 3677126091,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -4847,21 +4960,10 @@
           "exit_sessions_at_median": 4.2,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 117401564,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 524244833,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -5486,21 +5588,10 @@
           "exit_sessions_at_median": 3.28,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 8473886,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 5204143,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -5619,21 +5710,10 @@
           "exit_sessions_at_median": 0.28,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 20749880,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 17882357,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -5754,21 +5834,10 @@
           "exit_sessions_at_median": 0.79,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 10308771,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 10128144,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -5887,21 +5956,10 @@
           "exit_sessions_at_median": 2.67,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 4451080,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 5337892,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -6289,21 +6347,10 @@
           "exit_sessions_at_median": 0.59,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 20709012,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 50435872,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -6425,21 +6472,10 @@
           "exit_sessions_at_median": 0.04,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 341302845,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 954136379,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -7373,8 +7409,8 @@
             "daily_archive_turnover_ntd": 81770945
           }
         ],
-        "validated_archive_additions": 2,
-        "overlapping_sessions_checked": 38,
+        "validated_archive_additions": 0,
+        "overlapping_sessions_checked": 40,
         "tradability_gate": "PENDING_NOT_CERTIFIED",
         "spread_and_limit_price_execution_not_verified": true
       },
@@ -8383,21 +8419,10 @@
           "exit_sessions_at_median": 0.29,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 56022982,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 40528545,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -9210,21 +9235,10 @@
           "exit_sessions_at_median": 3.61,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 5035100,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 3901210,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -9419,21 +9433,10 @@
           "exit_sessions_at_median": 0.13,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 59046532,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 95948591,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -9552,21 +9555,10 @@
           "exit_sessions_at_median": 0.26,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 43645660,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 94562755,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -9763,21 +9755,10 @@
           "exit_sessions_at_median": 1.96,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 4735295,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 12535673,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -10050,21 +10031,10 @@
           "exit_sessions_at_median": 11.93,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1533102,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1914849,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -10917,8 +10887,8 @@
             "daily_archive_turnover_ntd": 1660637910
           }
         ],
-        "validated_archive_additions": 2,
-        "overlapping_sessions_checked": 38,
+        "validated_archive_additions": 0,
+        "overlapping_sessions_checked": 40,
         "tradability_gate": "PENDING_NOT_CERTIFIED",
         "spread_and_limit_price_execution_not_verified": true
       },
@@ -11127,21 +11097,10 @@
           "exit_sessions_at_median": 1.36,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 10850611,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 15463926,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -11564,21 +11523,10 @@
           "exit_sessions_at_median": 20.12,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1481495,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1152957,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -11697,21 +11645,10 @@
           "exit_sessions_at_median": 0.99,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 9173622,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 28656187,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -11908,21 +11845,10 @@
           "exit_sessions_at_median": 0.07,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 179775409,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 173701815,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -12347,21 +12273,10 @@
           "exit_sessions_at_median": 21.38,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1300450,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 360700,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -12712,21 +12627,10 @@
           "exit_sessions_at_median": 10.01,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1599435,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1254359,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -12923,21 +12827,10 @@
           "exit_sessions_at_median": 0.22,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 51041954,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 61793863,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -13457,21 +13350,10 @@
           "exit_sessions_at_median": 2.03,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 9078130,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 6283145,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -14575,21 +14457,10 @@
           "exit_sessions_at_median": 2.96,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 10829800,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 11134476,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -14936,21 +14807,10 @@
           "exit_sessions_at_median": 0.6,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 63453389,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 51176100,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -15350,21 +15210,10 @@
           "exit_sessions_at_median": 0.43,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 41515458,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 37982676,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -15563,21 +15412,10 @@
           "exit_sessions_at_median": 0.54,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 24373339,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 33069846,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -15700,21 +15538,10 @@
           "exit_sessions_at_median": 2.42,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 4239947,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 5029573,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -15909,21 +15736,10 @@
           "exit_sessions_at_median": 0.06,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1256735661,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 679047660,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -16118,21 +15934,10 @@
           "exit_sessions_at_median": 4.89,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 4943500,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 4596010,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -16550,21 +16355,10 @@
           "exit_sessions_at_median": 0.28,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 35950847,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 40455980,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -16964,21 +16758,10 @@
           "exit_sessions_at_median": 0.91,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 15502013,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 20055432,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -17097,21 +16880,10 @@
           "exit_sessions_at_median": 0.03,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 366640467,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 344181278,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -17308,21 +17080,10 @@
           "exit_sessions_at_median": 0.75,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 6724424,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 11815334,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -17443,21 +17204,10 @@
           "exit_sessions_at_median": 0.16,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 45520954,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 53157850,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -17576,21 +17326,10 @@
           "exit_sessions_at_median": 1.42,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 8060534,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 13770968,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -17709,21 +17448,10 @@
           "exit_sessions_at_median": 1.57,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 6601166,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 30507219,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -18085,21 +17813,10 @@
           "exit_sessions_at_median": 12.81,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 5044660,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 2929545,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 32,
-        "reused_issuer_history_sessions": 446,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 34,
+        "reused_issuer_history_sessions": 448,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -18372,21 +18089,10 @@
           "exit_sessions_at_median": 3.3,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 3665006,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 4876936,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -18733,21 +18439,10 @@
           "exit_sessions_at_median": 0.97,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 8929864,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 9350608,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -18942,21 +18637,10 @@
           "exit_sessions_at_median": 8.21,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2979041,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1772156,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -19151,21 +18835,10 @@
           "exit_sessions_at_median": 0.22,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 34850322,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 47402933,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -19284,21 +18957,10 @@
           "exit_sessions_at_median": 0.49,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 22422423,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 33017726,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -19493,21 +19155,10 @@
           "exit_sessions_at_median": 9.73,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2445508,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1100149,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -19854,21 +19505,10 @@
           "exit_sessions_at_median": 31.21,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2016915,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1363910,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -20636,21 +20276,10 @@
           "exit_sessions_at_median": 3.49,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 3811825,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1975178,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -20769,21 +20398,10 @@
           "exit_sessions_at_median": 0.1,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 96194231,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 89311670,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -21181,21 +20799,10 @@
           "exit_sessions_at_median": 4.28,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 7076816,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 10458063,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -21713,21 +21320,10 @@
           "exit_sessions_at_median": 4.36,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 7151210,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 5288332,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -21846,21 +21442,10 @@
           "exit_sessions_at_median": 3.37,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2907640,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 12488899,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -21981,21 +21566,10 @@
           "exit_sessions_at_median": 0.01,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1386200921,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1776575803,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -22114,21 +21688,10 @@
           "exit_sessions_at_median": 0.96,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 10023738,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 11848918,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -22323,21 +21886,10 @@
           "exit_sessions_at_median": 0.01,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 657928007,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1637751050,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -22911,21 +22463,10 @@
           "exit_sessions_at_median": 0.64,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 21136246,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 21712687,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -23196,21 +22737,10 @@
           "exit_sessions_at_median": 1.66,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 7167258,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 9118230,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -23329,21 +22859,10 @@
           "exit_sessions_at_median": 0.68,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 23447995,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 13966351,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -23614,21 +23133,10 @@
           "exit_sessions_at_median": 3.0,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 5260541,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 2947910,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -23935,21 +23443,10 @@
           "exit_sessions_at_median": 25.08,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1190408,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1844398,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -24150,21 +23647,10 @@
           "exit_sessions_at_median": 1.07,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 7753911,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 10485142,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -24285,21 +23771,10 @@
           "exit_sessions_at_median": 0.9,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 7601485,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 10349623,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -24573,21 +24048,10 @@
           "exit_sessions_at_median": 0.53,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 17023143,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 29714763,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -24669,7 +24133,7 @@
       },
       "issuer_historical_market_data": {
         "status": "SOURCE_CAPTURED_NOT_FULL_TRADABILITY",
-        "available_sessions": 237,
+        "available_sessions": 450,
         "twenty_day": {
           "sessions": 20,
           "first": "2026-11-18",
@@ -24706,126 +24170,10 @@
           "exit_sessions_at_median": 0.67,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 23,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 20312009,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 50695915,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-11",
-            "turnover_ntd": 82644282,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-10",
-            "turnover_ntd": 111618882,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-09",
-            "turnover_ntd": 69803056,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-08",
-            "turnover_ntd": 16577059,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-07",
-            "turnover_ntd": 36698175,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-04",
-            "turnover_ntd": 69201261,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-03",
-            "turnover_ntd": 27879018,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-02",
-            "turnover_ntd": 44651011,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-01",
-            "turnover_ntd": 67291966,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-30",
-            "turnover_ntd": 25176334,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-27",
-            "turnover_ntd": 12248000,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-26",
-            "turnover_ntd": 18610164,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-25",
-            "turnover_ntd": 26259797,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-24",
-            "turnover_ntd": 57607918,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-23",
-            "turnover_ntd": 47851223,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-20",
-            "turnover_ntd": 61888021,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-19",
-            "turnover_ntd": 70158674,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-18",
-            "turnover_ntd": 68253350,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-17",
-            "turnover_ntd": 124108024,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-16",
-            "turnover_ntd": 94282125,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-11-13",
-            "turnover_ntd": 123311114,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 18,
-        "reused_issuer_history_sessions": 214,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 450,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -25324,21 +24672,10 @@
           "exit_sessions_at_median": 0.58,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 19508614,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 19939001,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -25457,21 +24794,10 @@
           "exit_sessions_at_median": 0.08,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 104500475,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 106296095,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -25744,21 +25070,10 @@
           "exit_sessions_at_median": 11.72,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1499707,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1226460,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -25877,21 +25192,10 @@
           "exit_sessions_at_median": 7.33,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 14612897,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 7259280,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -26010,21 +25314,10 @@
           "exit_sessions_at_median": 5.58,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1291384,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 2202859,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -26586,21 +25879,10 @@
           "exit_sessions_at_median": 7.44,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1238100,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 2249973,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -26719,21 +26001,10 @@
           "exit_sessions_at_median": 0.25,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 809598581,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 434457236,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -27050,21 +26321,10 @@
           "exit_sessions_at_median": 0.27,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 21421249,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 26017873,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -27259,21 +26519,10 @@
           "exit_sessions_at_median": 0.75,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 15271455,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 10860279,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -27544,21 +26793,10 @@
           "exit_sessions_at_median": 14.33,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1741027,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 9659142,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -27677,21 +26915,10 @@
           "exit_sessions_at_median": 1.6,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2949484,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 3701323,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -27810,21 +27037,10 @@
           "exit_sessions_at_median": 1.89,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 6054282,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 6317347,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -27943,21 +27159,10 @@
           "exit_sessions_at_median": 2.02,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 3198952,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 6718152,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -28076,21 +27281,10 @@
           "exit_sessions_at_median": 6.88,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2711774,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1255543,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -28209,21 +27403,10 @@
           "exit_sessions_at_median": 0.07,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 92468105,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 112300747,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -28342,21 +27525,10 @@
           "exit_sessions_at_median": 1.28,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 10235633,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 11076222,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -28706,21 +27878,10 @@
           "exit_sessions_at_median": 5.04,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 15624996,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 35101551,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -28839,21 +28000,10 @@
           "exit_sessions_at_median": 0.12,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 135691204,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 179873918,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -28972,21 +28122,10 @@
           "exit_sessions_at_median": 10.3,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 3255076,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 3863692,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -29105,21 +28244,10 @@
           "exit_sessions_at_median": 0.92,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 156134775,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 146628445,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -29238,21 +28366,10 @@
           "exit_sessions_at_median": 0.68,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 13445841,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 11608342,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -29371,21 +28488,10 @@
           "exit_sessions_at_median": 2.64,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 3637438,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 3340312,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -30052,21 +29158,10 @@
           "exit_sessions_at_median": 6.42,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1405636,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 2837325,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -30187,21 +29282,10 @@
           "exit_sessions_at_median": 14.3,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1200010,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 752422,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -30322,21 +29406,10 @@
           "exit_sessions_at_median": 1.08,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 7255854,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 10987709,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -30531,21 +29604,10 @@
           "exit_sessions_at_median": 0.04,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 277922465,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 255091774,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -30664,21 +29726,10 @@
           "exit_sessions_at_median": 0.76,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 16345401,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 15867947,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -30875,21 +29926,10 @@
           "exit_sessions_at_median": 1.15,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 5182477,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 5473468,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -31008,21 +30048,10 @@
           "exit_sessions_at_median": 5.17,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 4131496,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 5435725,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -31217,21 +30246,10 @@
           "exit_sessions_at_median": 0.04,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 422531650,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 473303365,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -31504,21 +30522,10 @@
           "exit_sessions_at_median": 11.15,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 23431068,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 85018433,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -31621,8 +30628,8 @@
             "daily_archive_turnover_ntd": 2310917695
           }
         ],
-        "validated_archive_additions": 2,
-        "overlapping_sessions_checked": 36,
+        "validated_archive_additions": 0,
+        "overlapping_sessions_checked": 38,
         "tradability_gate": "PENDING_NOT_CERTIFIED",
         "spread_and_limit_price_execution_not_verified": true
       },
@@ -31740,21 +30747,10 @@
           "exit_sessions_at_median": 0.01,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2100188795,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 3204100373,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -32086,21 +31082,10 @@
           "exit_sessions_at_median": 2.31,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 10424356,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 6443065,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -32295,21 +31280,10 @@
           "exit_sessions_at_median": 27.85,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 1097967,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 913514,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -32507,21 +31481,10 @@
           "exit_sessions_at_median": 0.06,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 314940434,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 414600984,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -33015,21 +31978,10 @@
           "exit_sessions_at_median": 1.28,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 11748353,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 20264537,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -33356,21 +32308,10 @@
           "exit_sessions_at_median": 3.01,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 59274959,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 37101154,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -33489,21 +32430,10 @@
           "exit_sessions_at_median": 6.11,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2108940,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 1893992,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -34094,21 +33024,10 @@
           "exit_sessions_at_median": 5.19,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 2200738,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 3742608,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -34303,21 +33222,10 @@
           "exit_sessions_at_median": 3.85,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 3945085,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 4214246,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
@@ -34837,21 +33745,10 @@
           "exit_sessions_at_median": 3.28,
           "estimates_are_idealized_not_fills": true
         },
-        "validated_archive_additions": 2,
-        "validated_archive_added_sessions": [
-          {
-            "date": "2026-12-15",
-            "turnover_ntd": 3372144,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          },
-          {
-            "date": "2026-12-14",
-            "turnover_ntd": 3614687,
-            "source": "SHA_CHECKED_MARKET_DAILY_ARCHIVE"
-          }
-        ],
-        "overlapping_sessions_checked": 39,
-        "reused_issuer_history_sessions": 453,
+        "validated_archive_additions": 0,
+        "validated_archive_added_sessions": [],
+        "overlapping_sessions_checked": 41,
+        "reused_issuer_history_sessions": 455,
         "original_capture_is_not_authenticated_issuer_PIT": true,
         "spread_and_limit_price_execution_not_verified": true,
         "tradability_gate": "PENDING_NOT_CERTIFIED"
