@@ -1,6 +1,6 @@
 {
   "schema": "RESEARCH_PIPELINE_TIMING_V1",
-  "started_at_utc": "2026-12-15T11:02:55.124220+00:00",
+  "started_at_utc": "2026-12-15T19:34:40.237388+00:00",
   "status": "SUCCESS",
   "phase": "observation",
   "stages": [
@@ -11,7 +11,7 @@
         "scripts/institutional_shadow.py"
       ],
       "status": "SUCCESS",
-      "elapsed_seconds": 3.611877,
+      "elapsed_seconds": 4.103342,
       "returncode": 0
     },
     {
@@ -21,7 +21,7 @@
         "scripts/benchmark_validation.py"
       ],
       "status": "SUCCESS",
-      "elapsed_seconds": 11.381284,
+      "elapsed_seconds": 13.663463,
       "returncode": 0
     },
     {
@@ -31,12 +31,12 @@
         "scripts/institutional_review.py"
       ],
       "status": "SUCCESS",
-      "elapsed_seconds": 101.90891,
+      "elapsed_seconds": 119.221694,
       "returncode": 0
     }
   ],
   "measures": "ORDERED_RESEARCH_STAGES_EXCLUDING_TESTS_SOURCE_REFRESH_AND_PUBLICATION",
   "engineering_timing_is_not_investment_validation": true,
-  "total_elapsed_seconds": 116.9047,
-  "completed_at_utc": "2026-12-15T11:04:52.028924+00:00"
+  "total_elapsed_seconds": 136.990443,
+  "completed_at_utc": "2026-12-15T19:36:57.227836+00:00"
 }
