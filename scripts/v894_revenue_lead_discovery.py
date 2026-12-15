@@ -63,9 +63,19 @@ def valuation_points(model_row):
 
 def build(research,revenue_rows,history_months=0):
     if research.get("model") not in ("V8.8.2","V8.10.0","V8.10.1","V8.10.2","V8.10.3","V8.10.4","V8.10.5","V8.10.6","V8.10.7","V8.10.8"):raise ValueError("MODEL_REQUIRES_REVIEW")
+    # Use the complete model summary first. Restricting valuation credit to
+    # existing shortlists creates circular selection bias in discovery.
     candidates={}
+    for row in research.get("all_model_row_summary", []):
+        upside=num(row.get("scenario_upside_pct"))
+        if row.get("rankable") and upside is not None:
+            candidates[str(row.get("code"))]=dict(
+                rankable=True,base=dict(price_upside_pct=upside))
     for key in ("top30_provisional","top48_primary_research","early_recovery_watch"):
-        for row in research.get(key,[]):candidates[str(row.get("code"))]=row
+        for row in research.get(key,[]):
+            code=str(row.get("code"))
+            if valuation_points(row)[1] is None or code not in candidates:
+                candidates[code]=row
     seen=set();out=[];excluded=[];manual_review=[]
     for row in revenue_rows:
         code=str(row.get("code",""))
@@ -118,6 +128,7 @@ def build(research,revenue_rows,history_months=0):
                 limits=["The score is a research-ordering heuristic, not a probability or trading signal.",
                         "A single monthly snapshot cannot prove multi-month continuity; missing history receives zero points.",
                         "Revenue can surface a candidate early but does not establish margin conversion, EPS, cash flow, dilution or fair value.",
+                        "Comparable valuation credit uses the complete model summary, not just existing shortlists; missing valuation remains explicitly unscored.",
                         "Lumpy project recognition and extreme base effects are retained in manual review, not the comparable Top20.",
                         "Base/EPS/PE and all 13 evidence gates remain unchanged."])
 
