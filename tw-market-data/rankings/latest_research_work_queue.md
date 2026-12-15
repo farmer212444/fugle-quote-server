@@ -1,6 +1,6 @@
 # A+ 原始證據修復佇列
 
-模型：V8.10.8；估計：2026-12-15T10:03:51.232451+08:00。
+模型：V8.10.8；估計：2026-12-15T12:11:52.789754+08:00。
 僅涵蓋當次認證診斷名單。優先關注股，再按已完成門檻排序；潛在漲幅僅作同順位排序。
 同公司原始財報集中蒐集，各項仍須獨立查核；策略證據集中蒐集後仍須核對個股與子群適用性。
 
@@ -32,9 +32,9 @@
 
 注意：A+價格候選不是正式A+；資料缺漏不等於品質FAIL，且未校準的研究價差不是機率加權期望報酬。
 
-僅達A+價格門檻的研究候選：240；其中已封存部分可進一步核閱的原件：1家、1項待核；其他已取得局部股數或交易資料的項目，仍須補齊法律條款及成交能力。
+僅達A+價格門檻的研究候選：239；其中已封存部分可進一步核閱的原件：1家、1項待核；其他已取得局部股數或交易資料的項目，仍須補齊法律條款及成交能力。
 
-已有局部來源可繼續核對：239家、433項（不等於完整原始證據或品質PASS）。
+已有局部來源可繼續核對：238家、431項（不等於完整原始證據或品質PASS）。
 
 ## 先核閱已封存原件（價差≥30%研究候選）
 
@@ -47,20 +47,20 @@
 |6274 台燿|+138.4%|尚無可直接簽核原件|original_eight_quarter_statements：蒐集並驗證原始資料及SHA|
 |8383 千附|+136.3%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |1795 美時|+135.7%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|8091 翔名|+128.7%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6642 富致|+128.2%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |3546 宇峻|+127.5%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6449 鈺邦|+126.7%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|8091 翔名|+125.3%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8043 蜜望實|+122.2%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6259 百徽|+122.1%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2368 金像電|+119.8%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|3357 臺慶科|+116.6%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8473 山林水|+116.2%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|6739 竹陞科技|+115.6%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6196 帆宣|+115.2%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|6739 竹陞科技|+115.0%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |4721 美琪瑪|+114.9%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2374 佳能|+112.9%|尚無可直接簽核原件|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |2348 海悅|+111.8%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|3357 臺慶科|+111.4%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8210 勤誠|+110.9%|尚無可直接簽核原件|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |2404 漢唐|+110.7%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6531 愛普*|+109.5%|尚無可直接簽核原件|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
@@ -84,20 +84,20 @@
 |6274 台燿|A_PLUS_PRICE_ONLY|0/13|0|13|original_eight_quarter_statements：蒐集並驗證原始資料及SHA|
 |8383 千附|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |1795 美時|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|8091 翔名|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6642 富致|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |3546 宇峻|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6449 鈺邦|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|8091 翔名|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8043 蜜望實|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6259 百徽|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2368 金像電|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|3357 臺慶科|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8473 山林水|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|6196 帆宣|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6739 竹陞科技|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|6196 帆宣|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |4721 美琪瑪|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2374 佳能|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |2348 海悅|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|3357 臺慶科|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8210 勤誠|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |2404 漢唐|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6531 愛普*|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
@@ -113,17 +113,17 @@
 |1256 鮮活果汁-KY|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |2436 偉詮電|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6133 金橋|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|6532 瑞耘|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6669 緯穎|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |2103 台橡|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |7712 博盛半導體|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6788 華景電|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|6532 瑞耘|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |3556 禾瑞亞|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6215 和椿|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6933 AMAX-KY|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |3515 華擎|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|3324 雙鴻|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |3019 亞光|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|3324 雙鴻|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |2467 志聖|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |3167 大量|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |4560 強信-KY|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
@@ -162,9 +162,9 @@
 |4155 訊映|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |3402 漢科|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2070 精湛|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|5410 國眾|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8150 南茂|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2514 龍邦|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|5410 國眾|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8438 昶昕|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |3046 建碁|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8069 元太|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
@@ -172,13 +172,12 @@
 |3003 健和興|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6138 茂達|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6667 信紘科|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|3526 凡甲|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |4931 新盛力|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |4771 望隼|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |4953 緯致|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6104 創惟|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
+|3526 凡甲|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |2423 固緯|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|3388 崇越電|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8341 日友|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6546 正基|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |3537 堡達|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
@@ -197,6 +196,7 @@
 |1904 正隆|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6584 南俊國際|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |6486 互動|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|3388 崇越電|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2441 超豐|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |4966 譜瑞-KY|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |3217 優群|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
@@ -258,8 +258,8 @@
 |9933 中鼎|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |1264 德麥|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |4915 致伸|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|6509 聚和|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |3413 京鼎|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|6509 聚和|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |8938 明安|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |7703 銳澤|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6174 安碁|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
@@ -275,6 +275,7 @@
 |6585 鼎基|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6117 迎廣|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |1558 伸興|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|9951 皇田|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |5471 松翰|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2617 台航|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2637 慧洋-KY|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
@@ -286,8 +287,6 @@
 |4439 冠星-KY|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |6257 矽格|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6728 上洋|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|9951 皇田|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|5209 新鼎|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |3211 順達|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2745 五福|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |3356 奇偶|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
@@ -298,7 +297,6 @@
 |2492 華新科|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |6175 立敦|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |5871 中租-KY|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|8147 正淩|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |2488 漢平|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2108 南帝|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |9905 大華|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
@@ -308,6 +306,7 @@
 |6235 華孚|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |3622 洋華|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |3265 台星科|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
+|8147 正淩|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |6292 迅德|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2472 立隆電|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |8048 德勝|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
