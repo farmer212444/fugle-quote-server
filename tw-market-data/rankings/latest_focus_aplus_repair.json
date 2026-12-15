@@ -1,157 +1,33 @@
 {
   "schema": "V8108_FOCUS_CERTIFICATION_REPAIR_V1",
   "model": "V8.10.8",
-  "asof_price_date": "2026-11-10",
-  "estimate_vintage": "2026-11-11T06:50:20.042032+08:00",
-  "formal_Aplus_certificates_issued_by_this_report": 0,
-  "formal_pass_added": 0,
-  "no_trading_or_position_changes": true,
+  "asof_price_date": "2026-12-14",
+  "estimate_vintage": "2026-12-15T08:55:04.066051+08:00",
+  "status": "PENDING_HISTORICAL_SCENARIO_ROLLOVER",
+  "reasons": [
+    "9802_QUARTER_ALREADY_IN_MAIN_MODEL",
+    "ValueError:REVENUE_MONTH_NOT_2026_09"
+  ],
   "review_source_hashes": {
-    "triage": "4e00d3f1de68ab715121617976fde5226d4fe0c3a3f7cd79616416e020ac79d2",
-    "aplus_lanes": "ee43da810f830163ca27b880c552d7637085575d2c6e83c9fdad3d334a5b9b89",
-    "footwear": "3e96d4c941d971c442b6e713f2ae982112c0ec6fe7f18d34a3f51f7abe4f3935",
-    "self_report_q3": "dc14fcc88788332408128834cd482e6e44ea0f538573fae380b020df93035bc0",
+    "triage": "430c07bed75065b2ad829debd54e0ddae689f8ac7bc3985ead5c316a5fe91de3",
+    "aplus_lanes": "08a87dad1e809be9cc13c5619438946a208e7c710cb54ad07e924bc3ee2ead5d",
+    "footwear": "2ef700abfcbd979a91c403179dabeb34d088607b76e8ba781869de068d096054",
+    "self_report_q3": "ce6f92275b2dbaa0df52df24e21ef1bddb3cc9de4ab979795c07247146c429f6",
     "flytech_original_manifest": "776e67f223839465f00c88972385a041762fe2c9fa319bbaa32e07980e7abde7",
     "footwear_cost_bridge": "742ef82ff7785ee75f31e7700da2bebe51989c3206c00fbfc9333479c27d73c2"
   },
-  "first_review_candidate": {
-    "code": "6206",
-    "name": "飛捷",
-    "research_upside_pct": 57.62,
-    "company_gates_pending": 12,
-    "company_gates_passed": 0,
-    "strategy_pit_oos": "STRATEGY_PIT_OOS_PENDING",
-    "current_h1_ocf_reconciliation_still_pending": true,
-    "all_13_original_gates_preserved": true,
-    "verified_presentation_pdf_count": 3,
-    "verified_full_statement_pdf_count": 8,
-    "missing_full_statement_quarters": [],
-    "review_priority": [
-      {
-        "priority": 1,
-        "gate": "original_eight_quarter_statements",
-        "status": "PENDING",
-        "evidence": "OBSERVED_PARTIAL",
-        "next_action": "逐季核對官方原始四表、修訂紀錄及完整附註",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 8
-      },
-      {
-        "priority": 2,
-        "gate": "cash_and_working_capital",
-        "status": "PENDING",
-        "evidence": "OBSERVED_PARTIAL",
-        "next_action": "以正式現金流量表對帳OCF、存貨、應收應付與實際PPE現金支出",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 8
-      },
-      {
-        "priority": 3,
-        "gate": "fully_diluted_shares",
-        "status": "PENDING",
-        "evidence": "OBSERVED_PARTIAL",
-        "next_action": "核對登記股數、員工認股、可轉債及潛在稀釋",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 8
-      },
-      {
-        "priority": 4,
-        "gate": "forecast_bridge",
-        "status": "PENDING",
-        "evidence": "OBSERVED_PARTIAL",
-        "next_action": "用訂單、ASP、良率及軟硬體組合確認2027營益橋接",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 11
-      },
-      {
-        "priority": 5,
-        "gate": "auditor_scope",
-        "status": "PENDING",
-        "evidence": "MISSING_OR_UNVERIFIED",
-        "next_action": "核對會計師意見、核閱範圍及重要性",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 8
-      },
-      {
-        "priority": 6,
-        "gate": "nonoperating_components",
-        "status": "PENDING",
-        "evidence": "MISSING_OR_UNVERIFIED",
-        "next_action": "由原始附註區分經常性及一次性業外",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 8
-      },
-      {
-        "priority": 7,
-        "gate": "tradability",
-        "status": "PENDING",
-        "evidence": "OBSERVED_PARTIAL",
-        "next_action": "補驗價差、漲跌停及持倉退出成交可行性",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 0
-      },
-      {
-        "priority": 8,
-        "gate": "point_in_time",
-        "status": "PENDING",
-        "evidence": "MISSING_OR_UNVERIFIED",
-        "next_action": "取得原始公告精確時點及當時可知資料版本",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 8
-      },
-      {
-        "priority": 9,
-        "gate": "insider_claims",
-        "status": "PENDING",
-        "evidence": "MISSING_OR_UNVERIFIED",
-        "next_action": "比對內部人申報、交易日、股數及持股變化",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 0
-      },
-      {
-        "priority": 10,
-        "gate": "matched_peers_and_cycle",
-        "status": "PENDING",
-        "evidence": "MISSING_OR_UNVERIFIED",
-        "next_action": "按產品結構比對同業Forward PE與景氣全週期",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 0
-      },
-      {
-        "priority": 11,
-        "gate": "management_promises",
-        "status": "PENDING",
-        "evidence": "OBSERVED_PARTIAL",
-        "next_action": "逐頁抽取法說承諾並與後續實績核對",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 3
-      },
-      {
-        "priority": 12,
-        "gate": "dividend_window",
-        "status": "PENDING",
-        "evidence": "OBSERVED_PARTIAL",
-        "next_action": "核對除息、實際發放日期與每股股利",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 11
-      },
-      {
-        "priority": 13,
-        "gate": "out_of_sample_validation",
-        "status": "PENDING",
-        "evidence": "MISSING_OR_UNVERIFIED",
-        "next_action": "用當時股票母體與歷史模型凍結版本做樣本外回測",
-        "owner_signoff": "NOT_RECORDED",
-        "issuer_original_PDFs_for_this_gate": 0
-      }
-    ]
-  },
+  "formal_Aplus_certificates_issued_by_this_report": 0,
+  "formal_pass_added": 0,
+  "no_trading_or_position_changes": true,
+  "review_pack_not_written": true,
+  "first_review_candidate": null,
+  "second_focus": null,
   "review_starter": {
     "schema": "V8108_6206_13_GATE_REVIEW_STARTER_NOT_CERTIFICATE",
     "code": "6206",
-    "financial_period": "2026-Q2",
-    "reviewed_financial_period": "2026-Q2",
-    "estimate_vintage": "2026-11-11T06:50:20.042032+08:00",
+    "financial_period": "2026-Q3",
+    "reviewed_financial_period": "2026-Q3",
+    "estimate_vintage": "2026-12-15T08:55:04.066051+08:00",
     "originals_sha256_checked": 3,
     "presentations": [
       {
@@ -186,18 +62,6 @@
       }
     ],
     "official_full_statement_originals": [
-      {
-        "period": "2024-Q3",
-        "url": "https://doc.twse.com.tw/pdf/202403_6206_AI1_20261110_123128.pdf",
-        "sha256": "e842e6a2dce860fcf4551fa5a803e905516001c460b0fb759fe2011ed4ea4c7e",
-        "archive_path": "evidence/v880/originals/6206/full_statements/2024-Q3/e842e6a2dce860fcf4551fa5.pdf",
-        "captured_at_utc": "2026-11-10T04:30:58.509392+00:00",
-        "origin_authenticated": false,
-        "available_at": null,
-        "source_contents_reviewed": false,
-        "filing_PIT_verified": false,
-        "formal_gate_pass": false
-      },
       {
         "period": "2024-Q4",
         "url": "https://doc.twse.com.tw/pdf/202404_6206_AI1_20261110_134855.pdf",
@@ -286,7 +150,7 @@
     "gate_review_starter": {
       "original_eight_quarter_statements": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -297,18 +161,6 @@
         "review_note": null,
         "source_identity_reviewed": false,
         "sources": [
-          {
-            "period": "2024-Q3",
-            "url": "https://doc.twse.com.tw/pdf/202403_6206_AI1_20261110_123128.pdf",
-            "sha256": "e842e6a2dce860fcf4551fa5a803e905516001c460b0fb759fe2011ed4ea4c7e",
-            "archive_path": "evidence/v880/originals/6206/full_statements/2024-Q3/e842e6a2dce860fcf4551fa5.pdf",
-            "captured_at_utc": "2026-11-10T04:30:58.509392+00:00",
-            "origin_authenticated": false,
-            "available_at": null,
-            "source_contents_reviewed": false,
-            "filing_PIT_verified": false,
-            "formal_gate_pass": false
-          },
           {
             "period": "2024-Q4",
             "url": "https://doc.twse.com.tw/pdf/202404_6206_AI1_20261110_134855.pdf",
@@ -395,13 +247,13 @@
           }
         ],
         "next_action": "逐季核對官方原始四表、修訂紀錄及完整附註",
-        "source_coverage": "OBSERVED_PARTIAL",
+        "source_coverage": "MISSING_OR_UNVERIFIED",
         "reviewer_signoff_required": true,
         "source_capture_is_not_formal_review": true
       },
       "cash_and_working_capital": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -412,18 +264,6 @@
         "review_note": null,
         "source_identity_reviewed": false,
         "sources": [
-          {
-            "period": "2024-Q3",
-            "url": "https://doc.twse.com.tw/pdf/202403_6206_AI1_20261110_123128.pdf",
-            "sha256": "e842e6a2dce860fcf4551fa5a803e905516001c460b0fb759fe2011ed4ea4c7e",
-            "archive_path": "evidence/v880/originals/6206/full_statements/2024-Q3/e842e6a2dce860fcf4551fa5.pdf",
-            "captured_at_utc": "2026-11-10T04:30:58.509392+00:00",
-            "origin_authenticated": false,
-            "available_at": null,
-            "source_contents_reviewed": false,
-            "filing_PIT_verified": false,
-            "formal_gate_pass": false
-          },
           {
             "period": "2024-Q4",
             "url": "https://doc.twse.com.tw/pdf/202404_6206_AI1_20261110_134855.pdf",
@@ -510,13 +350,13 @@
           }
         ],
         "next_action": "以正式現金流量表對帳OCF、存貨、應收應付與實際PPE現金支出",
-        "source_coverage": "OBSERVED_PARTIAL",
+        "source_coverage": "MISSING_OR_UNVERIFIED",
         "reviewer_signoff_required": true,
         "source_capture_is_not_formal_review": true
       },
       "nonoperating_components": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -527,18 +367,6 @@
         "review_note": null,
         "source_identity_reviewed": false,
         "sources": [
-          {
-            "period": "2024-Q3",
-            "url": "https://doc.twse.com.tw/pdf/202403_6206_AI1_20261110_123128.pdf",
-            "sha256": "e842e6a2dce860fcf4551fa5a803e905516001c460b0fb759fe2011ed4ea4c7e",
-            "archive_path": "evidence/v880/originals/6206/full_statements/2024-Q3/e842e6a2dce860fcf4551fa5.pdf",
-            "captured_at_utc": "2026-11-10T04:30:58.509392+00:00",
-            "origin_authenticated": false,
-            "available_at": null,
-            "source_contents_reviewed": false,
-            "filing_PIT_verified": false,
-            "formal_gate_pass": false
-          },
           {
             "period": "2024-Q4",
             "url": "https://doc.twse.com.tw/pdf/202404_6206_AI1_20261110_134855.pdf",
@@ -631,7 +459,7 @@
       },
       "fully_diluted_shares": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -642,18 +470,6 @@
         "review_note": null,
         "source_identity_reviewed": false,
         "sources": [
-          {
-            "period": "2024-Q3",
-            "url": "https://doc.twse.com.tw/pdf/202403_6206_AI1_20261110_123128.pdf",
-            "sha256": "e842e6a2dce860fcf4551fa5a803e905516001c460b0fb759fe2011ed4ea4c7e",
-            "archive_path": "evidence/v880/originals/6206/full_statements/2024-Q3/e842e6a2dce860fcf4551fa5.pdf",
-            "captured_at_utc": "2026-11-10T04:30:58.509392+00:00",
-            "origin_authenticated": false,
-            "available_at": null,
-            "source_contents_reviewed": false,
-            "filing_PIT_verified": false,
-            "formal_gate_pass": false
-          },
           {
             "period": "2024-Q4",
             "url": "https://doc.twse.com.tw/pdf/202404_6206_AI1_20261110_134855.pdf",
@@ -740,13 +556,13 @@
           }
         ],
         "next_action": "核對登記股數、員工認股、可轉債及潛在稀釋",
-        "source_coverage": "OBSERVED_PARTIAL",
+        "source_coverage": "MISSING_OR_UNVERIFIED",
         "reviewer_signoff_required": true,
         "source_capture_is_not_formal_review": true
       },
       "matched_peers_and_cycle": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -764,7 +580,7 @@
       },
       "management_promises": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -807,13 +623,13 @@
           }
         ],
         "next_action": "逐頁抽取法說承諾並與後續實績核對",
-        "source_coverage": "OBSERVED_PARTIAL",
+        "source_coverage": "MISSING_OR_UNVERIFIED",
         "reviewer_signoff_required": true,
         "source_capture_is_not_formal_review": true
       },
       "auditor_scope": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -824,18 +640,6 @@
         "review_note": null,
         "source_identity_reviewed": false,
         "sources": [
-          {
-            "period": "2024-Q3",
-            "url": "https://doc.twse.com.tw/pdf/202403_6206_AI1_20261110_123128.pdf",
-            "sha256": "e842e6a2dce860fcf4551fa5a803e905516001c460b0fb759fe2011ed4ea4c7e",
-            "archive_path": "evidence/v880/originals/6206/full_statements/2024-Q3/e842e6a2dce860fcf4551fa5.pdf",
-            "captured_at_utc": "2026-11-10T04:30:58.509392+00:00",
-            "origin_authenticated": false,
-            "available_at": null,
-            "source_contents_reviewed": false,
-            "filing_PIT_verified": false,
-            "formal_gate_pass": false
-          },
           {
             "period": "2024-Q4",
             "url": "https://doc.twse.com.tw/pdf/202404_6206_AI1_20261110_134855.pdf",
@@ -928,7 +732,7 @@
       },
       "tradability": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -940,13 +744,13 @@
         "source_identity_reviewed": false,
         "sources": [],
         "next_action": "補驗價差、漲跌停及持倉退出成交可行性",
-        "source_coverage": "OBSERVED_PARTIAL",
+        "source_coverage": "MISSING_OR_UNVERIFIED",
         "reviewer_signoff_required": true,
         "source_capture_is_not_formal_review": true
       },
       "forecast_bridge": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -957,18 +761,6 @@
         "review_note": null,
         "source_identity_reviewed": false,
         "sources": [
-          {
-            "period": "2024-Q3",
-            "url": "https://doc.twse.com.tw/pdf/202403_6206_AI1_20261110_123128.pdf",
-            "sha256": "e842e6a2dce860fcf4551fa5a803e905516001c460b0fb759fe2011ed4ea4c7e",
-            "archive_path": "evidence/v880/originals/6206/full_statements/2024-Q3/e842e6a2dce860fcf4551fa5.pdf",
-            "captured_at_utc": "2026-11-10T04:30:58.509392+00:00",
-            "origin_authenticated": false,
-            "available_at": null,
-            "source_contents_reviewed": false,
-            "filing_PIT_verified": false,
-            "formal_gate_pass": false
-          },
           {
             "period": "2024-Q4",
             "url": "https://doc.twse.com.tw/pdf/202404_6206_AI1_20261110_134855.pdf",
@@ -1085,13 +877,13 @@
           }
         ],
         "next_action": "用訂單、ASP、良率及軟硬體組合確認2027營益橋接",
-        "source_coverage": "OBSERVED_PARTIAL",
+        "source_coverage": "MISSING_OR_UNVERIFIED",
         "reviewer_signoff_required": true,
         "source_capture_is_not_formal_review": true
       },
       "insider_claims": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -1109,7 +901,7 @@
       },
       "dividend_window": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -1120,18 +912,6 @@
         "review_note": null,
         "source_identity_reviewed": false,
         "sources": [
-          {
-            "period": "2024-Q3",
-            "url": "https://doc.twse.com.tw/pdf/202403_6206_AI1_20261110_123128.pdf",
-            "sha256": "e842e6a2dce860fcf4551fa5a803e905516001c460b0fb759fe2011ed4ea4c7e",
-            "archive_path": "evidence/v880/originals/6206/full_statements/2024-Q3/e842e6a2dce860fcf4551fa5.pdf",
-            "captured_at_utc": "2026-11-10T04:30:58.509392+00:00",
-            "origin_authenticated": false,
-            "available_at": null,
-            "source_contents_reviewed": false,
-            "filing_PIT_verified": false,
-            "formal_gate_pass": false
-          },
           {
             "period": "2024-Q4",
             "url": "https://doc.twse.com.tw/pdf/202404_6206_AI1_20261110_134855.pdf",
@@ -1248,13 +1028,13 @@
           }
         ],
         "next_action": "核對除息、實際發放日期與每股股利",
-        "source_coverage": "OBSERVED_PARTIAL",
+        "source_coverage": "MISSING_OR_UNVERIFIED",
         "reviewer_signoff_required": true,
         "source_capture_is_not_formal_review": true
       },
       "point_in_time": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -1265,18 +1045,6 @@
         "review_note": null,
         "source_identity_reviewed": false,
         "sources": [
-          {
-            "period": "2024-Q3",
-            "url": "https://doc.twse.com.tw/pdf/202403_6206_AI1_20261110_123128.pdf",
-            "sha256": "e842e6a2dce860fcf4551fa5a803e905516001c460b0fb759fe2011ed4ea4c7e",
-            "archive_path": "evidence/v880/originals/6206/full_statements/2024-Q3/e842e6a2dce860fcf4551fa5.pdf",
-            "captured_at_utc": "2026-11-10T04:30:58.509392+00:00",
-            "origin_authenticated": false,
-            "available_at": null,
-            "source_contents_reviewed": false,
-            "filing_PIT_verified": false,
-            "formal_gate_pass": false
-          },
           {
             "period": "2024-Q4",
             "url": "https://doc.twse.com.tw/pdf/202404_6206_AI1_20261110_134855.pdf",
@@ -1369,7 +1137,7 @@
       },
       "out_of_sample_validation": {
         "issuer": "6206",
-        "financial_period": "2026-Q2",
+        "financial_period": "2026-Q3",
         "status": "PENDING",
         "review_completed": false,
         "reviewer_id": null,
@@ -1386,8 +1154,13 @@
         "source_capture_is_not_formal_review": true
       }
     },
-    "original_eight_quarter_full_pdf_count_verified": 8,
-    "original_quarters_missing": [],
+    "original_eight_quarter_full_pdf_count_verified": 7,
+    "historical_quarters_excluded": [
+      "2024-Q3"
+    ],
+    "original_quarters_missing": [
+      "2026-Q3"
+    ],
     "original_pdf_presentations_are_not_quarterly_statements": true,
     "issuer_publication_PIT_verified": false,
     "named_reviewer_complete": false,
@@ -1396,59 +1169,5 @@
     "formal_Aplus": false,
     "original_13_gate_definitions_unchanged": true
   },
-  "second_focus": {
-    "code": "9802",
-    "name": "鈺齊-KY",
-    "main_price_lane": "PRICE_HURDLE_NOT_MET",
-    "operating_hurdle": {
-      "reference_close": 62.5,
-      "base_gross_margin_pct": 15.1292,
-      "main_base_eps": 4.3941,
-      "main_base_target": 52.69,
-      "main_base_upside_pct": -15.7,
-      "eps_per_1pp_margin": 0.7518,
-      "required_2027_eps_for_30pct": 6.7765,
-      "required_2027_gm_pct_for_30pct": 18.2982,
-      "required_margin_lift_pp": 3.1689,
-      "required_2027_target_for_30pct": 81.25,
-      "holds_other_revenue_cost_tax_parent_shares_pe_fixed": true,
-      "required_margin_is_not_forecast_or_quality_PASS": true
-    },
-    "cost_composition": {
-      "prior_quarter": "2025-Q2",
-      "latest_quarter": "2026-Q2",
-      "prior_gm_pct_from_rounded_issuer_figures": 18.502,
-      "latest_gm_pct_from_rounded_issuer_figures": 13.922,
-      "margin_change_pp": -4.58,
-      "contributors": {
-        "direct_materials_million": {
-          "prior_revenue_pct": 45.528,
-          "latest_revenue_pct": 47.832,
-          "gross_margin_contribution_pp": -2.304
-        },
-        "direct_labor_million": {
-          "prior_revenue_pct": 18.922,
-          "latest_revenue_pct": 21.871,
-          "gross_margin_contribution_pp": -2.949
-        },
-        "manufacturing_overhead_million": {
-          "prior_revenue_pct": 17.049,
-          "latest_revenue_pct": 16.375,
-          "gross_margin_contribution_pp": 0.674
-        }
-      },
-      "issuer_pdf_url": "https://mopsov.twse.com.tw/nas/STR/980220260917M001.pdf",
-      "issuer_pdf_archive_in_repository": false,
-      "plant_level_utilization_verified": false,
-      "cost_normalization_to_2027_verified": false,
-      "source_alone_cannot_lift_margin_forecast": true
-    },
-    "q3_source_kind": "ISSUER_SELF_REPORTED_UNAUDITED",
-    "margin_gate": "PENDING_ISSUER_PLANT_AND_PERIOD_COST_EVIDENCE",
-    "base_forecast_changed": false,
-    "formal_pass_created": false
-  },
-  "strategy_gate": "PENDING_PIT_WALK_FORWARD_AND_TRANSACTION_COSTS",
-  "review_pack_not_written": true,
-  "assessment": "EVIDENCE_PREPARED_NOT_SIGNED_OR_CERTIFIED"
+  "strategy_gate": "PENDING_PIT_WALK_FORWARD_AND_TRANSACTION_COSTS"
 }

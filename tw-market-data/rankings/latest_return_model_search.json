@@ -1,9 +1,9 @@
 {
   "schema": "RETURN_MODEL_SEARCH_STATUS_V1",
-  "observed_at": "2026-11-10T22:51:08.374373+00:00",
+  "observed_at": "2026-12-15T00:56:09.523849+00:00",
   "model": "V8.10.8",
-  "estimate_vintage": "2026-11-11T06:50:20.042032+08:00",
-  "asof_price_date": "2026-11-10",
+  "estimate_vintage": "2026-12-15T08:55:04.066051+08:00",
+  "asof_price_date": "2026-12-14",
   "experiment_id": "search-1bd7a00c1991103076642296",
   "registered_at": "2026-11-10T01:49:47.010246+00:00",
   "policy_sha256": "a8caafb110e3214eedafcb0dc02e63e9b98e5699d6dece7eb82e92d587e3d43b",
@@ -2939,23 +2939,23 @@
     }
   ],
   "family_count": 5,
-  "source_universe_count": 818,
+  "source_universe_count": 722,
   "feature_coverage": {
-    "forward_upside_pct": 818,
-    "revenue_acceleration_pp": 818,
-    "gross_margin_delta_pp": 818,
-    "ocf_to_sales": 818,
+    "forward_upside_pct": 722,
+    "revenue_acceleration_pp": 722,
+    "gross_margin_delta_pp": 722,
+    "ocf_to_sales": 722,
     "momentum_63_21_pct": 0
   },
-  "adv20_coverage": 339,
+  "adv20_coverage": 377,
   "input_coverage_by_market": {
     "TPEX": {
-      "source_universe_count": 302,
-      "adv20_coverage": 277
+      "source_universe_count": 274,
+      "adv20_coverage": 259
     },
     "TWSE": {
-      "source_universe_count": 516,
-      "adv20_coverage": 62
+      "source_universe_count": 448,
+      "adv20_coverage": 118
     }
   },
   "horizon_reports": [
@@ -2976,12 +2976,16 @@
       "trade_orders_created": 0,
       "holding_sessions": 21,
       "parameter_count": 80,
-      "current_cohort": "8da77f2ec60ab6bc3601d682",
+      "current_cohort": "7366631e16ecbed2026d8c46",
       "current_ready_parameter_count": 48,
       "verified_return_periods": 0,
       "pending_cohorts": [
         {
           "cohort_id": "8da77f2ec60ab6bc3601d682",
+          "status": "MATURED_AWAITING_REVIEWED_OUTCOME_SOURCES"
+        },
+        {
+          "cohort_id": "7366631e16ecbed2026d8c46",
           "status": "AWAITING_FUTURE_HOLDING_SESSIONS_OR_CALENDAR"
         }
       ],
@@ -3154,7 +3158,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3164,7 +3168,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3174,7 +3178,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3184,7 +3188,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3194,7 +3198,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3204,7 +3208,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3214,7 +3218,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3224,7 +3228,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3234,7 +3238,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3244,7 +3248,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3254,7 +3258,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3264,7 +3268,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3274,7 +3278,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3284,7 +3288,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3294,7 +3298,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3304,7 +3308,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3474,7 +3478,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3484,7 +3488,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3494,7 +3498,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3504,7 +3508,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3514,7 +3518,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3524,7 +3528,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3534,7 +3538,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3544,7 +3548,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3554,7 +3558,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3564,7 +3568,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3574,7 +3578,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3584,7 +3588,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3594,7 +3598,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3604,7 +3608,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3614,7 +3618,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3624,7 +3628,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3634,7 +3638,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3644,7 +3648,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3654,7 +3658,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3664,7 +3668,7 @@
           "stock_count": 10,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 10,
           "inputs_ready": true
         },
@@ -3674,7 +3678,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3684,7 +3688,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3694,7 +3698,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3704,7 +3708,7 @@
           "stock_count": 20,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 20,
           "inputs_ready": true
         },
@@ -3714,7 +3718,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3724,7 +3728,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3734,7 +3738,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3744,7 +3748,7 @@
           "stock_count": 30,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 30,
           "inputs_ready": true
         },
@@ -3754,7 +3758,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3764,7 +3768,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 12000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 203,
+          "eligible_issuer_count": 217,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3774,7 +3778,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.25,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 50,
           "inputs_ready": true
         },
@@ -3784,7 +3788,7 @@
           "stock_count": 50,
           "minimum_adv20_ntd": 30000000,
           "sector_cap": 0.4,
-          "eligible_issuer_count": 153,
+          "eligible_issuer_count": 152,
           "selected_issuer_count": 50,
           "inputs_ready": true
         }
@@ -5458,6 +5462,21 @@
   ],
   "feature_source_errors": [
     {
+      "code": "3293",
+      "feature": "adv20_ntd",
+      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
+    },
+    {
+      "code": "3529",
+      "feature": "adv20_ntd",
+      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
+    },
+    {
+      "code": "4979",
+      "feature": "adv20_ntd",
+      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
+    },
+    {
       "code": "5274",
       "feature": "adv20_ntd",
       "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
@@ -5468,7 +5487,32 @@
       "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
     },
     {
+      "code": "6223",
+      "feature": "adv20_ntd",
+      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
+    },
+    {
+      "code": "6274",
+      "feature": "adv20_ntd",
+      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
+    },
+    {
       "code": "6664",
+      "feature": "adv20_ntd",
+      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
+    },
+    {
+      "code": "7704",
+      "feature": "adv20_ntd",
+      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
+    },
+    {
+      "code": "8069",
+      "feature": "adv20_ntd",
+      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
+    },
+    {
+      "code": "2330",
       "feature": "adv20_ntd",
       "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
     }
@@ -5997,6 +6041,158 @@
       "code": "8936"
     },
     {
+      "market": "TWSE",
+      "code": "1709"
+    },
+    {
+      "market": "TWSE",
+      "code": "1303"
+    },
+    {
+      "market": "TPEX",
+      "code": "2221"
+    },
+    {
+      "market": "TWSE",
+      "code": "9933"
+    },
+    {
+      "market": "TWSE",
+      "code": "3617"
+    },
+    {
+      "market": "TPEX",
+      "code": "3285"
+    },
+    {
+      "market": "TPEX",
+      "code": "5209"
+    },
+    {
+      "market": "TPEX",
+      "code": "6234"
+    },
+    {
+      "market": "TPEX",
+      "code": "5443"
+    },
+    {
+      "market": "TPEX",
+      "code": "5013"
+    },
+    {
+      "market": "TWSE",
+      "code": "1560"
+    },
+    {
+      "market": "TPEX",
+      "code": "8415"
+    },
+    {
+      "market": "TWSE",
+      "code": "1608"
+    },
+    {
+      "market": "TWSE",
+      "code": "1717"
+    },
+    {
+      "market": "TWSE",
+      "code": "3673"
+    },
+    {
+      "market": "TPEX",
+      "code": "5425"
+    },
+    {
+      "market": "TPEX",
+      "code": "3693"
+    },
+    {
+      "market": "TWSE",
+      "code": "1723"
+    },
+    {
+      "market": "TWSE",
+      "code": "1416"
+    },
+    {
+      "market": "TPEX",
+      "code": "6751"
+    },
+    {
+      "market": "TPEX",
+      "code": "6207"
+    },
+    {
+      "market": "TPEX",
+      "code": "4105"
+    },
+    {
+      "market": "TPEX",
+      "code": "6548"
+    },
+    {
+      "market": "TWSE",
+      "code": "1513"
+    },
+    {
+      "market": "TWSE",
+      "code": "1519"
+    },
+    {
+      "market": "TPEX",
+      "code": "3551"
+    },
+    {
+      "market": "TWSE",
+      "code": "2471"
+    },
+    {
+      "market": "TWSE",
+      "code": "1590"
+    },
+    {
+      "market": "TPEX",
+      "code": "6146"
+    },
+    {
+      "market": "TPEX",
+      "code": "5410"
+    },
+    {
+      "market": "TPEX",
+      "code": "3490"
+    },
+    {
+      "market": "TWSE",
+      "code": "1476"
+    },
+    {
+      "market": "TPEX",
+      "code": "3441"
+    },
+    {
+      "market": "TPEX",
+      "code": "3265"
+    },
+    {
+      "market": "TWSE",
+      "code": "1795"
+    },
+    {
+      "market": "TPEX",
+      "code": "3402"
+    },
+    {
+      "market": "TPEX",
+      "code": "6104"
+    },
+    {
+      "market": "TWSE",
+      "code": "9941"
+    },
+    {
       "market": "TPEX",
       "code": "3217"
     },
@@ -6034,7 +6230,6 @@
       "market": "TPEX",
       "code": "1259",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6053,7 +6248,7 @@
     },
     {
       "market": "TPEX",
-      "code": "1268",
+      "code": "1294",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -6065,7 +6260,6 @@
       "market": "TPEX",
       "code": "1336",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6106,17 +6300,6 @@
       "market": "TPEX",
       "code": "1784",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "1788",
-      "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6126,26 +6309,6 @@
     {
       "market": "TPEX",
       "code": "2063",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "2065",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "2066",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -6206,16 +6369,6 @@
     },
     {
       "market": "TPEX",
-      "code": "2729",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "2732",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -6226,28 +6379,7 @@
     },
     {
       "market": "TPEX",
-      "code": "2743",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "2745",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "2752",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -6309,7 +6441,6 @@
       "market": "TPEX",
       "code": "3093",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6329,16 +6460,6 @@
     {
       "market": "TPEX",
       "code": "3114",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "3128",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -6380,7 +6501,6 @@
       "market": "TPEX",
       "code": "3162",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6489,16 +6609,6 @@
     },
     {
       "market": "TPEX",
-      "code": "3284",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "3285",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -6521,7 +6631,6 @@
       "market": "TPEX",
       "code": "3289",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6532,7 +6641,6 @@
       "market": "TPEX",
       "code": "3290",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6543,6 +6651,7 @@
       "market": "TPEX",
       "code": "3293",
       "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6582,16 +6691,6 @@
     {
       "market": "TPEX",
       "code": "3324",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "3332",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -6661,6 +6760,16 @@
     },
     {
       "market": "TPEX",
+      "code": "3455",
+      "missing_evidence": [
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
       "code": "3479",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -6693,7 +6802,6 @@
       "market": "TPEX",
       "code": "3490",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6724,6 +6832,7 @@
       "market": "TPEX",
       "code": "3529",
       "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6774,7 +6883,6 @@
       "market": "TPEX",
       "code": "3558",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6785,7 +6893,6 @@
       "market": "TPEX",
       "code": "3564",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6846,7 +6953,6 @@
       "market": "TPEX",
       "code": "3594",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -6916,26 +7022,6 @@
     {
       "market": "TPEX",
       "code": "3680",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "3684",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "3687",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -7015,26 +7101,6 @@
     },
     {
       "market": "TPEX",
-      "code": "4129",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "4138",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "4163",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -7095,37 +7161,7 @@
     },
     {
       "market": "TPEX",
-      "code": "4442",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "4506",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "4527",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "4543",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -7155,16 +7191,6 @@
     },
     {
       "market": "TPEX",
-      "code": "4568",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "4580",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -7176,27 +7202,6 @@
     {
       "market": "TPEX",
       "code": "4584",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "4702",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "4706",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -7226,28 +7231,7 @@
     },
     {
       "market": "TPEX",
-      "code": "4729",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "4741",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "4747",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -7268,16 +7252,6 @@
     {
       "market": "TPEX",
       "code": "4772",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "4905",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -7349,6 +7323,17 @@
       "market": "TPEX",
       "code": "4979",
       "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
+      "code": "4995",
+      "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -7368,6 +7353,16 @@
     {
       "market": "TPEX",
       "code": "5013",
+      "missing_evidence": [
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
+      "code": "5209",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -7408,16 +7403,6 @@
     },
     {
       "market": "TPEX",
-      "code": "5287",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "5291",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -7429,26 +7414,6 @@
     {
       "market": "TPEX",
       "code": "5299",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "5312",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "5314",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -7499,16 +7464,6 @@
     },
     {
       "market": "TPEX",
-      "code": "5381",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "5410",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -7549,16 +7504,6 @@
     },
     {
       "market": "TPEX",
-      "code": "5450",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "5452",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -7571,7 +7516,6 @@
       "market": "TPEX",
       "code": "5465",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -7691,16 +7635,6 @@
     },
     {
       "market": "TPEX",
-      "code": "6123",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "6126",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -7771,7 +7705,7 @@
     },
     {
       "market": "TPEX",
-      "code": "6161",
+      "code": "6156",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -7781,7 +7715,7 @@
     },
     {
       "market": "TPEX",
-      "code": "6163",
+      "code": "6161",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -7861,6 +7795,17 @@
     },
     {
       "market": "TPEX",
+      "code": "6194",
+      "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
       "code": "6203",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -7913,6 +7858,7 @@
       "market": "TPEX",
       "code": "6223",
       "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -7933,7 +7879,6 @@
       "market": "TPEX",
       "code": "6234",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -7953,6 +7898,16 @@
     {
       "market": "TPEX",
       "code": "6245",
+      "missing_evidence": [
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
+      "code": "6248",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -8004,6 +7959,7 @@
       "market": "TPEX",
       "code": "6274",
       "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -8072,26 +8028,6 @@
     },
     {
       "market": "TPEX",
-      "code": "6294",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "6411",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "6417",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -8114,7 +8050,6 @@
       "market": "TPEX",
       "code": "6432",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -8125,17 +8060,6 @@
       "market": "TPEX",
       "code": "6469",
       "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "6470",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -8155,16 +8079,6 @@
     {
       "market": "TPEX",
       "code": "6488",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "6506",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -8196,27 +8110,6 @@
       "market": "TPEX",
       "code": "6517",
       "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "6523",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "6527",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -8265,16 +8158,6 @@
     },
     {
       "market": "TPEX",
-      "code": "6556",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "6561",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -8305,7 +8188,7 @@
     },
     {
       "market": "TPEX",
-      "code": "6574",
+      "code": "6570",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -8365,7 +8248,7 @@
     },
     {
       "market": "TPEX",
-      "code": "6613",
+      "code": "6612",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -8375,7 +8258,7 @@
     },
     {
       "market": "TPEX",
-      "code": "6637",
+      "code": "6613",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -8576,6 +8459,16 @@
     },
     {
       "market": "TPEX",
+      "code": "6791",
+      "missing_evidence": [
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
       "code": "6803",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -8606,7 +8499,27 @@
     },
     {
       "market": "TPEX",
+      "code": "6843",
+      "missing_evidence": [
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
       "code": "6846",
+      "missing_evidence": [
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
+      "code": "6859",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -8699,16 +8612,7 @@
       "market": "TPEX",
       "code": "7704",
       "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "7708",
-      "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -8789,6 +8693,7 @@
       "market": "TPEX",
       "code": "8069",
       "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -8848,16 +8753,6 @@
     {
       "market": "TPEX",
       "code": "8147",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
-      "code": "8155",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -8937,16 +8832,6 @@
     },
     {
       "market": "TPEX",
-      "code": "8390",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TPEX",
       "code": "8403",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -8977,6 +8862,17 @@
     },
     {
       "market": "TPEX",
+      "code": "8426",
+      "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
       "code": "8432",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -8998,6 +8894,16 @@
     {
       "market": "TPEX",
       "code": "8436",
+      "missing_evidence": [
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TPEX",
+      "code": "8440",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -9079,18 +8985,6 @@
       "market": "TWSE",
       "code": "1102",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1103",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9101,18 +8995,6 @@
       "market": "TWSE",
       "code": "1104",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1109",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9123,7 +9005,6 @@
       "market": "TWSE",
       "code": "1110",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9134,7 +9015,6 @@
       "market": "TWSE",
       "code": "1203",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9145,7 +9025,6 @@
       "market": "TWSE",
       "code": "1210",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9156,7 +9035,6 @@
       "market": "TWSE",
       "code": "1215",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9167,7 +9045,6 @@
       "market": "TWSE",
       "code": "1216",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9178,7 +9055,6 @@
       "market": "TWSE",
       "code": "1217",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9189,29 +9065,6 @@
       "market": "TWSE",
       "code": "1218",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1220",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1225",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9222,18 +9075,6 @@
       "market": "TWSE",
       "code": "1227",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1229",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9244,7 +9085,6 @@
       "market": "TWSE",
       "code": "1231",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9255,7 +9095,6 @@
       "market": "TWSE",
       "code": "1232",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9266,7 +9105,6 @@
       "market": "TWSE",
       "code": "1234",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9287,7 +9125,6 @@
       "market": "TWSE",
       "code": "1303",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9298,7 +9135,6 @@
       "market": "TWSE",
       "code": "1307",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9309,7 +9145,6 @@
       "market": "TWSE",
       "code": "1315",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9320,18 +9155,6 @@
       "market": "TWSE",
       "code": "1319",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1323",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9351,42 +9174,8 @@
     },
     {
       "market": "TWSE",
-      "code": "1402",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1410",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1414",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "1416",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9397,7 +9186,6 @@
       "market": "TWSE",
       "code": "1419",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9408,7 +9196,6 @@
       "market": "TWSE",
       "code": "1434",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9418,28 +9205,6 @@
     {
       "market": "TWSE",
       "code": "1437",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1446",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1451",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -9459,17 +9224,6 @@
     },
     {
       "market": "TWSE",
-      "code": "1463",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "1464",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -9481,7 +9235,7 @@
     },
     {
       "market": "TWSE",
-      "code": "1475",
+      "code": "1473",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -9494,7 +9248,6 @@
       "market": "TWSE",
       "code": "1476",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9505,18 +9258,6 @@
       "market": "TWSE",
       "code": "1477",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1503",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9527,7 +9268,6 @@
       "market": "TWSE",
       "code": "1504",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9538,7 +9278,6 @@
       "market": "TWSE",
       "code": "1513",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9549,7 +9288,6 @@
       "market": "TWSE",
       "code": "1514",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9560,7 +9298,6 @@
       "market": "TWSE",
       "code": "1515",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9571,7 +9308,6 @@
       "market": "TWSE",
       "code": "1519",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9582,7 +9318,6 @@
       "market": "TWSE",
       "code": "1529",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9593,7 +9328,6 @@
       "market": "TWSE",
       "code": "1532",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9604,7 +9338,6 @@
       "market": "TWSE",
       "code": "1535",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9615,7 +9348,6 @@
       "market": "TWSE",
       "code": "1537",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9626,7 +9358,6 @@
       "market": "TWSE",
       "code": "1558",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9637,7 +9368,6 @@
       "market": "TWSE",
       "code": "1560",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9648,7 +9378,6 @@
       "market": "TWSE",
       "code": "1563",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9659,7 +9388,6 @@
       "market": "TWSE",
       "code": "1568",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9681,7 +9409,6 @@
       "market": "TWSE",
       "code": "1590",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9692,7 +9419,6 @@
       "market": "TWSE",
       "code": "1597",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9703,7 +9429,6 @@
       "market": "TWSE",
       "code": "1603",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9714,7 +9439,6 @@
       "market": "TWSE",
       "code": "1604",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9725,7 +9449,6 @@
       "market": "TWSE",
       "code": "1605",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9736,7 +9459,6 @@
       "market": "TWSE",
       "code": "1608",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9747,7 +9469,6 @@
       "market": "TWSE",
       "code": "1609",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9758,7 +9479,6 @@
       "market": "TWSE",
       "code": "1612",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9767,7 +9487,7 @@
     },
     {
       "market": "TWSE",
-      "code": "1614",
+      "code": "1615",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -9780,7 +9500,6 @@
       "market": "TWSE",
       "code": "1616",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9801,7 +9520,6 @@
       "market": "TWSE",
       "code": "1702",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9812,7 +9530,6 @@
       "market": "TWSE",
       "code": "1707",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9823,7 +9540,6 @@
       "market": "TWSE",
       "code": "1708",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9834,7 +9550,6 @@
       "market": "TWSE",
       "code": "1709",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9845,7 +9560,6 @@
       "market": "TWSE",
       "code": "1712",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9856,7 +9570,6 @@
       "market": "TWSE",
       "code": "1717",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9867,7 +9580,6 @@
       "market": "TWSE",
       "code": "1720",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9878,7 +9590,6 @@
       "market": "TWSE",
       "code": "1722",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9889,29 +9600,6 @@
       "market": "TWSE",
       "code": "1723",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1725",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1726",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -9964,17 +9652,6 @@
     },
     {
       "market": "TWSE",
-      "code": "1735",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "1736",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -9986,17 +9663,6 @@
     {
       "market": "TWSE",
       "code": "1737",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1752",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -10029,27 +9695,6 @@
     },
     {
       "market": "TWSE",
-      "code": "1776",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1783",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "1786",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -10063,7 +9708,6 @@
       "market": "TWSE",
       "code": "1795",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -10073,17 +9717,6 @@
     {
       "market": "TWSE",
       "code": "1904",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "1907",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -10203,16 +9836,6 @@
     },
     {
       "market": "TWSE",
-      "code": "2059",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "2062",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -10289,7 +9912,7 @@
     },
     {
       "market": "TWSE",
-      "code": "2115",
+      "code": "2109",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -10322,40 +9945,7 @@
     },
     {
       "market": "TWSE",
-      "code": "2206",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "2211",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2227",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2228",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -10486,42 +10076,8 @@
     },
     {
       "market": "TWSE",
-      "code": "2323",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2324",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2327",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "2328",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -10543,16 +10099,7 @@
       "market": "TWSE",
       "code": "2330",
       "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2331",
-      "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -10595,7 +10142,6 @@
       "market": "TWSE",
       "code": "2352",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -10660,17 +10206,6 @@
     {
       "market": "TWSE",
       "code": "2359",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2360",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -10747,27 +10282,6 @@
     {
       "market": "TWSE",
       "code": "2374",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2375",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2376",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -10906,17 +10420,6 @@
     },
     {
       "market": "TWSE",
-      "code": "2415",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "2420",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -10972,17 +10475,6 @@
     },
     {
       "market": "TWSE",
-      "code": "2433",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "2436",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -11017,17 +10509,6 @@
     {
       "market": "TWSE",
       "code": "2449",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2450",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -11244,6 +10725,17 @@
     },
     {
       "market": "TWSE",
+      "code": "2491",
+      "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TWSE",
       "code": "2492",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -11267,17 +10759,6 @@
     {
       "market": "TWSE",
       "code": "2495",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2496",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -11508,17 +10989,6 @@
     },
     {
       "market": "TWSE",
-      "code": "2705",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "2707",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -11606,17 +11076,6 @@
     {
       "market": "TWSE",
       "code": "2903",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "2906",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -11760,16 +11219,6 @@
     {
       "market": "TWSE",
       "code": "3019",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "3021",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
@@ -12040,16 +11489,6 @@
     },
     {
       "market": "TWSE",
-      "code": "3305",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "3311",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -12073,17 +11512,6 @@
     {
       "market": "TWSE",
       "code": "3356",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "3376",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12138,17 +11566,6 @@
     },
     {
       "market": "TWSE",
-      "code": "3447",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "3501",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -12173,18 +11590,6 @@
       "market": "TWSE",
       "code": "3532",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "3533",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -12194,17 +11599,6 @@
     {
       "market": "TWSE",
       "code": "3563",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "3583",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12261,7 +11655,6 @@
       "market": "TWSE",
       "code": "3617",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -12282,17 +11675,6 @@
     {
       "market": "TWSE",
       "code": "3645",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "3652",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12325,17 +11707,6 @@
     },
     {
       "market": "TWSE",
-      "code": "3665",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "3669",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12346,9 +11717,8 @@
     },
     {
       "market": "TWSE",
-      "code": "3679",
+      "code": "3673",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -12411,7 +11781,6 @@
       "market": "TWSE",
       "code": "3715",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -12464,6 +11833,16 @@
     {
       "market": "TWSE",
       "code": "4137",
+      "missing_evidence": [
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TWSE",
+      "code": "4148",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12549,7 +11928,7 @@
     },
     {
       "market": "TWSE",
-      "code": "4551",
+      "code": "4545",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12560,7 +11939,7 @@
     },
     {
       "market": "TWSE",
-      "code": "4552",
+      "code": "4551",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12614,40 +11993,7 @@
     },
     {
       "market": "TWSE",
-      "code": "4572",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "4581",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "4583",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "4720",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12672,6 +12018,16 @@
       "code": "4736",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TWSE",
+      "code": "4739",
+      "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -12744,17 +12100,6 @@
     },
     {
       "market": "TWSE",
-      "code": "4904",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "4912",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12776,29 +12121,7 @@
     },
     {
       "market": "TWSE",
-      "code": "4916",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "4938",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "4942",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -12842,17 +12165,6 @@
     },
     {
       "market": "TWSE",
-      "code": "4977",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "4994",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -12867,27 +12179,6 @@
       "code": "5007",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "5203",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "5215",
-      "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -12995,17 +12286,6 @@
     },
     {
       "market": "TWSE",
-      "code": "5292",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "5306",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -13049,16 +12329,6 @@
     },
     {
       "market": "TWSE",
-      "code": "5538",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "5607",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -13083,7 +12353,6 @@
       "market": "TWSE",
       "code": "5871",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -13156,7 +12425,7 @@
     },
     {
       "market": "TWSE",
-      "code": "6165",
+      "code": "6164",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -13462,17 +12731,6 @@
     },
     {
       "market": "TWSE",
-      "code": "6438",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "6442",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -13496,17 +12754,6 @@
     {
       "market": "TWSE",
       "code": "6449",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "6464",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -13669,29 +12916,8 @@
     },
     {
       "market": "TWSE",
-      "code": "6606",
-      "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "6625",
       "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "6655",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -13723,7 +12949,6 @@
       "market": "TWSE",
       "code": "6670",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -13756,7 +12981,6 @@
       "market": "TWSE",
       "code": "6715",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -13787,17 +13011,6 @@
     },
     {
       "market": "TWSE",
-      "code": "6754",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "6756",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -13812,27 +13025,6 @@
       "code": "6768",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "6771",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "6781",
-      "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -13896,17 +13088,6 @@
     },
     {
       "market": "TWSE",
-      "code": "6807",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "6861",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -13930,17 +13111,6 @@
     {
       "market": "TWSE",
       "code": "6863",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "6873",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -14037,17 +13207,6 @@
     },
     {
       "market": "TWSE",
-      "code": "6955",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "6957",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -14059,7 +13218,7 @@
     },
     {
       "market": "TWSE",
-      "code": "7705",
+      "code": "6962",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -14276,17 +13435,6 @@
     },
     {
       "market": "TWSE",
-      "code": "8442",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "8454",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -14331,30 +13479,8 @@
     },
     {
       "market": "TWSE",
-      "code": "8467",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "8473",
       "missing_evidence": [
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "8476",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -14505,17 +13631,6 @@
     },
     {
       "market": "TWSE",
-      "code": "9918",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
       "code": "9921",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -14571,6 +13686,16 @@
     },
     {
       "market": "TWSE",
+      "code": "9933",
+      "missing_evidence": [
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TWSE",
       "code": "9934",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
@@ -14583,28 +13708,6 @@
     {
       "market": "TWSE",
       "code": "9935",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "9937",
-      "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
-        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
-      ],
-      "recommendation_blocked": false,
-      "evidence_not_inferred": true,
-      "formal_Aplus_created": 0
-    },
-    {
-      "market": "TWSE",
-      "code": "9938",
       "missing_evidence": [
         "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -14639,7 +13742,6 @@
       "market": "TWSE",
       "code": "9941",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -14691,17 +13793,17 @@
     }
   ],
   "input_repair_counts": {
-    "OFFICIAL_20_SESSION_TURNOVER_HISTORY": 479,
-    "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW": 818
+    "OFFICIAL_20_SESSION_TURNOVER_HISTORY": 345,
+    "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW": 722
   },
   "input_repair_queue_is_not_certified_source_data": true,
   "all_registered_search_trials": 8880,
   "current_research_screens": {
     "schema": "CURRENT_REGISTERED_RESEARCH_SCREENS_V1",
     "model": "V8.10.8",
-    "estimate_vintage": "2026-11-11T06:50:20.042032+08:00",
-    "asof_price_date": "2026-11-10",
-    "features_checked_at": "2026-11-10T22:51:06.231455+00:00",
+    "estimate_vintage": "2026-12-15T08:55:04.066051+08:00",
+    "asof_price_date": "2026-12-14",
+    "features_checked_at": "2026-12-15T00:56:07.440558+00:00",
     "experiment_id": "search-1bd7a00c1991103076642296",
     "screens": [
       {
@@ -14726,8 +13828,8 @@
         "positions": [],
         "cash_weight": null,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 616,
-          "REQUIRED_FEATURE_MISSING": 202
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 505,
+          "REQUIRED_FEATURE_MISSING": 217
         },
         "status": "INPUT_COVERAGE_INCOMPLETE_NOT_A_PERFORMANCE_CANDIDATE"
       },
@@ -14745,213 +13847,75 @@
           "sector_cap": 0.25,
           "parameter_id": "fba4fc7e0f98702ddc21"
         },
-        "eligible_issuer_count": 202,
+        "eligible_issuer_count": 217,
         "inputs_ready": true,
         "positions": [
+          {
+            "code": "1709",
+            "market": "TWSE",
+            "industry": "化學工業",
+            "weight": 0.1,
+            "score": 0.9490740740740741,
+            "name": "和益",
+            "reference_close": 34.25,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 81.77043275102704,
+            "bear_price_upside_pct": -5.61924394538339,
+            "eps_pe_each_minus20_price_upside_pct": 16.333076960657312,
+            "adv20_ntd": 296351409.5,
+            "features": {
+              "forward_upside_pct": 81.77043275102704,
+              "revenue_acceleration_pp": 52.85912832220008,
+              "gross_margin_delta_pp": 14.328491029628701,
+              "ocf_to_sales": 0.0852170071256071,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
           {
             "code": "6505",
             "market": "TWSE",
             "industry": "油電燃氣業",
             "weight": 0.1,
-            "score": 0.9402985074626866,
+            "score": 0.9398148148148149,
             "name": "台塑化",
-            "reference_close": 89.6,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "reference_close": 73.1,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 83.47573731547782,
-            "bear_price_upside_pct": 9.251883865198728,
-            "eps_pe_each_minus20_price_upside_pct": 17.424471881905813,
-            "adv20_ntd": 3759140689.5,
+            "base_price_upside_pct": 104.19028625396516,
+            "bear_price_upside_pct": -74.34710767045547,
+            "eps_pe_each_minus20_price_upside_pct": 30.681783202537694,
+            "adv20_ntd": 1360411723.5,
             "features": {
-              "forward_upside_pct": 83.47573731547782,
-              "revenue_acceleration_pp": 43.55768911429677,
-              "gross_margin_delta_pp": 14.639647558593152,
-              "ocf_to_sales": 0.01575603304990522,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "6221",
-            "market": "TPEX",
-            "industry": "資訊服務業",
-            "weight": 0.1,
-            "score": 0.917910447761194,
-            "name": "晉泰",
-            "reference_close": 41.35,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -25.818797838022544,
-            "bear_price_upside_pct": -74.90038046091885,
-            "eps_pe_each_minus20_price_upside_pct": -52.52403061633443,
-            "adv20_ntd": 247463664.5,
-            "features": {
-              "forward_upside_pct": -25.818797838022544,
-              "revenue_acceleration_pp": 67.72367314148795,
-              "gross_margin_delta_pp": 6.173679136389359,
-              "ocf_to_sales": 0.15834354988348298,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "3219",
-            "market": "TPEX",
-            "industry": "其他電子業",
-            "weight": 0.1,
-            "score": 0.907960199004975,
-            "name": "倚強科",
-            "reference_close": 109.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 4.663883775839839,
-            "bear_price_upside_pct": -43.63206691427389,
-            "eps_pe_each_minus20_price_upside_pct": -33.01511438346251,
-            "adv20_ntd": 105515414.0,
-            "features": {
-              "forward_upside_pct": 4.663883775839839,
-              "revenue_acceleration_pp": 110.12081480653251,
-              "gross_margin_delta_pp": 4.861851157230079,
-              "ocf_to_sales": -0.029017088408578643,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
-              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
-              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "4155",
-            "market": "TWSE",
-            "industry": "生技醫療業",
-            "weight": 0.1,
-            "score": 0.900497512437811,
-            "name": "訊映",
-            "reference_close": 17.5,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 68.31607560985012,
-            "bear_price_upside_pct": -8.739047200356575,
-            "eps_pe_each_minus20_price_upside_pct": 7.722288390304066,
-            "adv20_ntd": 13305318.5,
-            "features": {
-              "forward_upside_pct": 68.31607560985012,
-              "revenue_acceleration_pp": 46.039623774814416,
-              "gross_margin_delta_pp": 6.582190038755053,
-              "ocf_to_sales": 0.23368260058762763,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "3287",
-            "market": "TPEX",
-            "industry": "電腦及週邊設備業",
-            "weight": 0.1,
-            "score": 0.8955223880597015,
-            "name": "廣寰科",
-            "reference_close": 79.2,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -19.44488796056365,
-            "bear_price_upside_pct": -62.5239236124326,
-            "eps_pe_each_minus20_price_upside_pct": -48.44472829476073,
-            "adv20_ntd": 132778204.0,
-            "features": {
-              "forward_upside_pct": -19.44488796056365,
-              "revenue_acceleration_pp": 25.09958689496246,
-              "gross_margin_delta_pp": 14.789278914151744,
-              "ocf_to_sales": 0.1380611880663696,
+              "forward_upside_pct": 104.19028625396516,
+              "revenue_acceleration_pp": 49.45007508899163,
+              "gross_margin_delta_pp": 12.022915978014858,
+              "ocf_to_sales": 0.08126480500736918,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
@@ -14982,26 +13946,27 @@
             "market": "TPEX",
             "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.8830845771144278,
+            "score": 0.9305555555555556,
             "name": "倉和",
-            "reference_close": 309.5,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "reference_close": 197.0,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -89.42092135918713,
-            "bear_price_upside_pct": -99.16665840038334,
-            "eps_pe_each_minus20_price_upside_pct": -93.22938966987977,
-            "adv20_ntd": 785806411.5,
+            "base_price_upside_pct": -61.850231892301956,
+            "bear_price_upside_pct": -87.67924884062927,
+            "eps_pe_each_minus20_price_upside_pct": -75.58414841107324,
+            "adv20_ntd": 510805680.5,
             "features": {
-              "forward_upside_pct": -89.42092135918713,
-              "revenue_acceleration_pp": 38.41469463960475,
-              "gross_margin_delta_pp": 6.573550065470002,
-              "ocf_to_sales": 0.10400622561801387,
+              "forward_upside_pct": -61.850231892301956,
+              "revenue_acceleration_pp": 48.203057208691206,
+              "gross_margin_delta_pp": 11.249245911132022,
+              "ocf_to_sales": 0.029773819223019075,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED"
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -15024,25 +13989,118 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "2059",
-            "market": "TWSE",
-            "industry": "電子零組件業",
+            "code": "3219",
+            "market": "TPEX",
+            "industry": "其他電子業",
             "weight": 0.1,
-            "score": 0.8756218905472637,
-            "name": "川湖",
-            "reference_close": 8565.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "score": 0.9236111111111112,
+            "name": "倚強科",
+            "reference_close": 71.3,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 58.93593672756716,
-            "bear_price_upside_pct": -11.287223722903795,
-            "eps_pe_each_minus20_price_upside_pct": 1.7189995056429819,
-            "adv20_ntd": 6093729037.5,
+            "base_price_upside_pct": 72.50349441638768,
+            "bear_price_upside_pct": -15.20742381703879,
+            "eps_pe_each_minus20_price_upside_pct": 10.40223642648812,
+            "adv20_ntd": 86393435.5,
             "features": {
-              "forward_upside_pct": 58.93593672756716,
-              "revenue_acceleration_pp": 28.389336059039216,
-              "gross_margin_delta_pp": 7.381839742754304,
-              "ocf_to_sales": 0.35464723510153645,
+              "forward_upside_pct": 72.50349441638768,
+              "revenue_acceleration_pp": 144.78841492763945,
+              "gross_margin_delta_pp": 5.042217125937376,
+              "ocf_to_sales": 0.000659695686699479,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "1303",
+            "market": "TWSE",
+            "industry": "塑膠工業",
+            "weight": 0.1,
+            "score": 0.900462962962963,
+            "name": "南亞",
+            "reference_close": 201.5,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": -62.973450758848784,
+            "bear_price_upside_pct": -87.77400355939294,
+            "eps_pe_each_minus20_price_upside_pct": -76.30300848566323,
+            "adv20_ntd": 19811796108.5,
+            "features": {
+              "forward_upside_pct": -62.973450758848784,
+              "revenue_acceleration_pp": 34.08465940041312,
+              "gross_margin_delta_pp": 11.131299408529074,
+              "ocf_to_sales": 0.10207101278119086,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "6532",
+            "market": "TPEX",
+            "industry": "半導體業",
+            "weight": 0.1,
+            "score": 0.8935185185185186,
+            "name": "瑞耘",
+            "reference_close": 74.1,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 98.17411116788773,
+            "bear_price_upside_pct": 53.071279058092145,
+            "eps_pe_each_minus20_price_upside_pct": 26.83143114744815,
+            "adv20_ntd": 30696981.5,
+            "features": {
+              "forward_upside_pct": 98.17411116788773,
+              "revenue_acceleration_pp": 71.60200282014722,
+              "gross_margin_delta_pp": 4.721649719174604,
+              "ocf_to_sales": 0.1469075769917475,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
@@ -15069,76 +14127,30 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "4979",
+            "code": "2221",
             "market": "TPEX",
-            "industry": "通信網路業",
+            "industry": "其他",
             "weight": 0.1,
-            "score": 0.8631840796019901,
-            "name": "華星光",
-            "reference_close": 383.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "score": 0.8912037037037037,
+            "name": "大甲",
+            "reference_close": 136.0,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -64.76340754942542,
-            "bear_price_upside_pct": -82.74828418172132,
-            "eps_pe_each_minus20_price_upside_pct": -77.44858083163226,
-            "adv20_ntd": 2245755060.5,
+            "base_price_upside_pct": -57.03489910372984,
+            "bear_price_upside_pct": -75.77742051926964,
+            "eps_pe_each_minus20_price_upside_pct": -72.5023354263871,
+            "adv20_ntd": 313059716.0,
             "features": {
-              "forward_upside_pct": -64.76340754942542,
-              "revenue_acceleration_pp": 70.49650657020067,
-              "gross_margin_delta_pp": 4.007285011882658,
-              "ocf_to_sales": 0.21262747796048154,
+              "forward_upside_pct": -57.03489910372984,
+              "revenue_acceleration_pp": 58.52842511532481,
+              "gross_margin_delta_pp": 4.985913498590044,
+              "ocf_to_sales": -0.012780611996132361,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "4721",
-            "market": "TPEX",
-            "industry": "化學工業",
-            "weight": 0.1,
-            "score": 0.8432835820895522,
-            "name": "美琪瑪",
-            "reference_close": 68.8,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 95.58239268295652,
-            "bear_price_upside_pct": -6.963314209608285,
-            "eps_pe_each_minus20_price_upside_pct": 25.17273131709217,
-            "adv20_ntd": 22780992.0,
-            "features": {
-              "forward_upside_pct": 95.58239268295652,
-              "revenue_acceleration_pp": 16.803837573196294,
-              "gross_margin_delta_pp": 10.812277655400134,
-              "ocf_to_sales": -0.12174705432239095,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST",
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
               "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW"
             ],
             "pending_gates": [
@@ -15162,30 +14174,122 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "4931",
+            "code": "3624",
             "market": "TPEX",
-            "industry": "電腦及週邊設備業",
+            "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.8258706467661692,
-            "name": "新盛力",
-            "reference_close": 185.5,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "score": 0.8865740740740741,
+            "name": "光頡",
+            "reference_close": 87.5,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 4.727840688661389,
-            "bear_price_upside_pct": -43.98648136412907,
-            "eps_pe_each_minus20_price_upside_pct": -32.97418195925671,
-            "adv20_ntd": 368047902.5,
+            "base_price_upside_pct": 53.2225470329273,
+            "bear_price_upside_pct": -15.447687116121056,
+            "eps_pe_each_minus20_price_upside_pct": -1.9375698989265278,
+            "adv20_ntd": 542036002.5,
             "features": {
-              "forward_upside_pct": 4.727840688661389,
-              "revenue_acceleration_pp": 79.81834683392994,
-              "gross_margin_delta_pp": 2.984271957951629,
-              "ocf_to_sales": 0.024436139570879086,
+              "forward_upside_pct": 53.2225470329273,
+              "revenue_acceleration_pp": 34.60514280284306,
+              "gross_margin_delta_pp": 7.917854557051962,
+              "ocf_to_sales": 0.23978558622108573,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "3141",
+            "market": "TPEX",
+            "industry": "半導體業",
+            "weight": 0.1,
+            "score": 0.8796296296296297,
+            "name": "晶宏",
+            "reference_close": 57.1,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 21.742005630283924,
+            "bear_price_upside_pct": -66.3299424992295,
+            "eps_pe_each_minus20_price_upside_pct": -22.085116396618286,
+            "adv20_ntd": 69099887.0,
+            "features": {
+              "forward_upside_pct": 21.742005630283924,
+              "revenue_acceleration_pp": 25.89970991499842,
+              "gross_margin_delta_pp": 10.95423577751014,
+              "ocf_to_sales": 0.3023305891039674,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
               "POST_SNAPSHOT_CB_TERMS_UNVERIFIED"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "9933",
+            "market": "TWSE",
+            "industry": "其他",
+            "weight": 0.1,
+            "score": 0.8680555555555556,
+            "name": "中鼎",
+            "reference_close": 53.5,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 40.553850457730476,
+            "bear_price_upside_pct": -30.185103100495258,
+            "eps_pe_each_minus20_price_upside_pct": -10.045535707052489,
+            "adv20_ntd": 956440196.5,
+            "features": {
+              "forward_upside_pct": 40.553850457730476,
+              "revenue_acceleration_pp": 60.558585854691216,
+              "gross_margin_delta_pp": 4.060469956264839,
+              "ocf_to_sales": 0.3275892141749358,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -15210,7 +14314,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 616
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 505
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       },
@@ -15232,8 +14336,8 @@
         "positions": [],
         "cash_weight": null,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 616,
-          "REQUIRED_FEATURE_MISSING": 202
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 505,
+          "REQUIRED_FEATURE_MISSING": 217
         },
         "status": "INPUT_COVERAGE_INCOMPLETE_NOT_A_PERFORMANCE_CANDIDATE"
       },
@@ -15251,125 +14355,33 @@
           "sector_cap": 0.25,
           "parameter_id": "ddf5981eb5c5a8b7694b"
         },
-        "eligible_issuer_count": 202,
+        "eligible_issuer_count": 217,
         "inputs_ready": true,
         "positions": [
-          {
-            "code": "6679",
-            "market": "TPEX",
-            "industry": "半導體業",
-            "weight": 0.1,
-            "score": 0.9626865671641791,
-            "name": "鈺太",
-            "reference_close": 158.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 35.60432682551953,
-            "bear_price_upside_pct": -30.2877713899366,
-            "eps_pe_each_minus20_price_upside_pct": -13.213230831667499,
-            "adv20_ntd": 30427531.5,
-            "features": {
-              "forward_upside_pct": 35.60432682551953,
-              "revenue_acceleration_pp": -8.323191178596373,
-              "gross_margin_delta_pp": 11.075456243286396,
-              "ocf_to_sales": 0.43373666202469774,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "2330",
-            "market": "TWSE",
-            "industry": "半導體業",
-            "weight": 0.1,
-            "score": 0.9527363184079602,
-            "name": "台積電",
-            "reference_close": 2285.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q3",
-            "source_tier": "ISSUER_CONDENSED_ORIGINAL_STATEMENTS",
-            "base_price_upside_pct": 47.687344612187196,
-            "bear_price_upside_pct": -9.74518131256097,
-            "eps_pe_each_minus20_price_upside_pct": -5.480099448200193,
-            "adv20_ntd": 89073161942.0,
-            "features": {
-              "forward_upside_pct": 47.687344612187196,
-              "revenue_acceleration_pp": 13.541917077958832,
-              "gross_margin_delta_pp": 7.821113139228297,
-              "ocf_to_sales": 0.6161285465743049,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "LATEST_CONDENSED_STATEMENTS_NOT_FULL_NOTES_OR_AUDITOR_REVIEW",
-              "CURRENT_NONOPERATING_GAINS_NOT_EXTRAPOLATED_COMPONENT_REVIEW_REQUIRED",
-              "LATEST_CONDENSED_CASHFLOW_AVAILABLE_FULL_NOTES_REVIEW_STILL_PENDING"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
           {
             "code": "6712",
             "market": "TPEX",
             "industry": "生技醫療業",
             "weight": 0.1,
-            "score": 0.9402985074626866,
+            "score": 0.9699074074074074,
             "name": "長聖",
-            "reference_close": 148.5,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "reference_close": 137.5,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -43.764718670270376,
-            "bear_price_upside_pct": -61.069478204673224,
-            "eps_pe_each_minus20_price_upside_pct": -64.00941994897305,
-            "adv20_ntd": 27582215.0,
+            "base_price_upside_pct": -39.799900894786276,
+            "bear_price_upside_pct": -61.48767844106542,
+            "eps_pe_each_minus20_price_upside_pct": -61.47193657266321,
+            "adv20_ntd": 18863201.0,
             "features": {
-              "forward_upside_pct": -43.764718670270376,
-              "revenue_acceleration_pp": 3.612481391008815,
-              "gross_margin_delta_pp": 6.328933223029676,
-              "ocf_to_sales": 0.8275159064916646,
+              "forward_upside_pct": -39.799900894786276,
+              "revenue_acceleration_pp": -14.384367879755036,
+              "gross_margin_delta_pp": 9.647407514102458,
+              "ocf_to_sales": 0.5319798326873212,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
+              "BELOW_12M_SINGLE_DAY_TURNOVER_RESEARCH_ONLY_REQUIRES_EXIT_CAPACITY_REVIEW",
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
             ],
             "pending_gates": [
@@ -15393,76 +14405,30 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "2059",
+            "code": "1416",
             "market": "TWSE",
-            "industry": "電子零組件業",
+            "industry": "其他",
             "weight": 0.1,
-            "score": 0.9253731343283582,
-            "name": "川湖",
-            "reference_close": 8565.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "score": 0.9652777777777778,
+            "name": "廣豐",
+            "reference_close": 14.9,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 58.93593672756716,
-            "bear_price_upside_pct": -11.287223722903795,
-            "eps_pe_each_minus20_price_upside_pct": 1.7189995056429819,
-            "adv20_ntd": 6093729037.5,
+            "base_price_upside_pct": -8.393077841173913,
+            "bear_price_upside_pct": -41.042432912108595,
+            "eps_pe_each_minus20_price_upside_pct": -41.371569818351304,
+            "adv20_ntd": 123494297.0,
             "features": {
-              "forward_upside_pct": 58.93593672756716,
-              "revenue_acceleration_pp": 28.389336059039216,
-              "gross_margin_delta_pp": 7.381839742754304,
-              "ocf_to_sales": 0.35464723510153645,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "1618",
-            "market": "TWSE",
-            "industry": "電器電纜",
-            "weight": 0.1,
-            "score": 0.9054726368159204,
-            "name": "合機",
-            "reference_close": 35.75,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 51.565622975182364,
-            "bear_price_upside_pct": 7.480792433867411,
-            "eps_pe_each_minus20_price_upside_pct": -2.998001295883279,
-            "adv20_ntd": 13307280.0,
-            "features": {
-              "forward_upside_pct": 51.565622975182364,
-              "revenue_acceleration_pp": -13.7006144504885,
-              "gross_margin_delta_pp": 13.535670653956533,
-              "ocf_to_sales": 0.26507846762732845,
+              "forward_upside_pct": -8.393077841173913,
+              "revenue_acceleration_pp": -1.8563016863136161,
+              "gross_margin_delta_pp": 7.769490221136543,
+              "ocf_to_sales": 0.6672532864762827,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "CYCLICAL_OR_PROJECT_DELIVERY_REQUIRES_COMPANY_BRIDGE",
-              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
+              "BASE_PROFIT_MAJORITY_FROM_NONOPERATING_ASSUMPTION_COMPONENT_REVIEW_REQUIRED"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -15485,30 +14451,29 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "3587",
+            "code": "3141",
             "market": "TPEX",
-            "industry": "其他電子業",
+            "industry": "半導體業",
             "weight": 0.1,
-            "score": 0.8805970149253731,
-            "name": "閎康",
-            "reference_close": 193.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "score": 0.9259259259259259,
+            "name": "晶宏",
+            "reference_close": 57.1,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 40.177340835567435,
-            "bear_price_upside_pct": -32.41407129835547,
-            "eps_pe_each_minus20_price_upside_pct": -10.286501865236842,
-            "adv20_ntd": 63625947.0,
+            "base_price_upside_pct": 21.742005630283924,
+            "bear_price_upside_pct": -66.3299424992295,
+            "eps_pe_each_minus20_price_upside_pct": -22.085116396618286,
+            "adv20_ntd": 69099887.0,
             "features": {
-              "forward_upside_pct": 40.177340835567435,
-              "revenue_acceleration_pp": -4.679811245373557,
-              "gross_margin_delta_pp": 6.39515601233599,
-              "ocf_to_sales": 0.29205336823941785,
+              "forward_upside_pct": 21.742005630283924,
+              "revenue_acceleration_pp": 25.89970991499842,
+              "gross_margin_delta_pp": 10.95423577751014,
+              "ocf_to_sales": 0.3023305891039674,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "TAX_RATE_20PCT_SENSITIVITY_NOT_VERIFIED",
               "POST_SNAPSHOT_CB_TERMS_UNVERIFIED"
             ],
             "pending_gates": [
@@ -15532,25 +14497,25 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "6739",
+            "code": "6727",
             "market": "TPEX",
-            "industry": "其他電子業",
+            "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.8606965174129353,
-            "name": "竹陞科技",
-            "reference_close": 781.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "score": 0.9236111111111112,
+            "name": "亞泰金屬",
+            "reference_close": 256.0,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 58.707302330989684,
-            "bear_price_upside_pct": 1.2719059960945245,
-            "eps_pe_each_minus20_price_upside_pct": 1.5726734918334095,
-            "adv20_ntd": 133878957.0,
+            "base_price_upside_pct": 9.961741392197743,
+            "bear_price_upside_pct": -54.01162566818414,
+            "eps_pe_each_minus20_price_upside_pct": -29.62448550899345,
+            "adv20_ntd": 277421371.0,
             "features": {
-              "forward_upside_pct": 58.707302330989684,
-              "revenue_acceleration_pp": 2.4957896518479683,
-              "gross_margin_delta_pp": 3.8685791414572734,
-              "ocf_to_sales": 0.5279844343717148,
+              "forward_upside_pct": 9.961741392197743,
+              "revenue_acceleration_pp": 38.7883119844091,
+              "gross_margin_delta_pp": 4.574974680038016,
+              "ocf_to_sales": 1.8433821137844113,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
@@ -15578,25 +14543,25 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "6231",
+            "code": "3264",
             "market": "TPEX",
-            "industry": "資訊服務業",
+            "industry": "半導體業",
             "weight": 0.1,
-            "score": 0.8482587064676617,
-            "name": "系微",
-            "reference_close": 194.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "score": 0.9212962962962963,
+            "name": "欣銓",
+            "reference_close": 142.5,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": -34.5500625858673,
-            "bear_price_upside_pct": -58.472926659468705,
-            "eps_pe_each_minus20_price_upside_pct": -58.112040054955074,
-            "adv20_ntd": 72181464.0,
+            "base_price_upside_pct": 42.44331867245219,
+            "bear_price_upside_pct": -13.356733013699296,
+            "eps_pe_each_minus20_price_upside_pct": -8.836276049630598,
+            "adv20_ntd": 1490546123.0,
             "features": {
-              "forward_upside_pct": -34.5500625858673,
-              "revenue_acceleration_pp": 19.29169695052485,
-              "gross_margin_delta_pp": 4.425433273436763,
-              "ocf_to_sales": 0.3213544998373113,
+              "forward_upside_pct": 42.44331867245219,
+              "revenue_acceleration_pp": 11.075299616698247,
+              "gross_margin_delta_pp": 5.950344963849546,
+              "ocf_to_sales": 0.37218362630532353,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
@@ -15623,29 +14588,31 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "4155",
+            "code": "1560",
             "market": "TWSE",
-            "industry": "生技醫療業",
+            "industry": "電機機械",
             "weight": 0.1,
-            "score": 0.8432835820895522,
-            "name": "訊映",
-            "reference_close": 17.5,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
+            "score": 0.8888888888888888,
+            "name": "中砂",
+            "reference_close": 628.0,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
             "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 68.31607560985012,
-            "bear_price_upside_pct": -8.739047200356575,
-            "eps_pe_each_minus20_price_upside_pct": 7.722288390304066,
-            "adv20_ntd": 13305318.5,
+            "base_price_upside_pct": -50.951883114445515,
+            "bear_price_upside_pct": -72.33313265462702,
+            "eps_pe_each_minus20_price_upside_pct": -68.60920519324513,
+            "adv20_ntd": 1420012726.5,
             "features": {
-              "forward_upside_pct": 68.31607560985012,
-              "revenue_acceleration_pp": 46.039623774814416,
-              "gross_margin_delta_pp": 6.582190038755053,
-              "ocf_to_sales": 0.23368260058762763,
+              "forward_upside_pct": -50.951883114445515,
+              "revenue_acceleration_pp": 5.192596872039445,
+              "gross_margin_delta_pp": 7.420073702631269,
+              "ocf_to_sales": 0.2668100260857277,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -15668,32 +14635,168 @@
             "calibrated_win_probability": null
           },
           {
-            "code": "8390",
-            "market": "TPEX",
+            "code": "8341",
+            "market": "TWSE",
             "industry": "綠能環保",
             "weight": 0.1,
-            "score": 0.8233830845771144,
-            "name": "金益鼎",
-            "reference_close": 81.9,
-            "price_date": "2026-11-10",
+            "score": 0.8888888888888888,
+            "name": "日友",
+            "reference_close": 70.8,
+            "price_date": "2026-12-14",
             "financial_period": "2026-Q3",
-            "source_tier": "MOPS_ISSUER_EARNINGS_ANNOUNCEMENT_RESEARCH",
-            "base_price_upside_pct": 121.26683045298417,
-            "bear_price_upside_pct": -8.477179750536513,
-            "eps_pe_each_minus20_price_upside_pct": 41.61077148990986,
-            "adv20_ntd": 37387921.5,
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 62.758422769817116,
+            "bear_price_upside_pct": -13.930974550888997,
+            "eps_pe_each_minus20_price_upside_pct": 4.165390572682948,
+            "adv20_ntd": 12599136.5,
             "features": {
-              "forward_upside_pct": 121.26683045298417,
-              "revenue_acceleration_pp": -5.262629123311807,
-              "gross_margin_delta_pp": 7.820753685107018,
-              "ocf_to_sales": 0.20156581653824682,
+              "forward_upside_pct": 62.758422769817116,
+              "revenue_acceleration_pp": -7.620648508034936,
+              "gross_margin_delta_pp": 4.216394152459807,
+              "ocf_to_sales": 0.4205051714616475,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
-              "LATEST_MOPS_ISSUER_ANNOUNCEMENT_NOT_COMPLETE_FINANCIAL_STATEMENTS",
-              "CURRENT_NONOPERATING_GAINS_NOT_EXTRAPOLATED_COMPONENT_REVIEW_REQUIRED",
-              "CASHFLOW_AND_NOTES_STILL_REFER_TO_PRIOR_REVIEWED_PERIOD",
-              "DISCLOSED_EQUITY_OFFERING_REQUIRES_UNISSUED_SHARE_RECONCILIATION"
+              "BELOW_12M_SINGLE_DAY_TURNOVER_RESEARCH_ONLY_REQUIRES_EXIT_CAPACITY_REVIEW",
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "3624",
+            "market": "TPEX",
+            "industry": "電子零組件業",
+            "weight": 0.1,
+            "score": 0.8796296296296297,
+            "name": "光頡",
+            "reference_close": 87.5,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 53.2225470329273,
+            "bear_price_upside_pct": -15.447687116121056,
+            "eps_pe_each_minus20_price_upside_pct": -1.9375698989265278,
+            "adv20_ntd": 542036002.5,
+            "features": {
+              "forward_upside_pct": 53.2225470329273,
+              "revenue_acceleration_pp": 34.60514280284306,
+              "gross_margin_delta_pp": 7.917854557051962,
+              "ocf_to_sales": 0.23978558622108573,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "1519",
+            "market": "TWSE",
+            "industry": "電機機械",
+            "weight": 0.1,
+            "score": 0.8611111111111112,
+            "name": "華城",
+            "reference_close": 485.5,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": -45.22269872942649,
+            "bear_price_upside_pct": -72.9032897505871,
+            "eps_pe_each_minus20_price_upside_pct": -64.94252718683296,
+            "adv20_ntd": 700300581.0,
+            "features": {
+              "forward_upside_pct": -45.22269872942649,
+              "revenue_acceleration_pp": -12.887945180811206,
+              "gross_margin_delta_pp": 4.468789467837225,
+              "ocf_to_sales": 0.3029532358662003,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "9933",
+            "market": "TWSE",
+            "industry": "其他",
+            "weight": 0.1,
+            "score": 0.8587962962962963,
+            "name": "中鼎",
+            "reference_close": 53.5,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 40.553850457730476,
+            "bear_price_upside_pct": -30.185103100495258,
+            "eps_pe_each_minus20_price_upside_pct": -10.045535707052489,
+            "adv20_ntd": 956440196.5,
+            "features": {
+              "forward_upside_pct": 40.553850457730476,
+              "revenue_acceleration_pp": 60.558585854691216,
+              "gross_margin_delta_pp": 4.060469956264839,
+              "ocf_to_sales": 0.3275892141749358,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -15718,7 +14821,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 616
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 505
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       },
@@ -15735,35 +14838,411 @@
           "sector_cap": 0.25,
           "parameter_id": "2764cce4402ae2e48d2a"
         },
-        "eligible_issuer_count": 202,
+        "eligible_issuer_count": 217,
         "inputs_ready": true,
         "positions": [
           {
-            "code": "3305",
+            "code": "4912",
             "market": "TWSE",
-            "industry": "其他電子業",
+            "industry": "電子零組件業",
             "weight": 0.1,
             "score": 1.0,
-            "name": "昇貿",
-            "reference_close": 105.0,
-            "price_date": "2026-11-10",
+            "name": "聯德控股-KY",
+            "reference_close": 75.2,
+            "price_date": "2026-12-14",
             "financial_period": "2026-Q3",
-            "source_tier": "MOPS_ISSUER_EARNINGS_ANNOUNCEMENT_RESEARCH",
-            "base_price_upside_pct": 136.01686742865814,
-            "bear_price_upside_pct": 2.2504960746586145,
-            "eps_pe_each_minus20_price_upside_pct": 51.05079515434121,
-            "adv20_ntd": 176410346.0,
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 149.84609583159317,
+            "bear_price_upside_pct": 6.363704579956253,
+            "eps_pe_each_minus20_price_upside_pct": 59.90150133221965,
+            "adv20_ntd": 33253155.5,
             "features": {
-              "forward_upside_pct": 136.01686742865814,
-              "revenue_acceleration_pp": -13.18845873703216,
-              "gross_margin_delta_pp": 4.590215936708511,
-              "ocf_to_sales": -0.15130781857221332,
+              "forward_upside_pct": 149.84609583159317,
+              "revenue_acceleration_pp": -24.83474671713926,
+              "gross_margin_delta_pp": -0.4282229481474775,
+              "ocf_to_sales": 0.08239047177573162,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
-              "LATEST_MOPS_ISSUER_ANNOUNCEMENT_NOT_COMPLETE_FINANCIAL_STATEMENTS",
-              "CURRENT_NONOPERATING_GAINS_NOT_EXTRAPOLATED_COMPONENT_REVIEW_REQUIRED",
-              "CASHFLOW_AND_NOTES_STILL_REFER_TO_PRIOR_REVIEWED_PERIOD",
+              "BELOW_12M_SINGLE_DAY_TURNOVER_RESEARCH_ONLY_REQUIRES_EXIT_CAPACITY_REVIEW",
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "YTD_GROSS_MARGIN_DECLINED"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "4739",
+            "market": "TWSE",
+            "industry": "化學工業",
+            "weight": 0.1,
+            "score": 0.9953703703703703,
+            "name": "康普",
+            "reference_close": 59.9,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 148.98884323423428,
+            "bear_price_upside_pct": -14.614377434376047,
+            "eps_pe_each_minus20_price_upside_pct": 59.352859669909954,
+            "adv20_ntd": 28589145.5,
+            "features": {
+              "forward_upside_pct": 148.98884323423428,
+              "revenue_acceleration_pp": -43.720068495454164,
+              "gross_margin_delta_pp": 2.157050848847286,
+              "ocf_to_sales": 0.02283655567199349,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "2382",
+            "market": "TWSE",
+            "industry": "電腦及週邊設備業",
+            "weight": 0.1,
+            "score": 0.9907407407407407,
+            "name": "廣達",
+            "reference_close": 265.0,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 148.33772079273155,
+            "bear_price_upside_pct": -40.696071179094886,
+            "eps_pe_each_minus20_price_upside_pct": 58.93614130734819,
+            "adv20_ntd": 2828660853.5,
+            "features": {
+              "forward_upside_pct": 148.33772079273155,
+              "revenue_acceleration_pp": 4.073949138867872,
+              "gross_margin_delta_pp": -2.4121582480427506,
+              "ocf_to_sales": 0.022972746416964458,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "MARGIN_NORMALIZATION_NEEDS_ISSUER_DRIVER_REVIEW",
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "YTD_GROSS_MARGIN_DECLINED"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "8383",
+            "market": "TPEX",
+            "industry": "半導體業",
+            "weight": 0.1,
+            "score": 0.9861111111111112,
+            "name": "千附",
+            "reference_close": 57.2,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 136.35380015461766,
+            "bear_price_upside_pct": 41.86968626928067,
+            "eps_pe_each_minus20_price_upside_pct": 51.26643209895532,
+            "adv20_ntd": 58014282.5,
+            "features": {
+              "forward_upside_pct": 136.35380015461766,
+              "revenue_acceleration_pp": 20.773573032069038,
+              "gross_margin_delta_pp": -2.1671063421270094,
+              "ocf_to_sales": 0.06541698880600084,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "YTD_GROSS_MARGIN_DECLINED"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "1795",
+            "market": "TWSE",
+            "industry": "生技醫療業",
+            "weight": 0.1,
+            "score": 0.9814814814814815,
+            "name": "美時",
+            "reference_close": 139.0,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 135.67764676970327,
+            "bear_price_upside_pct": 9.113918116897857,
+            "eps_pe_each_minus20_price_upside_pct": 50.8336939326101,
+            "adv20_ntd": 263229229.0,
+            "features": {
+              "forward_upside_pct": 135.67764676970327,
+              "revenue_acceleration_pp": -81.00603191805979,
+              "gross_margin_delta_pp": -8.456285973503451,
+              "ocf_to_sales": 0.10024607127472544,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "MARGIN_NORMALIZATION_NEEDS_ISSUER_DRIVER_REVIEW",
+              "YTD_GROSS_MARGIN_DECLINED",
+              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED",
+              "INSIDER_SELL_AND_OPERATING_WEAKNESS_SHADOW_REVIEW"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "8091",
+            "market": "TPEX",
+            "industry": "半導體業",
+            "weight": 0.1,
+            "score": 0.9768518518518519,
+            "name": "翔名",
+            "reference_close": 141.0,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 128.65734256389726,
+            "bear_price_upside_pct": 38.77337945730419,
+            "eps_pe_each_minus20_price_upside_pct": 46.34069924089425,
+            "adv20_ntd": 38183986.0,
+            "features": {
+              "forward_upside_pct": 128.65734256389726,
+              "revenue_acceleration_pp": -18.08984509955455,
+              "gross_margin_delta_pp": 3.9802343225394887,
+              "ocf_to_sales": 0.10585323741007194,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "8043",
+            "market": "TPEX",
+            "industry": "電子零組件業",
+            "weight": 0.1,
+            "score": 0.9722222222222222,
+            "name": "蜜望實",
+            "reference_close": 67.2,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 122.17148114059198,
+            "bear_price_upside_pct": -16.375872777320254,
+            "eps_pe_each_minus20_price_upside_pct": 42.18974792997887,
+            "adv20_ntd": 66019526.5,
+            "features": {
+              "forward_upside_pct": 122.17148114059198,
+              "revenue_acceleration_pp": -63.34029702180422,
+              "gross_margin_delta_pp": 3.9988382694069706,
+              "ocf_to_sales": -0.11964659696657974,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
+              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "6739",
+            "market": "TPEX",
+            "industry": "其他電子業",
+            "weight": 0.1,
+            "score": 0.9629629629629629,
+            "name": "竹陞科技",
+            "reference_close": 568.0,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 115.04842158014972,
+            "bear_price_upside_pct": 38.695765851070554,
+            "eps_pe_each_minus20_price_upside_pct": 37.63098981129582,
+            "adv20_ntd": 80770693.0,
+            "features": {
+              "forward_upside_pct": 115.04842158014972,
+              "revenue_acceleration_pp": -2.1954272448828305,
+              "gross_margin_delta_pp": 2.551879625076181,
+              "ocf_to_sales": 0.417783010704383,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
+            ],
+            "pending_gates": [
+              "original_eight_quarter_statements",
+              "cash_and_working_capital",
+              "nonoperating_components",
+              "fully_diluted_shares",
+              "matched_peers_and_cycle",
+              "management_promises",
+              "auditor_scope",
+              "tradability",
+              "forecast_bridge",
+              "insider_claims",
+              "dividend_window",
+              "point_in_time",
+              "out_of_sample_validation"
+            ],
+            "failed_gates": [],
+            "formal_Aplus": false,
+            "expected_net_return": null,
+            "calibrated_win_probability": null
+          },
+          {
+            "code": "4721",
+            "market": "TPEX",
+            "industry": "化學工業",
+            "weight": 0.1,
+            "score": 0.9583333333333334,
+            "name": "美琪瑪",
+            "reference_close": 54.1,
+            "price_date": "2026-12-14",
+            "financial_period": "2026-Q3",
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 114.90252930944531,
+            "bear_price_upside_pct": -1.8121912534431406,
+            "eps_pe_each_minus20_price_upside_pct": 37.537618758045,
+            "adv20_ntd": 14553379.0,
+            "features": {
+              "forward_upside_pct": 114.90252930944531,
+              "revenue_acceleration_pp": 24.91705340486489,
+              "gross_margin_delta_pp": 5.502465379905727,
+              "ocf_to_sales": -0.030605806892765,
+              "momentum_63_21_pct": null
+            },
+            "warning_flags": [
+              "BELOW_12M_SINGLE_DAY_TURNOVER_RESEARCH_ONLY_REQUIRES_EXIT_CAPACITY_REVIEW",
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST",
               "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW"
             ],
             "pending_gates": [
@@ -15791,409 +15270,29 @@
             "market": "TWSE",
             "industry": "光電業",
             "weight": 0.1,
-            "score": 0.9950248756218906,
+            "score": 0.9537037037037037,
             "name": "佳能",
-            "reference_close": 52.4,
-            "price_date": "2026-11-10",
+            "reference_close": 49.75,
+            "price_date": "2026-12-14",
             "financial_period": "2026-Q3",
-            "source_tier": "MOPS_ISSUER_EARNINGS_ANNOUNCEMENT_RESEARCH",
-            "base_price_upside_pct": 122.51942979227466,
-            "bear_price_upside_pct": -30.140149006693285,
-            "eps_pe_each_minus20_price_upside_pct": 42.41243506705579,
-            "adv20_ntd": 139911241.5,
+            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+            "base_price_upside_pct": 112.85677506123442,
+            "bear_price_upside_pct": -36.343370971976476,
+            "eps_pe_each_minus20_price_upside_pct": 36.228336039190026,
+            "adv20_ntd": 107884836.0,
             "features": {
-              "forward_upside_pct": 122.51942979227466,
-              "revenue_acceleration_pp": -29.79486431543966,
+              "forward_upside_pct": 112.85677506123442,
+              "revenue_acceleration_pp": -49.104128600599026,
               "gross_margin_delta_pp": -3.415054336881926,
-              "ocf_to_sales": -0.003192966874501018,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "LATEST_MOPS_ISSUER_ANNOUNCEMENT_NOT_COMPLETE_FINANCIAL_STATEMENTS",
-              "CURRENT_NONOPERATING_GAINS_NOT_EXTRAPOLATED_COMPONENT_REVIEW_REQUIRED",
-              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
-              "CASHFLOW_AND_NOTES_STILL_REFER_TO_PRIOR_REVIEWED_PERIOD",
-              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
-              "YTD_GROSS_MARGIN_DECLINED"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "4912",
-            "market": "TWSE",
-            "industry": "電子零組件業",
-            "weight": 0.1,
-            "score": 0.9900497512437811,
-            "name": "聯德控股-KY",
-            "reference_close": 85.8,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 121.7924480530081,
-            "bear_price_upside_pct": 0.4475740121338223,
-            "eps_pe_each_minus20_price_upside_pct": 41.94716675392518,
-            "adv20_ntd": 33920858.5,
-            "features": {
-              "forward_upside_pct": 121.7924480530081,
-              "revenue_acceleration_pp": 15.61418669859751,
-              "gross_margin_delta_pp": 0.39473120662105454,
-              "ocf_to_sales": 0.07495770850819305,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "8390",
-            "market": "TPEX",
-            "industry": "綠能環保",
-            "weight": 0.1,
-            "score": 0.9850746268656716,
-            "name": "金益鼎",
-            "reference_close": 81.9,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q3",
-            "source_tier": "MOPS_ISSUER_EARNINGS_ANNOUNCEMENT_RESEARCH",
-            "base_price_upside_pct": 121.26683045298417,
-            "bear_price_upside_pct": -8.477179750536513,
-            "eps_pe_each_minus20_price_upside_pct": 41.61077148990986,
-            "adv20_ntd": 37387921.5,
-            "features": {
-              "forward_upside_pct": 121.26683045298417,
-              "revenue_acceleration_pp": -5.262629123311807,
-              "gross_margin_delta_pp": 7.820753685107018,
-              "ocf_to_sales": 0.20156581653824682,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "LATEST_MOPS_ISSUER_ANNOUNCEMENT_NOT_COMPLETE_FINANCIAL_STATEMENTS",
-              "CURRENT_NONOPERATING_GAINS_NOT_EXTRAPOLATED_COMPONENT_REVIEW_REQUIRED",
-              "CASHFLOW_AND_NOTES_STILL_REFER_TO_PRIOR_REVIEWED_PERIOD",
-              "DISCLOSED_EQUITY_OFFERING_REQUIRES_UNISSUED_SHARE_RECONCILIATION"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "8473",
-            "market": "TWSE",
-            "industry": "綠能環保",
-            "weight": 0.1,
-            "score": 0.9800995024875622,
-            "name": "山林水",
-            "reference_close": 34.6,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 108.22732594272595,
-            "bear_price_upside_pct": -50.50119946596312,
-            "eps_pe_each_minus20_price_upside_pct": 33.265488603344615,
-            "adv20_ntd": 16306049.5,
-            "features": {
-              "forward_upside_pct": 108.22732594272595,
-              "revenue_acceleration_pp": -39.05834461880563,
-              "gross_margin_delta_pp": 3.623078653567857,
-              "ocf_to_sales": -0.06276868458607335,
+              "ocf_to_sales": -0.09711999081947764,
               "momentum_63_21_pct": null
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
-              "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "2376",
-            "market": "TWSE",
-            "industry": "電腦及週邊設備業",
-            "weight": 0.1,
-            "score": 0.9751243781094527,
-            "name": "技嘉",
-            "reference_close": 304.5,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "ORIGINAL_CURRENT_ISSUER_NUMERICS",
-            "base_price_upside_pct": 100.3725858550204,
-            "bear_price_upside_pct": -18.91825739304347,
-            "eps_pe_each_minus20_price_upside_pct": 28.238454947213064,
-            "adv20_ntd": 1498747802.5,
-            "features": {
-              "forward_upside_pct": 100.3725858550204,
-              "revenue_acceleration_pp": 62.27790850080229,
-              "gross_margin_delta_pp": -0.155287931754218,
-              "ocf_to_sales": -0.31846462288630745,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
               "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
               "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
               "YTD_GROSS_MARGIN_DECLINED",
-              "QUALIFIED_REVIEW_MATERIALITY_PENDING"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "4721",
-            "market": "TPEX",
-            "industry": "化學工業",
-            "weight": 0.1,
-            "score": 0.9701492537313433,
-            "name": "美琪瑪",
-            "reference_close": 68.8,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 95.58239268295652,
-            "bear_price_upside_pct": -6.963314209608285,
-            "eps_pe_each_minus20_price_upside_pct": 25.17273131709217,
-            "adv20_ntd": 22780992.0,
-            "features": {
-              "forward_upside_pct": 95.58239268295652,
-              "revenue_acceleration_pp": 16.803837573196294,
-              "gross_margin_delta_pp": 10.812277655400134,
-              "ocf_to_sales": -0.12174705432239095,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST",
-              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "4303",
-            "market": "TPEX",
-            "industry": "塑膠工業",
-            "weight": 0.1,
-            "score": 0.9651741293532339,
-            "name": "信立",
-            "reference_close": 27.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 91.30246213923232,
-            "bear_price_upside_pct": 41.75604218091944,
-            "eps_pe_each_minus20_price_upside_pct": 22.433575769108693,
-            "adv20_ntd": 14864398.0,
-            "features": {
-              "forward_upside_pct": 91.30246213923232,
-              "revenue_acceleration_pp": 48.48605117556123,
-              "gross_margin_delta_pp": 3.3173079832320096,
-              "ocf_to_sales": -0.4890533199234237,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "BELOW_12M_SINGLE_DAY_TURNOVER_RESEARCH_ONLY_REQUIRES_EXIT_CAPACITY_REVIEW",
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "TAX_RATE_20PCT_SENSITIVITY_NOT_VERIFIED",
-              "PARENT_PROFIT_FRACTION_ASSUMED_NOT_VERIFIED",
-              "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST",
-              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
-              "BASE_PROFIT_MAJORITY_FROM_NONOPERATING_ASSUMPTION_COMPONENT_REVIEW_REQUIRED"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "8114",
-            "market": "TWSE",
-            "industry": "電腦及週邊設備業",
-            "weight": 0.1,
-            "score": 0.9601990049751243,
-            "name": "振樺電",
-            "reference_close": 153.5,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 90.71831799266819,
-            "bear_price_upside_pct": -70.25391636750781,
-            "eps_pe_each_minus20_price_upside_pct": 22.05972351530765,
-            "adv20_ntd": 48199934.5,
-            "features": {
-              "forward_upside_pct": 90.71831799266819,
-              "revenue_acceleration_pp": 54.958589527597745,
-              "gross_margin_delta_pp": -8.183597199720644,
-              "ocf_to_sales": -0.21741027731574858,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
-              "YTD_GROSS_MARGIN_DECLINED",
               "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE"
-            ],
-            "pending_gates": [
-              "original_eight_quarter_statements",
-              "cash_and_working_capital",
-              "nonoperating_components",
-              "fully_diluted_shares",
-              "matched_peers_and_cycle",
-              "management_promises",
-              "auditor_scope",
-              "tradability",
-              "forecast_bridge",
-              "insider_claims",
-              "dividend_window",
-              "point_in_time",
-              "out_of_sample_validation"
-            ],
-            "failed_gates": [],
-            "formal_Aplus": false,
-            "expected_net_return": null,
-            "calibrated_win_probability": null
-          },
-          {
-            "code": "8091",
-            "market": "TPEX",
-            "industry": "半導體業",
-            "weight": 0.1,
-            "score": 0.9552238805970149,
-            "name": "翔名",
-            "reference_close": 171.0,
-            "price_date": "2026-11-10",
-            "financial_period": "2026-Q2",
-            "source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
-            "base_price_upside_pct": 86.24890713983024,
-            "bear_price_upside_pct": 5.089641372688791,
-            "eps_pe_each_minus20_price_upside_pct": 19.19930056949135,
-            "adv20_ntd": 79380428.0,
-            "features": {
-              "forward_upside_pct": 86.24890713983024,
-              "revenue_acceleration_pp": -27.330612926230835,
-              "gross_margin_delta_pp": 3.3862542106513183,
-              "ocf_to_sales": 0.06102266290973569,
-              "momentum_63_21_pct": null
-            },
-            "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -16218,7 +15317,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 616
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 505
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       }

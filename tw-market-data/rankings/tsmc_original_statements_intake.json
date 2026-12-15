@@ -3,14 +3,14 @@
   "records": 6,
   "coverage": {
     "required_quarters": [
-      "2024-Q3",
       "2024-Q4",
       "2025-Q1",
       "2025-Q2",
       "2025-Q3",
       "2025-Q4",
       "2026-Q1",
-      "2026-Q2"
+      "2026-Q2",
+      "2026-Q3"
     ],
     "found_quarters": [
       "2024-Q4",
@@ -21,8 +21,8 @@
       "2026-Q1"
     ],
     "missing_quarters": [
-      "2024-Q3",
-      "2026-Q2"
+      "2026-Q2",
+      "2026-Q3"
     ],
     "source_title_coverage_complete": false,
     "pdf_accounting_period_internal_identity_verified": false,
@@ -40,7 +40,7 @@
     "eight_full_report_notes_and_auditor_scope_reviewed": false,
     "original_MOPS_PIT_verified": false,
     "formal_gate_pass": false,
-    "source_window_end": "2026-Q2"
+    "source_window_end": "2026-Q3"
   },
   "fetch_errors": [
     {
@@ -51,27 +51,14 @@
     {
       "period": "2026-Q2",
       "error": "HTTPError:HTTP Error 403: Forbidden"
-    },
-    {
-      "period": "2024-Q3",
-      "error": "HTTPError:HTTP Error 403: Forbidden"
     }
   ],
   "formal_pass_count": 0,
   "http403_retry_deferred_quarters": [],
   "http403_retry_due_at_utc": null,
-  "source_window_end": "2026-Q2",
-  "checked_at_utc": "2026-11-10T22:49:56.654859+00:00",
+  "source_window_end": "2026-Q3",
+  "checked_at_utc": "2026-12-15T00:53:03.682683+00:00",
   "missing_official_source_leads_not_originals": [
-    {
-      "period": "2024-Q3",
-      "source_url": "https://investor.tsmc.com/sites/ir/financial-report/2024/TSMC%202024Q3%20Consolidated%20Financial%20Statements_C.pdf",
-      "original_pdf_sha256": null,
-      "original_pdf_archived": false,
-      "directory_index_sha256": "4531fd57b7eea3a5056630cbad24c706be972b4e41e245102d31bcbef9c324ba",
-      "source_link_is_not_formal_evidence": true,
-      "formal_gate_pass": false
-    },
     {
       "period": "2026-Q2",
       "source_url": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q2%20Consolidated%20Financial%20Statements_C.pdf",
