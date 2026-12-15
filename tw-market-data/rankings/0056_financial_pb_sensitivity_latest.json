@@ -1,10 +1,10 @@
 {
   "schema": "V8B7_0056_FINANCIAL_ROE_PB_CONDITIONAL_HURDLE_SENSITIVITY_NOT_PRICE_VALUATION",
   "source_hurdle_file": "rankings/0056_financial_pb_hurdle_latest.json",
-  "source_hurdle_sha256": "2817c4fef607b071a0ab8ac859e6a7c6992dafdfa1dc6a16c0570c595ea18432",
-  "source_model_vintage": "2026-12-15T12:11:52.789754+08:00",
+  "source_hurdle_sha256": "cff7e60b413b891e12ea295401793c828a7f206acdab1eed75f2f49bf3ef52f7",
+  "source_model_vintage": "2026-12-15T15:14:33.954182+08:00",
   "holdings_date": "2026-10-22",
-  "official_close_date": "2026-12-14",
+  "official_close_date": "2026-12-15",
   "assumed_cost_of_equity_pct": [
     8,
     10,
@@ -30,165 +30,80 @@
       "code": "2883",
       "name": "凱基金",
       "BVPS_2026q2_ntd": 25.28,
-      "official_close_ntd": 27.9,
-      "P_B": 1.1036392405063291,
+      "official_close_ntd": 26.95,
+      "P_B": 1.0660601265822784,
       "H1_EPS_2026": 1.64,
       "annualized_H1_EPS_over_ending_BVPS_pct": 12.974683544303797,
-      "base_assumption_gap_pp": -2.2492088607594924,
-      "min_conditional_hurdle_gap_pp": -4.663765822784811,
-      "max_conditional_hurdle_gap_pp": 0.2689873417721529,
-      "positive_gap_scenario_count": 1,
-      "negative_gap_scenario_count": 8,
+      "base_assumption_gap_pp": -2.512262658227847,
+      "min_conditional_hurdle_gap_pp": -4.776503164556962,
+      "max_conditional_hurdle_gap_pp": -0.1819620253164551,
+      "positive_gap_scenario_count": 0,
+      "negative_gap_scenario_count": 9,
       "zero_gap_scenario_count": 0,
       "sign_invariant_positive_across_grid": false,
       "stress_cases": [
         {
           "Ke_pct": 8,
           "g_pct": 0,
-          "required_roe_pct": 8.829113924050633,
-          "gap_vs_h1_proxy_pp": -4.1455696202531644,
+          "required_roe_pct": 8.528481012658228,
+          "gap_vs_h1_proxy_pp": -4.44620253164557,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 8,
           "g_pct": 3,
-          "required_roe_pct": 8.518196202531644,
-          "gap_vs_h1_proxy_pp": -4.456487341772153,
+          "required_roe_pct": 8.330300632911392,
+          "gap_vs_h1_proxy_pp": -4.644382911392405,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 8,
           "g_pct": 5,
-          "required_roe_pct": 8.310917721518987,
-          "gap_vs_h1_proxy_pp": -4.663765822784811,
+          "required_roe_pct": 8.198180379746836,
+          "gap_vs_h1_proxy_pp": -4.776503164556962,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 0,
-          "required_roe_pct": 11.03639240506329,
-          "gap_vs_h1_proxy_pp": -1.9382911392405067,
+          "required_roe_pct": 10.660601265822784,
+          "gap_vs_h1_proxy_pp": -2.3140822784810133,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 3,
-          "required_roe_pct": 10.725474683544304,
-          "gap_vs_h1_proxy_pp": -2.2492088607594933,
+          "required_roe_pct": 10.46242088607595,
+          "gap_vs_h1_proxy_pp": -2.512262658227847,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 5,
-          "required_roe_pct": 10.518196202531644,
-          "gap_vs_h1_proxy_pp": -2.456487341772153,
+          "required_roe_pct": 10.330300632911392,
+          "gap_vs_h1_proxy_pp": -2.6443829113924053,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 12,
           "g_pct": 0,
-          "required_roe_pct": 13.24367088607595,
-          "gap_vs_h1_proxy_pp": 0.2689873417721529,
-          "h1_proxy_above_required": false
+          "required_roe_pct": 12.792721518987342,
+          "gap_vs_h1_proxy_pp": -0.1819620253164551,
+          "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 12,
           "g_pct": 3,
-          "required_roe_pct": 12.932753164556962,
-          "gap_vs_h1_proxy_pp": -0.041930379746835555,
+          "required_roe_pct": 12.594541139240507,
+          "gap_vs_h1_proxy_pp": -0.38014240506329067,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 12,
           "g_pct": 5,
-          "required_roe_pct": 12.725474683544304,
-          "gap_vs_h1_proxy_pp": -0.24920886075949333,
+          "required_roe_pct": 12.46242088607595,
+          "gap_vs_h1_proxy_pp": -0.5122626582278471,
           "h1_proxy_above_required": true
-        }
-      ],
-      "issuer_original_BVPS_not_yet_verified": true,
-      "hypothetical_ke_g_cells_not_calibrated_probabilities": true,
-      "original_2027_price_target_available": false,
-      "formal_Aplus": false
-    },
-    {
-      "code": "2887",
-      "name": "台新新光金",
-      "BVPS_2026q2_ntd": 27.16,
-      "official_close_ntd": 30.15,
-      "P_B": 1.1100883652430042,
-      "H1_EPS_2026": 1.69,
-      "annualized_H1_EPS_over_ending_BVPS_pct": 12.444771723122239,
-      "base_assumption_gap_pp": -1.674153166421208,
-      "min_conditional_hurdle_gap_pp": -4.114506627393226,
-      "max_conditional_hurdle_gap_pp": 0.8762886597938131,
-      "positive_gap_scenario_count": 3,
-      "negative_gap_scenario_count": 6,
-      "zero_gap_scenario_count": 0,
-      "sign_invariant_positive_across_grid": false,
-      "stress_cases": [
-        {
-          "Ke_pct": 8,
-          "g_pct": 0,
-          "required_roe_pct": 8.880706921944034,
-          "gap_vs_h1_proxy_pp": -3.564064801178205,
-          "h1_proxy_above_required": true
-        },
-        {
-          "Ke_pct": 8,
-          "g_pct": 3,
-          "required_roe_pct": 8.550441826215021,
-          "gap_vs_h1_proxy_pp": -3.8943298969072178,
-          "h1_proxy_above_required": true
-        },
-        {
-          "Ke_pct": 8,
-          "g_pct": 5,
-          "required_roe_pct": 8.330265095729013,
-          "gap_vs_h1_proxy_pp": -4.114506627393226,
-          "h1_proxy_above_required": true
-        },
-        {
-          "Ke_pct": 10,
-          "g_pct": 0,
-          "required_roe_pct": 11.100883652430042,
-          "gap_vs_h1_proxy_pp": -1.3438880706921967,
-          "h1_proxy_above_required": true
-        },
-        {
-          "Ke_pct": 10,
-          "g_pct": 3,
-          "required_roe_pct": 10.77061855670103,
-          "gap_vs_h1_proxy_pp": -1.674153166421208,
-          "h1_proxy_above_required": true
-        },
-        {
-          "Ke_pct": 10,
-          "g_pct": 5,
-          "required_roe_pct": 10.550441826215021,
-          "gap_vs_h1_proxy_pp": -1.8943298969072178,
-          "h1_proxy_above_required": true
-        },
-        {
-          "Ke_pct": 12,
-          "g_pct": 0,
-          "required_roe_pct": 13.321060382916052,
-          "gap_vs_h1_proxy_pp": 0.8762886597938131,
-          "h1_proxy_above_required": false
-        },
-        {
-          "Ke_pct": 12,
-          "g_pct": 3,
-          "required_roe_pct": 12.990795287187039,
-          "gap_vs_h1_proxy_pp": 0.5460235640648001,
-          "h1_proxy_above_required": false
-        },
-        {
-          "Ke_pct": 12,
-          "g_pct": 5,
-          "required_roe_pct": 12.77061855670103,
-          "gap_vs_h1_proxy_pp": 0.32584683357879207,
-          "h1_proxy_above_required": false
         }
       ],
       "issuer_original_BVPS_not_yet_verified": true,
@@ -200,13 +115,13 @@
       "code": "2885",
       "name": "元大金",
       "BVPS_2026q2_ntd": 28.73,
-      "official_close_ntd": 58.0,
-      "P_B": 2.018795683954055,
+      "official_close_ntd": 55.0,
+      "P_B": 1.9143752175426383,
       "H1_EPS_2026": 2.64,
       "annualized_H1_EPS_over_ending_BVPS_pct": 18.37800208840933,
-      "base_assumption_gap_pp": -1.246432300730943,
-      "min_conditional_hurdle_gap_pp": -7.321615036547163,
-      "max_conditional_hurdle_gap_pp": 5.8475461190393325,
+      "base_assumption_gap_pp": -1.977375565610859,
+      "min_conditional_hurdle_gap_pp": -7.634876435781413,
+      "max_conditional_hurdle_gap_pp": 4.594500522102333,
       "positive_gap_scenario_count": 4,
       "negative_gap_scenario_count": 5,
       "zero_gap_scenario_count": 0,
@@ -215,64 +130,149 @@
         {
           "Ke_pct": 8,
           "g_pct": 0,
-          "required_roe_pct": 16.15036547163244,
-          "gap_vs_h1_proxy_pp": -2.2276366167768877,
+          "required_roe_pct": 15.315001740341106,
+          "gap_vs_h1_proxy_pp": -3.063000348068222,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 8,
           "g_pct": 3,
-          "required_roe_pct": 13.093978419770275,
-          "gap_vs_h1_proxy_pp": -5.284023668639053,
+          "required_roe_pct": 12.571876087713191,
+          "gap_vs_h1_proxy_pp": -5.806126000696137,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 8,
           "g_pct": 5,
-          "required_roe_pct": 11.056387051862165,
-          "gap_vs_h1_proxy_pp": -7.321615036547163,
+          "required_roe_pct": 10.743125652627915,
+          "gap_vs_h1_proxy_pp": -7.634876435781413,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 0,
-          "required_roe_pct": 20.18795683954055,
-          "gap_vs_h1_proxy_pp": 1.8099547511312224,
+          "required_roe_pct": 19.143752175426382,
+          "gap_vs_h1_proxy_pp": 0.7657500870170537,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 3,
-          "required_roe_pct": 17.131569787678387,
-          "gap_vs_h1_proxy_pp": -1.246432300730941,
+          "required_roe_pct": 16.40062652279847,
+          "gap_vs_h1_proxy_pp": -1.9773755656108598,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 5,
-          "required_roe_pct": 15.093978419770275,
-          "gap_vs_h1_proxy_pp": -3.284023668639053,
+          "required_roe_pct": 14.571876087713191,
+          "gap_vs_h1_proxy_pp": -3.8061260006961373,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 12,
           "g_pct": 0,
-          "required_roe_pct": 24.22554820744866,
-          "gap_vs_h1_proxy_pp": 5.8475461190393325,
+          "required_roe_pct": 22.97250261051166,
+          "gap_vs_h1_proxy_pp": 4.594500522102333,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 3,
-          "required_roe_pct": 21.169161155586494,
-          "gap_vs_h1_proxy_pp": 2.7911590671771656,
+          "required_roe_pct": 20.229376957883744,
+          "gap_vs_h1_proxy_pp": 1.8513748694744159,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 5,
-          "required_roe_pct": 19.131569787678387,
-          "gap_vs_h1_proxy_pp": 0.753567699269059,
+          "required_roe_pct": 18.40062652279847,
+          "gap_vs_h1_proxy_pp": 0.02262443438914019,
+          "h1_proxy_above_required": false
+        }
+      ],
+      "issuer_original_BVPS_not_yet_verified": true,
+      "hypothetical_ke_g_cells_not_calibrated_probabilities": true,
+      "original_2027_price_target_available": false,
+      "formal_Aplus": false
+    },
+    {
+      "code": "2887",
+      "name": "台新新光金",
+      "BVPS_2026q2_ntd": 27.16,
+      "official_close_ntd": 29.25,
+      "P_B": 1.0769513991163475,
+      "H1_EPS_2026": 1.69,
+      "annualized_H1_EPS_over_ending_BVPS_pct": 12.444771723122239,
+      "base_assumption_gap_pp": -1.906111929307805,
+      "min_conditional_hurdle_gap_pp": -4.213917525773196,
+      "max_conditional_hurdle_gap_pp": 0.47864506627393233,
+      "positive_gap_scenario_count": 3,
+      "negative_gap_scenario_count": 6,
+      "zero_gap_scenario_count": 0,
+      "sign_invariant_positive_across_grid": false,
+      "stress_cases": [
+        {
+          "Ke_pct": 8,
+          "g_pct": 0,
+          "required_roe_pct": 8.61561119293078,
+          "gap_vs_h1_proxy_pp": -3.8291605301914586,
+          "h1_proxy_above_required": true
+        },
+        {
+          "Ke_pct": 8,
+          "g_pct": 3,
+          "required_roe_pct": 8.384756995581737,
+          "gap_vs_h1_proxy_pp": -4.060014727540501,
+          "h1_proxy_above_required": true
+        },
+        {
+          "Ke_pct": 8,
+          "g_pct": 5,
+          "required_roe_pct": 8.230854197349043,
+          "gap_vs_h1_proxy_pp": -4.213917525773196,
+          "h1_proxy_above_required": true
+        },
+        {
+          "Ke_pct": 10,
+          "g_pct": 0,
+          "required_roe_pct": 10.769513991163475,
+          "gap_vs_h1_proxy_pp": -1.675257731958764,
+          "h1_proxy_above_required": true
+        },
+        {
+          "Ke_pct": 10,
+          "g_pct": 3,
+          "required_roe_pct": 10.538659793814432,
+          "gap_vs_h1_proxy_pp": -1.9061119293078068,
+          "h1_proxy_above_required": true
+        },
+        {
+          "Ke_pct": 10,
+          "g_pct": 5,
+          "required_roe_pct": 10.384756995581737,
+          "gap_vs_h1_proxy_pp": -2.0600147275405014,
+          "h1_proxy_above_required": true
+        },
+        {
+          "Ke_pct": 12,
+          "g_pct": 0,
+          "required_roe_pct": 12.923416789396171,
+          "gap_vs_h1_proxy_pp": 0.47864506627393233,
+          "h1_proxy_above_required": false
+        },
+        {
+          "Ke_pct": 12,
+          "g_pct": 3,
+          "required_roe_pct": 12.692562592047128,
+          "gap_vs_h1_proxy_pp": 0.24779086892488955,
+          "h1_proxy_above_required": false
+        },
+        {
+          "Ke_pct": 12,
+          "g_pct": 5,
+          "required_roe_pct": 12.538659793814432,
+          "gap_vs_h1_proxy_pp": 0.09388807069219318,
           "h1_proxy_above_required": false
         }
       ],
@@ -285,13 +285,13 @@
       "code": "2890",
       "name": "永豐金",
       "BVPS_2026q2_ntd": 18.29,
-      "official_close_ntd": 36.8,
-      "P_B": 2.012028430836523,
+      "official_close_ntd": 35.65,
+      "P_B": 1.9491525423728813,
       "H1_EPS_2026": 1.66,
       "annualized_H1_EPS_over_ending_BVPS_pct": 18.15199562602515,
-      "base_assumption_gap_pp": -1.0677966101694887,
-      "min_conditional_hurdle_gap_pp": -7.115910333515583,
-      "max_conditional_hurdle_gap_pp": 5.992345544013123,
+      "base_assumption_gap_pp": -1.507927829414979,
+      "min_conditional_hurdle_gap_pp": -7.304537998906508,
+      "max_conditional_hurdle_gap_pp": 5.237834882449423,
       "positive_gap_scenario_count": 4,
       "negative_gap_scenario_count": 5,
       "zero_gap_scenario_count": 0,
@@ -300,64 +300,64 @@
         {
           "Ke_pct": 8,
           "g_pct": 0,
-          "required_roe_pct": 16.096227446692183,
-          "gap_vs_h1_proxy_pp": -2.0557681793329685,
+          "required_roe_pct": 15.59322033898305,
+          "gap_vs_h1_proxy_pp": -2.558775287042101,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 8,
           "g_pct": 3,
-          "required_roe_pct": 13.060142154182614,
-          "gap_vs_h1_proxy_pp": -5.091853471842537,
+          "required_roe_pct": 12.745762711864407,
+          "gap_vs_h1_proxy_pp": -5.406232914160745,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 8,
           "g_pct": 5,
-          "required_roe_pct": 11.036085292509568,
-          "gap_vs_h1_proxy_pp": -7.115910333515583,
+          "required_roe_pct": 10.847457627118644,
+          "gap_vs_h1_proxy_pp": -7.304537998906508,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 0,
-          "required_roe_pct": 20.12028430836523,
-          "gap_vs_h1_proxy_pp": 1.9682886823400771,
+          "required_roe_pct": 19.491525423728813,
+          "gap_vs_h1_proxy_pp": 1.339529797703662,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 3,
-          "required_roe_pct": 17.08419901585566,
-          "gap_vs_h1_proxy_pp": -1.0677966101694913,
+          "required_roe_pct": 16.64406779661017,
+          "gap_vs_h1_proxy_pp": -1.5079278294149816,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 5,
-          "required_roe_pct": 15.060142154182614,
-          "gap_vs_h1_proxy_pp": -3.091853471842537,
+          "required_roe_pct": 14.745762711864407,
+          "gap_vs_h1_proxy_pp": -3.4062329141607446,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 12,
           "g_pct": 0,
-          "required_roe_pct": 24.144341170038274,
-          "gap_vs_h1_proxy_pp": 5.992345544013123,
+          "required_roe_pct": 23.389830508474574,
+          "gap_vs_h1_proxy_pp": 5.237834882449423,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 3,
-          "required_roe_pct": 21.108255877528705,
-          "gap_vs_h1_proxy_pp": 2.9562602515035543,
+          "required_roe_pct": 20.54237288135593,
+          "gap_vs_h1_proxy_pp": 2.3903772553307796,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 5,
-          "required_roe_pct": 19.08419901585566,
-          "gap_vs_h1_proxy_pp": 0.9322033898305087,
+          "required_roe_pct": 18.64406779661017,
+          "gap_vs_h1_proxy_pp": 0.4920721705850184,
           "h1_proxy_above_required": false
         }
       ],
@@ -370,13 +370,13 @@
       "code": "5876",
       "name": "上海商銀",
       "BVPS_2026q2_ntd": 44.14,
-      "official_close_ntd": 50.7,
-      "P_B": 1.1486180335296783,
+      "official_close_ntd": 49.1,
+      "P_B": 1.1123697326687811,
       "H1_EPS_2026": 2.08,
       "annualized_H1_EPS_over_ending_BVPS_pct": 9.424558223833259,
-      "base_assumption_gap_pp": 1.6157680108744896,
-      "min_conditional_hurdle_gap_pp": -0.9787041232442242,
-      "max_conditional_hurdle_gap_pp": 4.35885817852288,
+      "base_assumption_gap_pp": 1.3620299048482096,
+      "min_conditional_hurdle_gap_pp": -1.0874490258269152,
+      "max_conditional_hurdle_gap_pp": 3.923878568192116,
       "positive_gap_scenario_count": 6,
       "negative_gap_scenario_count": 3,
       "zero_gap_scenario_count": 0,
@@ -385,149 +385,64 @@
         {
           "Ke_pct": 8,
           "g_pct": 0,
-          "required_roe_pct": 9.188944268237426,
-          "gap_vs_h1_proxy_pp": -0.23561395559583254,
+          "required_roe_pct": 8.89895786135025,
+          "gap_vs_h1_proxy_pp": -0.5256003624830097,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 8,
           "g_pct": 3,
-          "required_roe_pct": 8.743090167648392,
-          "gap_vs_h1_proxy_pp": -0.6814680561848672,
+          "required_roe_pct": 8.561848663343905,
+          "gap_vs_h1_proxy_pp": -0.8627095604893533,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 8,
           "g_pct": 5,
-          "required_roe_pct": 8.445854100589035,
-          "gap_vs_h1_proxy_pp": -0.9787041232442242,
+          "required_roe_pct": 8.337109198006344,
+          "gap_vs_h1_proxy_pp": -1.0874490258269152,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 0,
-          "required_roe_pct": 11.486180335296783,
-          "gap_vs_h1_proxy_pp": 2.0616221114635245,
+          "required_roe_pct": 11.123697326687811,
+          "gap_vs_h1_proxy_pp": 1.6991391028545522,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 3,
-          "required_roe_pct": 11.040326234707749,
-          "gap_vs_h1_proxy_pp": 1.6157680108744898,
+          "required_roe_pct": 10.786588128681469,
+          "gap_vs_h1_proxy_pp": 1.3620299048482103,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 5,
-          "required_roe_pct": 10.743090167648392,
-          "gap_vs_h1_proxy_pp": 1.3185319438151328,
+          "required_roe_pct": 10.561848663343905,
+          "gap_vs_h1_proxy_pp": 1.1372904395106467,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 0,
-          "required_roe_pct": 13.783416402356139,
-          "gap_vs_h1_proxy_pp": 4.35885817852288,
+          "required_roe_pct": 13.348436792025375,
+          "gap_vs_h1_proxy_pp": 3.923878568192116,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 3,
-          "required_roe_pct": 13.337562301767104,
-          "gap_vs_h1_proxy_pp": 3.913004077933845,
+          "required_roe_pct": 13.011327594019031,
+          "gap_vs_h1_proxy_pp": 3.586769370185772,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 5,
-          "required_roe_pct": 13.040326234707749,
-          "gap_vs_h1_proxy_pp": 3.61576801087449,
-          "h1_proxy_above_required": false
-        }
-      ],
-      "issuer_original_BVPS_not_yet_verified": true,
-      "hypothetical_ke_g_cells_not_calibrated_probabilities": true,
-      "original_2027_price_target_available": false,
-      "formal_Aplus": false
-    },
-    {
-      "code": "2884",
-      "name": "玉山金",
-      "BVPS_2026q2_ntd": 17.4,
-      "official_close_ntd": 38.25,
-      "P_B": 2.1982758620689657,
-      "H1_EPS_2026": 1.32,
-      "annualized_H1_EPS_over_ending_BVPS_pct": 15.17241379310345,
-      "base_assumption_gap_pp": 3.2155172413793123,
-      "min_conditional_hurdle_gap_pp": -3.5775862068965534,
-      "max_conditional_hurdle_gap_pp": 11.206896551724137,
-      "positive_gap_scenario_count": 7,
-      "negative_gap_scenario_count": 2,
-      "zero_gap_scenario_count": 0,
-      "sign_invariant_positive_across_grid": false,
-      "stress_cases": [
-        {
-          "Ke_pct": 8,
-          "g_pct": 0,
-          "required_roe_pct": 17.586206896551726,
-          "gap_vs_h1_proxy_pp": 2.413793103448276,
-          "h1_proxy_above_required": false
-        },
-        {
-          "Ke_pct": 8,
-          "g_pct": 3,
-          "required_roe_pct": 13.99137931034483,
-          "gap_vs_h1_proxy_pp": -1.181034482758621,
-          "h1_proxy_above_required": true
-        },
-        {
-          "Ke_pct": 8,
-          "g_pct": 5,
-          "required_roe_pct": 11.594827586206897,
-          "gap_vs_h1_proxy_pp": -3.5775862068965534,
-          "h1_proxy_above_required": true
-        },
-        {
-          "Ke_pct": 10,
-          "g_pct": 0,
-          "required_roe_pct": 21.98275862068966,
-          "gap_vs_h1_proxy_pp": 6.810344827586208,
-          "h1_proxy_above_required": false
-        },
-        {
-          "Ke_pct": 10,
-          "g_pct": 3,
-          "required_roe_pct": 18.38793103448276,
-          "gap_vs_h1_proxy_pp": 3.2155172413793114,
-          "h1_proxy_above_required": false
-        },
-        {
-          "Ke_pct": 10,
-          "g_pct": 5,
-          "required_roe_pct": 15.99137931034483,
-          "gap_vs_h1_proxy_pp": 0.818965517241379,
-          "h1_proxy_above_required": false
-        },
-        {
-          "Ke_pct": 12,
-          "g_pct": 0,
-          "required_roe_pct": 26.379310344827587,
-          "gap_vs_h1_proxy_pp": 11.206896551724137,
-          "h1_proxy_above_required": false
-        },
-        {
-          "Ke_pct": 12,
-          "g_pct": 3,
-          "required_roe_pct": 22.78448275862069,
-          "gap_vs_h1_proxy_pp": 7.61206896551724,
-          "h1_proxy_above_required": false
-        },
-        {
-          "Ke_pct": 12,
-          "g_pct": 5,
-          "required_roe_pct": 20.38793103448276,
-          "gap_vs_h1_proxy_pp": 5.215517241379311,
+          "required_roe_pct": 12.786588128681469,
+          "gap_vs_h1_proxy_pp": 3.3620299048482103,
           "h1_proxy_above_required": false
         }
       ],
@@ -540,13 +455,13 @@
       "code": "2891",
       "name": "中信金",
       "BVPS_2026q2_ntd": 34.99,
-      "official_close_ntd": 57.2,
-      "P_B": 1.6347527865104314,
+      "official_close_ntd": 55.3,
+      "P_B": 1.5804515575878821,
       "H1_EPS_2026": 1.96,
       "annualized_H1_EPS_over_ending_BVPS_pct": 11.203200914547013,
-      "base_assumption_gap_pp": 3.2400685910260076,
-      "min_conditional_hurdle_gap_pp": -1.298942555015719,
-      "max_conditional_hurdle_gap_pp": 8.413832523578163,
+      "base_assumption_gap_pp": 2.8599599885681615,
+      "min_conditional_hurdle_gap_pp": -1.4618462417833662,
+      "max_conditional_hurdle_gap_pp": 7.762217776507574,
       "positive_gap_scenario_count": 7,
       "negative_gap_scenario_count": 2,
       "zero_gap_scenario_count": 0,
@@ -555,64 +470,149 @@
         {
           "Ke_pct": 8,
           "g_pct": 0,
-          "required_roe_pct": 13.078022292083451,
-          "gap_vs_h1_proxy_pp": 1.8748213775364384,
+          "required_roe_pct": 12.643612460703057,
+          "gap_vs_h1_proxy_pp": 1.440411546156044,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 8,
           "g_pct": 3,
-          "required_roe_pct": 11.173763932552157,
-          "gap_vs_h1_proxy_pp": -0.02943698199485567,
+          "required_roe_pct": 10.90225778793941,
+          "gap_vs_h1_proxy_pp": -0.3009431266076028,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 8,
           "g_pct": 5,
-          "required_roe_pct": 9.904258359531294,
-          "gap_vs_h1_proxy_pp": -1.298942555015719,
+          "required_roe_pct": 9.741354672763647,
+          "gap_vs_h1_proxy_pp": -1.4618462417833662,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 0,
-          "required_roe_pct": 16.347527865104315,
-          "gap_vs_h1_proxy_pp": 5.144326950557302,
+          "required_roe_pct": 15.80451557587882,
+          "gap_vs_h1_proxy_pp": 4.601314661331807,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 3,
-          "required_roe_pct": 14.44326950557302,
-          "gap_vs_h1_proxy_pp": 3.2400685910260076,
+          "required_roe_pct": 14.063160903115175,
+          "gap_vs_h1_proxy_pp": 2.8599599885681624,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 5,
-          "required_roe_pct": 13.173763932552157,
-          "gap_vs_h1_proxy_pp": 1.9705630180051443,
+          "required_roe_pct": 12.90225778793941,
+          "gap_vs_h1_proxy_pp": 1.6990568733923972,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 0,
-          "required_roe_pct": 19.617033438125176,
-          "gap_vs_h1_proxy_pp": 8.413832523578163,
+          "required_roe_pct": 18.965418691054587,
+          "gap_vs_h1_proxy_pp": 7.762217776507574,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 3,
-          "required_roe_pct": 17.712775078593882,
-          "gap_vs_h1_proxy_pp": 6.509574164046869,
+          "required_roe_pct": 17.22406401829094,
+          "gap_vs_h1_proxy_pp": 6.020863103743926,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 5,
-          "required_roe_pct": 16.44326950557302,
-          "gap_vs_h1_proxy_pp": 5.240068591026008,
+          "required_roe_pct": 16.063160903115175,
+          "gap_vs_h1_proxy_pp": 4.859959988568162,
+          "h1_proxy_above_required": false
+        }
+      ],
+      "issuer_original_BVPS_not_yet_verified": true,
+      "hypothetical_ke_g_cells_not_calibrated_probabilities": true,
+      "original_2027_price_target_available": false,
+      "formal_Aplus": false
+    },
+    {
+      "code": "2884",
+      "name": "玉山金",
+      "BVPS_2026q2_ntd": 17.4,
+      "official_close_ntd": 37.6,
+      "P_B": 2.1609195402298855,
+      "H1_EPS_2026": 1.32,
+      "annualized_H1_EPS_over_ending_BVPS_pct": 15.17241379310345,
+      "base_assumption_gap_pp": 2.9540229885057503,
+      "min_conditional_hurdle_gap_pp": -3.6896551724137936,
+      "max_conditional_hurdle_gap_pp": 10.758620689655176,
+      "positive_gap_scenario_count": 7,
+      "negative_gap_scenario_count": 2,
+      "zero_gap_scenario_count": 0,
+      "sign_invariant_positive_across_grid": false,
+      "stress_cases": [
+        {
+          "Ke_pct": 8,
+          "g_pct": 0,
+          "required_roe_pct": 17.287356321839084,
+          "gap_vs_h1_proxy_pp": 2.114942528735634,
+          "h1_proxy_above_required": false
+        },
+        {
+          "Ke_pct": 8,
+          "g_pct": 3,
+          "required_roe_pct": 13.804597701149428,
+          "gap_vs_h1_proxy_pp": -1.3678160919540225,
+          "h1_proxy_above_required": true
+        },
+        {
+          "Ke_pct": 8,
+          "g_pct": 5,
+          "required_roe_pct": 11.482758620689657,
+          "gap_vs_h1_proxy_pp": -3.6896551724137936,
+          "h1_proxy_above_required": true
+        },
+        {
+          "Ke_pct": 10,
+          "g_pct": 0,
+          "required_roe_pct": 21.609195402298855,
+          "gap_vs_h1_proxy_pp": 6.436781609195405,
+          "h1_proxy_above_required": false
+        },
+        {
+          "Ke_pct": 10,
+          "g_pct": 3,
+          "required_roe_pct": 18.1264367816092,
+          "gap_vs_h1_proxy_pp": 2.9540229885057503,
+          "h1_proxy_above_required": false
+        },
+        {
+          "Ke_pct": 10,
+          "g_pct": 5,
+          "required_roe_pct": 15.804597701149428,
+          "gap_vs_h1_proxy_pp": 0.6321839080459775,
+          "h1_proxy_above_required": false
+        },
+        {
+          "Ke_pct": 12,
+          "g_pct": 0,
+          "required_roe_pct": 25.931034482758626,
+          "gap_vs_h1_proxy_pp": 10.758620689655176,
+          "h1_proxy_above_required": false
+        },
+        {
+          "Ke_pct": 12,
+          "g_pct": 3,
+          "required_roe_pct": 22.448275862068968,
+          "gap_vs_h1_proxy_pp": 7.275862068965518,
+          "h1_proxy_above_required": false
+        },
+        {
+          "Ke_pct": 12,
+          "g_pct": 5,
+          "required_roe_pct": 20.1264367816092,
+          "gap_vs_h1_proxy_pp": 4.95402298850575,
           "h1_proxy_above_required": false
         }
       ],
@@ -625,13 +625,13 @@
       "code": "2886",
       "name": "兆豐金",
       "BVPS_2026q2_ntd": 27.13,
-      "official_close_ntd": 47.1,
-      "P_B": 1.7360855141909326,
+      "official_close_ntd": 47.0,
+      "P_B": 1.7323995576852194,
       "H1_EPS_2026": 1.44,
       "annualized_H1_EPS_over_ending_BVPS_pct": 10.61555473645411,
-      "base_assumption_gap_pp": 4.537043862882421,
-      "min_conditional_hurdle_gap_pp": -0.40729819388131183,
-      "max_conditional_hurdle_gap_pp": 10.217471433837082,
+      "base_assumption_gap_pp": 4.511242167342426,
+      "min_conditional_hurdle_gap_pp": -0.418356063398452,
+      "max_conditional_hurdle_gap_pp": 10.173239955768521,
       "positive_gap_scenario_count": 8,
       "negative_gap_scenario_count": 1,
       "zero_gap_scenario_count": 0,
@@ -640,64 +640,64 @@
         {
           "Ke_pct": 8,
           "g_pct": 0,
-          "required_roe_pct": 13.88868411352746,
-          "gap_vs_h1_proxy_pp": 3.273129377073351,
+          "required_roe_pct": 13.859196461481755,
+          "gap_vs_h1_proxy_pp": 3.2436417250276453,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 8,
           "g_pct": 3,
-          "required_roe_pct": 11.680427570954663,
-          "gap_vs_h1_proxy_pp": 1.0648728345005534,
+          "required_roe_pct": 11.661997788426097,
+          "gap_vs_h1_proxy_pp": 1.0464430519719876,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 8,
           "g_pct": 5,
-          "required_roe_pct": 10.208256542572798,
-          "gap_vs_h1_proxy_pp": -0.40729819388131183,
+          "required_roe_pct": 10.197198673055658,
+          "gap_vs_h1_proxy_pp": -0.418356063398452,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 0,
-          "required_roe_pct": 17.360855141909326,
-          "gap_vs_h1_proxy_pp": 6.745300405455216,
+          "required_roe_pct": 17.323995576852194,
+          "gap_vs_h1_proxy_pp": 6.708440840398085,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 3,
-          "required_roe_pct": 15.152598599336528,
-          "gap_vs_h1_proxy_pp": 4.537043862882419,
+          "required_roe_pct": 15.126796903796535,
+          "gap_vs_h1_proxy_pp": 4.5112421673424254,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 5,
-          "required_roe_pct": 13.680427570954663,
-          "gap_vs_h1_proxy_pp": 3.0648728345005534,
+          "required_roe_pct": 13.661997788426097,
+          "gap_vs_h1_proxy_pp": 3.0464430519719876,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 0,
-          "required_roe_pct": 20.83302617029119,
-          "gap_vs_h1_proxy_pp": 10.217471433837082,
+          "required_roe_pct": 20.78879469222263,
+          "gap_vs_h1_proxy_pp": 10.173239955768521,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 3,
-          "required_roe_pct": 18.624769627718393,
-          "gap_vs_h1_proxy_pp": 8.009214891264284,
+          "required_roe_pct": 18.591596019166975,
+          "gap_vs_h1_proxy_pp": 7.976041282712865,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 5,
-          "required_roe_pct": 17.152598599336528,
-          "gap_vs_h1_proxy_pp": 6.537043862882419,
+          "required_roe_pct": 17.126796903796535,
+          "gap_vs_h1_proxy_pp": 6.5112421673424254,
           "h1_proxy_above_required": false
         }
       ],
@@ -710,13 +710,13 @@
       "code": "2880",
       "name": "華南金",
       "BVPS_2026q2_ntd": 17.37,
-      "official_close_ntd": 41.75,
-      "P_B": 2.4035693724812894,
+      "official_close_ntd": 40.35,
+      "P_B": 2.3229706390328153,
       "H1_EPS_2026": 1.24,
       "annualized_H1_EPS_over_ending_BVPS_pct": 14.277489925158319,
-      "base_assumption_gap_pp": 5.54749568221071,
-      "min_conditional_hurdle_gap_pp": -2.0667818077144506,
-      "max_conditional_hurdle_gap_pp": 14.565342544617154,
+      "base_assumption_gap_pp": 4.9833045480713904,
+      "min_conditional_hurdle_gap_pp": -2.3085780080598735,
+      "max_conditional_hurdle_gap_pp": 13.598157743235463,
       "positive_gap_scenario_count": 8,
       "negative_gap_scenario_count": 1,
       "zero_gap_scenario_count": 0,
@@ -725,64 +725,64 @@
         {
           "Ke_pct": 8,
           "g_pct": 0,
-          "required_roe_pct": 19.228554979850315,
-          "gap_vs_h1_proxy_pp": 4.9510650546919965,
+          "required_roe_pct": 18.583765112262522,
+          "gap_vs_h1_proxy_pp": 4.3062751871042035,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 8,
           "g_pct": 3,
-          "required_roe_pct": 15.017846862406447,
-          "gap_vs_h1_proxy_pp": 0.7403569372481282,
+          "required_roe_pct": 14.614853195164077,
+          "gap_vs_h1_proxy_pp": 0.33736327000575805,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 8,
           "g_pct": 5,
-          "required_roe_pct": 12.210708117443868,
-          "gap_vs_h1_proxy_pp": -2.0667818077144506,
+          "required_roe_pct": 11.968911917098445,
+          "gap_vs_h1_proxy_pp": -2.3085780080598735,
           "h1_proxy_above_required": true
         },
         {
           "Ke_pct": 10,
           "g_pct": 0,
-          "required_roe_pct": 24.035693724812894,
-          "gap_vs_h1_proxy_pp": 9.758203799654575,
+          "required_roe_pct": 23.229706390328154,
+          "gap_vs_h1_proxy_pp": 8.952216465169835,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 3,
-          "required_roe_pct": 19.824985607369026,
-          "gap_vs_h1_proxy_pp": 5.547495682210707,
+          "required_roe_pct": 19.26079447322971,
+          "gap_vs_h1_proxy_pp": 4.98330454807139,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 10,
           "g_pct": 5,
-          "required_roe_pct": 17.017846862406447,
-          "gap_vs_h1_proxy_pp": 2.7403569372481282,
+          "required_roe_pct": 16.614853195164077,
+          "gap_vs_h1_proxy_pp": 2.337363270005758,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 0,
-          "required_roe_pct": 28.842832469775473,
-          "gap_vs_h1_proxy_pp": 14.565342544617154,
+          "required_roe_pct": 27.875647668393782,
+          "gap_vs_h1_proxy_pp": 13.598157743235463,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 3,
-          "required_roe_pct": 24.632124352331605,
-          "gap_vs_h1_proxy_pp": 10.354634427173286,
+          "required_roe_pct": 23.906735751295336,
+          "gap_vs_h1_proxy_pp": 9.629245826137018,
           "h1_proxy_above_required": false
         },
         {
           "Ke_pct": 12,
           "g_pct": 5,
-          "required_roe_pct": 21.824985607369026,
-          "gap_vs_h1_proxy_pp": 7.547495682210707,
+          "required_roe_pct": 21.26079447322971,
+          "gap_vs_h1_proxy_pp": 6.98330454807139,
           "h1_proxy_above_required": false
         }
       ],
