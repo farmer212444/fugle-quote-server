@@ -1,0 +1,30 @@
+{
+  "schema": "V810_DURABLE_ORIGINAL_EXCHANGE_QUOTES_NOT_EXECUTION_CERTIFICATE",
+  "captured_at": "2026-12-16T11:43:06.922911+00:00",
+  "identity": {
+    "date": "2026-12-16",
+    "normalized_sha256": "5164053d8a1640623864f0074046377b21a8fff9eda1f2009eb1c98f7f96b97b",
+    "raw_hashes": {
+      "TWSE": "77459a1b13ff3256f6f004e73cf6aee10dbbf1fbc536b8d0e4ea856240481351",
+      "TPEX": "0e07bd53b9391ee242142dcbf6d2e2837f2bf28b29919076040676324e96fae5"
+    },
+    "sources": {
+      "TWSE": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json",
+      "TPEX": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=115%2F12%2F16&response=json"
+    }
+  },
+  "raw_archives": {
+    "TWSE": {
+      "path": "originals/2026-12-16/TWSE_77459a1b13ff3256f6f004e73cf6aee10dbbf1fbc536b8d0e4ea856240481351.json.gz",
+      "original_sha256": "77459a1b13ff3256f6f004e73cf6aee10dbbf1fbc536b8d0e4ea856240481351",
+      "bytes": 248443
+    },
+    "TPEX": {
+      "path": "originals/2026-12-16/TPEX_0e07bd53b9391ee242142dcbf6d2e2837f2bf28b29919076040676324e96fae5.json.gz",
+      "original_sha256": "0e07bd53b9391ee242142dcbf6d2e2837f2bf28b29919076040676324e96fae5",
+      "bytes": 2021999
+    }
+  },
+  "fillability_verified": false,
+  "corporate_actions_verified": false
+}
