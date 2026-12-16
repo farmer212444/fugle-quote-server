@@ -1,53 +1,177 @@
 {
   "status": "V890_CURRENT_TOP30_SUBSET_AUDIT_NOT_CERTIFIED",
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-16T13:28:04.902334+08:00",
-  "asof_price_date": "2026-12-15",
+  "estimate_vintage": "2026-12-16T19:50:13.251037+08:00",
+  "asof_price_date": "2026-12-16",
   "latest_available_quarter": "2026-Q3",
   "next_quarter": "Q4",
-  "issuer_count": 1,
+  "issuer_count": 2,
   "securities": [
+    {
+      "code": "4739",
+      "name": "康普",
+      "market": "TWSE",
+      "base_close": 62.9,
+      "price_date": "2026-12-16",
+      "research_rank_within_all_786": null,
+      "base_2027_eps": 7.161,
+      "base_2027_pe": 20.45,
+      "base_2027_target_price": 146.41,
+      "base_2027_upside_pct": 132.77,
+      "valuation_stress": {
+        "base": {
+          "eps": 7.161,
+          "pe": 20.445,
+          "target_price": 146.41,
+          "upside_pct": 132.77
+        },
+        "double10": {
+          "eps": 6.445,
+          "pe": 18.401,
+          "target_price": 118.59,
+          "upside_pct": 88.54
+        },
+        "double20": {
+          "eps": 5.729,
+          "pe": 16.356,
+          "target_price": 93.7,
+          "upside_pct": 48.97
+        },
+        "double30": {
+          "eps": 5.013,
+          "pe": 14.311,
+          "target_price": 71.74,
+          "upside_pct": 14.06
+        },
+        "double10_plus_CB_reset_sensitivity": {
+          "additional_shares_over_baseline": 933333,
+          "dilution_from_additional_reset_pct": 0.7,
+          "target_price": 117.76,
+          "upside_pct": 87.23,
+          "current_legal_terms_verified": false
+        }
+      },
+      "observed_2025FY_eps": 1.56,
+      "observed_financial_period": "2026-Q3",
+      "observed_ytd_eps": 4.81,
+      "observed_ytd_ocf_ntd_100m": 1.898,
+      "observed_ytd_gm_pct": 15.32,
+      "next_quarter_revenue_yoy": null,
+      "cash_audit_observation": {
+        "cash_k": null,
+        "ocf_k": 189785.0,
+        "ppe_purchase_cash_signed_k": null,
+        "fcf_after_ppe_k": null,
+        "equipment_prepaid_cash_signed_k": null,
+        "cash_after_separately_reported_prepaid_k": null,
+        "indicative_dividend_k": null,
+        "full_cb_put_sensitivity_k": null,
+        "old_cash_less_dividend_and_full_put_k": null,
+        "static_cash_sensitivity_is_actual_funding_gap": false,
+        "review_working_capital": false,
+        "negative_ocf_automatic_failure": false,
+        "operating_cashflow_quarter_bridge": {
+          "period": "2026-Q3",
+          "source": "DATED_NORMALIZED_MOPS_YTD_CASHFLOW_NOT_ORIGINAL_NOTES_ATTESTED",
+          "original_cash_notes_reconciled": false,
+          "working_capital_component_bridge_certified": false,
+          "one_quarter_improvement_is_not_sustained_cash_conversion": true,
+          "no_certification_or_forecast_changed": true,
+          "status": "DATED_NORMALIZED_YTD_BRIDGE",
+          "previous_period": "2026-Q2",
+          "previous_ytd_ocf_k": -193283.0,
+          "latest_ytd_ocf_k": 189785.0,
+          "latest_standalone_ocf_k": 383068.0,
+          "earlier_standalone_ocf_k": null,
+          "latest_standalone_ocf_positive": true,
+          "h1_or_current_ytd_ocf_still_negative": false,
+          "changed_sign_after_q1": false,
+          "observation_label": "CURRENT_STANDALONE_POSITIVE_PREVIOUS_QUARTER_NOT_CONFIRMED_NEGATIVE",
+          "current_quarter_positive_does_not_override_negative_ytd_review": true
+        }
+      },
+      "cb_current_legal_terms_verified": false,
+      "existing_model_cb_shares_count": 8400000,
+      "CB_bond_issues": [
+        {
+          "code": "47394",
+          "face": 596400000.0,
+          "conversion_price_from_snapshot": 71.0,
+          "put_date": "20281217",
+          "maturity": "20301217",
+          "legal_price_and_outstanding_verified": false
+        }
+      ],
+      "remaining_unverified_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ],
+      "flags": [
+        "LOW_OCF_RELATIVE_TO_TOTAL_NET_INCOME",
+        "FORWARD_PE_AT_LEAST_20_REQUIRES_MATCHED_PEERS",
+        "CURRENT_NUMERICS_BULK_ONLY_NOT_ORIGINAL_CHECKED",
+        "LISTED_CB_TERMS_UNVERIFIED",
+        "MANUAL_FILING_NOTES_AND_PIT_UNVERIFIED",
+        "CB_LEGAL_TERMS_RECONCILE_47394"
+      ],
+      "forward_peer_PE_verified": false,
+      "actual_next_quarter_gm_and_eps_verified": false,
+      "issuer_specific_original_notes_and_PIT_verified": false,
+      "internal_Aplus_upgrade": false,
+      "proof_status": "RESEARCH_ONLY_NOT_A_FORMAL_Aplus"
+    },
     {
       "code": "3305",
       "name": "昇貿",
       "market": "TWSE",
-      "base_close": 99.1,
-      "price_date": "2026-12-15",
+      "base_close": 101.0,
+      "price_date": "2026-12-16",
       "research_rank_within_all_786": null,
       "base_2027_eps": 10.963,
       "base_2027_pe": 22.39,
       "base_2027_target_price": 245.47,
-      "base_2027_upside_pct": 147.7,
+      "base_2027_upside_pct": 143.04,
       "valuation_stress": {
         "base": {
           "eps": 10.963,
           "pe": 22.39,
           "target_price": 245.47,
-          "upside_pct": 147.7
+          "upside_pct": 143.04
         },
         "double10": {
           "eps": 9.867,
           "pe": 20.151,
           "target_price": 198.83,
-          "upside_pct": 100.64
+          "upside_pct": 96.86
         },
         "double20": {
           "eps": 8.771,
           "pe": 17.912,
           "target_price": 157.1,
-          "upside_pct": 58.53
+          "upside_pct": 55.54
         },
         "double30": {
           "eps": 7.674,
           "pe": 15.673,
           "target_price": 120.28,
-          "upside_pct": 21.37
+          "upside_pct": 19.09
         },
         "double10_plus_CB_reset_sensitivity": {
           "additional_shares_over_baseline": 0,
           "dilution_from_additional_reset_pct": 0.0,
           "target_price": 198.83,
-          "upside_pct": 100.64,
+          "upside_pct": 96.86,
           "current_legal_terms_verified": true
         }
       },
@@ -124,7 +248,6 @@
   ],
   "legacy_focus_not_in_current_top30": [
     "8390",
-    "4739",
     "5439",
     "5388"
   ],
