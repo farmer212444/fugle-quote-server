@@ -10,6 +10,12 @@
       "sha256": "4531fd57b7eea3a5056630cbad24c706be972b4e41e245102d31bcbef9c324ba",
       "archive_path": "evidence/v880/originals/2330/full_statements/index_4531fd57b7eea3a5056630cbad24c706be972b4e41e245102d31bcbef9c324ba.html",
       "captured_at_utc": "2026-11-07T13:39:21.740959+00:00"
+    },
+    {
+      "source_url": "https://investor.tsmc.com/chinese/financial-reports",
+      "sha256": "5ec984737bc1c72c5b2cc488a1040bc36d54205114a2c7d4b526234756682f6e",
+      "archive_path": "evidence/v880/originals/2330/full_statements/index_5ec984737bc1c72c5b2cc488a1040bc36d54205114a2c7d4b526234756682f6e.html",
+      "captured_at_utc": "2026-12-16T12:33:55.690139+00:00"
     }
   ],
   "documents": [
@@ -217,16 +223,39 @@
         "auditor_opinion_formally_reviewed": false
       },
       "formal_gate_pass": false
-    }
-  ],
-  "last_intake_at_utc": "2026-12-16T12:21:11.369424+00:00",
-  "last_requested_window_end": "2026-Q3",
-  "last_fetch_errors": [
+    },
     {
-      "period": "DIRECTORY",
-      "error": "HTTPError:HTTP Error 403: Forbidden",
-      "recovery": "SHA_VERIFIED_ARCHIVED_ISSUER_INDEX"
+      "period": "2026-Q3",
+      "title": "2026年度前三季",
+      "source_url": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_C.pdf",
+      "sha256": "b5ffa98f9cd67cd190315289db62ebabbdb72858c9e9d7afca9c2dc510b6cc01",
+      "bytes": 6393437,
+      "archive_path": "evidence/v880/originals/2330/full_statements/2026-Q3_b5ffa98f9cd67cd19031.pdf",
+      "index_sha256": "5ec984737bc1c72c5b2cc488a1040bc36d54205114a2c7d4b526234756682f6e",
+      "captured_at_utc": "2026-12-16T12:33:55.830999+00:00",
+      "pdf_identity": {
+        "page_count": 61,
+        "pdf_cover_issuer_and_period_verified": true,
+        "four_statements_and_notes_listed_in_contents": true,
+        "identity_status": "NATIVE_COVER_AND_CONTENTS_CHECKED",
+        "raster_or_unextractable_core_pages_1based": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "financial_statement_and_note_content_review_complete": false,
+        "auditor_opinion_formally_reviewed": false
+      },
+      "formal_gate_pass": false
     }
   ],
-  "last_network_attempt_at_utc": "2026-12-16T12:21:11.369439+00:00"
+  "last_intake_at_utc": "2026-12-16T12:33:55.831274+00:00",
+  "last_requested_window_end": "2026-Q3",
+  "last_fetch_errors": [],
+  "last_network_attempt_at_utc": "2026-12-16T12:33:55.831281+00:00"
 }

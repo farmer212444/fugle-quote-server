@@ -1,6 +1,6 @@
 {
   "issuer": "2330",
-  "records": 7,
+  "records": 8,
   "coverage": {
     "required_quarters": [
       "2024-Q4",
@@ -19,12 +19,11 @@
       "2025-Q3",
       "2025-Q4",
       "2026-Q1",
-      "2026-Q2"
-    ],
-    "missing_quarters": [
+      "2026-Q2",
       "2026-Q3"
     ],
-    "source_title_coverage_complete": false,
+    "missing_quarters": [],
+    "source_title_coverage_complete": true,
     "pdf_accounting_period_internal_identity_verified": false,
     "native_cover_identity_verified_quarters": [
       "2024-Q4",
@@ -32,7 +31,8 @@
       "2025-Q2",
       "2025-Q3",
       "2026-Q1",
-      "2026-Q2"
+      "2026-Q2",
+      "2026-Q3"
     ],
     "native_cover_identity_pending_quarters": [
       "2025-Q4"
@@ -43,18 +43,12 @@
     "formal_gate_pass": false,
     "source_window_end": "2026-Q3"
   },
-  "fetch_errors": [
-    {
-      "period": "DIRECTORY",
-      "error": "HTTPError:HTTP Error 403: Forbidden",
-      "recovery": "SHA_VERIFIED_ARCHIVED_ISSUER_INDEX"
-    }
-  ],
+  "fetch_errors": [],
   "formal_pass_count": 0,
   "http403_retry_deferred_quarters": [],
   "http403_retry_due_at_utc": null,
   "source_window_end": "2026-Q3",
-  "checked_at_utc": "2026-12-16T12:21:11.902425+00:00",
+  "checked_at_utc": "2026-12-16T12:33:56.504928+00:00",
   "missing_official_source_leads_not_originals": [],
   "documents": [
     {
@@ -229,6 +223,33 @@
       "sha256": "a9c56c17cba6ebd9aaaa0579c1e73eea53a14623e62916bbf26a1080107b78a3",
       "bytes": 9323383,
       "captured_at_utc": "2026-12-15T02:03:33.075722+00:00",
+      "pdf_identity": {
+        "page_count": 61,
+        "pdf_cover_issuer_and_period_verified": true,
+        "four_statements_and_notes_listed_in_contents": true,
+        "identity_status": "NATIVE_COVER_AND_CONTENTS_CHECKED",
+        "raster_or_unextractable_core_pages_1based": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "financial_statement_and_note_content_review_complete": false,
+        "auditor_opinion_formally_reviewed": false
+      }
+    },
+    {
+      "period": "2026-Q3",
+      "title": "2026年度前三季",
+      "source_url": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_C.pdf",
+      "archive_path": "evidence/v880/originals/2330/full_statements/2026-Q3_b5ffa98f9cd67cd19031.pdf",
+      "sha256": "b5ffa98f9cd67cd190315289db62ebabbdb72858c9e9d7afca9c2dc510b6cc01",
+      "bytes": 6393437,
+      "captured_at_utc": "2026-12-16T12:33:55.830999+00:00",
       "pdf_identity": {
         "page_count": 61,
         "pdf_cover_issuer_and_period_verified": true,

@@ -1,6 +1,6 @@
 {
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-16T20:21:27.901194+08:00",
+  "estimate_vintage": "2026-12-16T20:34:11.211263+08:00",
   "asof_price_date": "2026-12-16",
   "financial_period": "2026-Q3",
   "research_candidates": 727,
@@ -11557,7 +11557,7 @@
       "gate_stage": {
         "original_eight_quarter_statements": {
           "stage": "SOURCE_CAPTURED",
-          "reason": "7/8 issuer-directory-linked original PDFs SHA-archived through 2026-Q3; native cover/contents identified for 6/8; scanned pages, full financial contents, auditor scope and MOPS publication PIT remain unreviewed",
+          "reason": "8/8 issuer-directory-linked original PDFs SHA-archived through 2026-Q3; native cover/contents identified for 7/8; scanned pages, full financial contents, auditor scope and MOPS publication PIT remain unreviewed",
           "decision": "PENDING",
           "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
           "scope": "ISSUER",
@@ -11688,9 +11688,9 @@
       },
       "durable_original_archive": {
         "issuer": "2330",
-        "records": 7,
+        "records": 8,
         "document_kinds": {
-          "quarterly": 7
+          "quarterly": 8
         },
         "original_archive_hashes_verified": true,
         "formal_pass_count": 0,
@@ -11715,12 +11715,11 @@
             "2025-Q3",
             "2025-Q4",
             "2026-Q1",
-            "2026-Q2"
-          ],
-          "missing_quarters": [
+            "2026-Q2",
             "2026-Q3"
           ],
-          "source_title_coverage_complete": false,
+          "missing_quarters": [],
+          "source_title_coverage_complete": true,
           "pdf_accounting_period_internal_identity_verified": false,
           "native_cover_identity_verified_quarters": [
             "2024-Q4",
@@ -11728,7 +11727,8 @@
             "2025-Q2",
             "2025-Q3",
             "2026-Q1",
-            "2026-Q2"
+            "2026-Q2",
+            "2026-Q3"
           ],
           "native_cover_identity_pending_quarters": [
             "2025-Q4"
@@ -11925,6 +11925,35 @@
             "archive_path": "evidence/v880/originals/2330/full_statements/2026-Q2_a9c56c17cba6ebd9aaaa.pdf",
             "index_sha256": "4531fd57b7eea3a5056630cbad24c706be972b4e41e245102d31bcbef9c324ba",
             "captured_at_utc": "2026-12-15T02:03:33.075722+00:00",
+            "pdf_identity": {
+              "page_count": 61,
+              "pdf_cover_issuer_and_period_verified": true,
+              "four_statements_and_notes_listed_in_contents": true,
+              "identity_status": "NATIVE_COVER_AND_CONTENTS_CHECKED",
+              "raster_or_unextractable_core_pages_1based": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "financial_statement_and_note_content_review_complete": false,
+              "auditor_opinion_formally_reviewed": false
+            },
+            "formal_gate_pass": false
+          },
+          {
+            "period": "2026-Q3",
+            "title": "2026年度前三季",
+            "source_url": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_C.pdf",
+            "sha256": "b5ffa98f9cd67cd190315289db62ebabbdb72858c9e9d7afca9c2dc510b6cc01",
+            "bytes": 6393437,
+            "archive_path": "evidence/v880/originals/2330/full_statements/2026-Q3_b5ffa98f9cd67cd19031.pdf",
+            "index_sha256": "5ec984737bc1c72c5b2cc488a1040bc36d54205114a2c7d4b526234756682f6e",
+            "captured_at_utc": "2026-12-16T12:33:55.830999+00:00",
             "pdf_identity": {
               "page_count": 61,
               "pdf_cover_issuer_and_period_verified": true,
@@ -42345,9 +42374,9 @@
     },
     "2330": {
       "issuer": "2330",
-      "records": 7,
+      "records": 8,
       "document_kinds": {
-        "quarterly": 7
+        "quarterly": 8
       },
       "original_archive_hashes_verified": true,
       "formal_pass_count": 0,
@@ -42372,12 +42401,11 @@
           "2025-Q3",
           "2025-Q4",
           "2026-Q1",
-          "2026-Q2"
-        ],
-        "missing_quarters": [
+          "2026-Q2",
           "2026-Q3"
         ],
-        "source_title_coverage_complete": false,
+        "missing_quarters": [],
+        "source_title_coverage_complete": true,
         "pdf_accounting_period_internal_identity_verified": false,
         "native_cover_identity_verified_quarters": [
           "2024-Q4",
@@ -42385,7 +42413,8 @@
           "2025-Q2",
           "2025-Q3",
           "2026-Q1",
-          "2026-Q2"
+          "2026-Q2",
+          "2026-Q3"
         ],
         "native_cover_identity_pending_quarters": [
           "2025-Q4"
@@ -42582,6 +42611,35 @@
           "archive_path": "evidence/v880/originals/2330/full_statements/2026-Q2_a9c56c17cba6ebd9aaaa.pdf",
           "index_sha256": "4531fd57b7eea3a5056630cbad24c706be972b4e41e245102d31bcbef9c324ba",
           "captured_at_utc": "2026-12-15T02:03:33.075722+00:00",
+          "pdf_identity": {
+            "page_count": 61,
+            "pdf_cover_issuer_and_period_verified": true,
+            "four_statements_and_notes_listed_in_contents": true,
+            "identity_status": "NATIVE_COVER_AND_CONTENTS_CHECKED",
+            "raster_or_unextractable_core_pages_1based": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "financial_statement_and_note_content_review_complete": false,
+            "auditor_opinion_formally_reviewed": false
+          },
+          "formal_gate_pass": false
+        },
+        {
+          "period": "2026-Q3",
+          "title": "2026年度前三季",
+          "source_url": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_C.pdf",
+          "sha256": "b5ffa98f9cd67cd190315289db62ebabbdb72858c9e9d7afca9c2dc510b6cc01",
+          "bytes": 6393437,
+          "archive_path": "evidence/v880/originals/2330/full_statements/2026-Q3_b5ffa98f9cd67cd19031.pdf",
+          "index_sha256": "5ec984737bc1c72c5b2cc488a1040bc36d54205114a2c7d4b526234756682f6e",
+          "captured_at_utc": "2026-12-16T12:33:55.830999+00:00",
           "pdf_identity": {
             "page_count": 61,
             "pdf_cover_issuer_and_period_verified": true,
@@ -42849,12 +42907,11 @@
         "2025-Q3",
         "2025-Q4",
         "2026-Q1",
-        "2026-Q2"
-      ],
-      "missing_quarters": [
+        "2026-Q2",
         "2026-Q3"
       ],
-      "source_title_coverage_complete": false,
+      "missing_quarters": [],
+      "source_title_coverage_complete": true,
       "pdf_accounting_period_internal_identity_verified": false,
       "native_cover_identity_verified_quarters": [
         "2024-Q4",
@@ -42862,7 +42919,8 @@
         "2025-Q2",
         "2025-Q3",
         "2026-Q1",
-        "2026-Q2"
+        "2026-Q2",
+        "2026-Q3"
       ],
       "native_cover_identity_pending_quarters": [
         "2025-Q4"

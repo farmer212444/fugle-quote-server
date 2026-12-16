@@ -25,7 +25,7 @@
     "count_scope": "DETAIL_ONLY_NOT_FULL_MARKET"
   },
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-16T20:21:27.901194+08:00",
+  "estimate_vintage": "2026-12-16T20:34:11.211263+08:00",
   "asof_price_date": "2026-12-16",
   "source_model_sha256": "90396d21b1d2d0e6a8806836d0805f2c8974bd920825f3db95dc3a4ea3ca92b8",
   "issuer_job_count": 257,
@@ -41,10 +41,8 @@
       "research_upside_pct": 78.21,
       "original_quarter_coverage": {
         "required": 8,
-        "archived": 7,
-        "missing_quarters": [
-          "2026-Q3"
-        ],
+        "archived": 8,
+        "missing_quarters": [],
         "content_review_complete": false
       },
       "independent_decision_lanes": {
@@ -78,10 +76,10 @@
           "gate": "original_eight_quarter_statements",
           "decision": "PENDING",
           "stage": "SOURCE_CAPTURED",
-          "next_action": "CAPTURE_MISSING_QUARTER_ORIGINALS",
+          "next_action": "REVIEW_ARCHIVED_SOURCE_AND_COMPLETE_SIGNOFF",
           "scope": "ISSUER",
           "required_evidence": "逐季原始四表、附註、重編及完整性核對",
-          "reason": "7/8 issuer-directory-linked original PDFs SHA-archived through 2026-Q3; native cover/contents identified for 6/8; scanned pages, full financial contents, auditor scope and MOPS publication PIT remain unreviewed",
+          "reason": "8/8 issuer-directory-linked original PDFs SHA-archived through 2026-Q3; native cover/contents identified for 7/8; scanned pages, full financial contents, auditor scope and MOPS publication PIT remain unreviewed",
           "model_reason": "SOURCE_CHECK_OR_ISSUER_RECONCILIATION_REQUIRED",
           "invalidates_on": "財報／重編更新"
         },
@@ -224,10 +222,12 @@
         "original_eight_quarter_statements",
         "fully_diluted_shares"
       ],
-      "review_ready_original_gate_count": 0,
-      "review_ready_original_gates": [],
+      "review_ready_original_gate_count": 1,
+      "review_ready_original_gates": [
+        "original_eight_quarter_statements"
+      ],
       "next_issuer_gate": "original_eight_quarter_statements",
-      "next_issuer_action": "CAPTURE_MISSING_QUARTER_ORIGINALS",
+      "next_issuer_action": "REVIEW_ARCHIVED_SOURCE_AND_COMPLETE_SIGNOFF",
       "next_issuer_stage": "SOURCE_CAPTURED",
       "filing_collection_packet": {
         "gates": [
@@ -51924,10 +51924,8 @@
     "reviewed_financial_period": "2026-Q3",
     "original_quarter_coverage": {
       "required": 8,
-      "archived": 7,
-      "missing_quarters": [
-        "2026-Q3"
-      ],
+      "archived": 8,
+      "missing_quarters": [],
       "content_review_complete": false
     },
     "sec_6k_corroboration": {
@@ -51937,7 +51935,7 @@
       "english_translation_not_chinese_original": true,
       "human_review_and_formal_gate_still_pending": true
     },
-    "next_issuer_action": "CAPTURE_MISSING_QUARTER_ORIGINALS",
+    "next_issuer_action": "REVIEW_ARCHIVED_SOURCE_AND_COMPLETE_SIGNOFF",
     "source_only_is_not_signed_certification": true
   },
   "dual_focus_status": [
@@ -51953,14 +51951,12 @@
       "strategy_oos_gate_decision": "PENDING",
       "original_quarter_coverage": {
         "required": 8,
-        "archived": 7,
-        "missing_quarters": [
-          "2026-Q3"
-        ],
+        "archived": 8,
+        "missing_quarters": [],
         "content_review_complete": false
       },
       "next_issuer_gate": "original_eight_quarter_statements",
-      "next_issuer_action": "CAPTURE_MISSING_QUARTER_ORIGINALS",
+      "next_issuer_action": "REVIEW_ARCHIVED_SOURCE_AND_COMPLETE_SIGNOFF",
       "formal_Aplus": false,
       "no_auto_certification": true
     },
@@ -51990,11 +51986,23 @@
       "point_in_time": 256,
       "out_of_sample_validation": 256
     },
-    "original_captured_review_pending_issuers": 1,
-    "review_ready_gate_issues": 1,
+    "original_captured_review_pending_issuers": 2,
+    "review_ready_gate_issues": 2,
     "source_advanced_issuers": 255,
     "source_advanced_gate_issues": 464,
     "verification_priority": [
+      {
+        "code": "2330",
+        "name": "台積電",
+        "upside_pct": 78.21,
+        "pass_count": 0,
+        "review_ready_original_gates": [
+          "original_eight_quarter_statements"
+        ],
+        "next_issuer_gate": "original_eight_quarter_statements",
+        "next_issuer_action": "REVIEW_ARCHIVED_SOURCE_AND_COMPLETE_SIGNOFF",
+        "next_issuer_stage": "SOURCE_CAPTURED"
+      },
       {
         "code": "6206",
         "name": "飛捷",
@@ -52281,16 +52289,6 @@
         "code": "5285",
         "name": "界霖",
         "upside_pct": 105.96,
-        "pass_count": 0,
-        "review_ready_original_gates": [],
-        "next_issuer_gate": "fully_diluted_shares",
-        "next_issuer_action": "VERIFY_CAPITAL_DILUTION_TERMS",
-        "next_issuer_stage": "SOURCE_CAPTURED"
-      },
-      {
-        "code": "8487",
-        "name": "愛爾達-創",
-        "upside_pct": 105.88,
         "pass_count": 0,
         "review_ready_original_gates": [],
         "next_issuer_gate": "fully_diluted_shares",
@@ -53669,5 +53667,5 @@
   },
   "formal_gate_decisions_changed": 0,
   "certificates_issued": 0,
-  "source_progress_sha256": "12cc2a31ead2689299d90772aa5ac43f4d5cf160a10d1b9a54830fc49ddb9b61"
+  "source_progress_sha256": "aaad61fda8aac1a542d612ffbfb1e35ef49fd3741ab86a5d5b0ae2ec3dffa038"
 }
