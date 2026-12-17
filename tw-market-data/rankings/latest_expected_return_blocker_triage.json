@@ -1,20 +1,20 @@
 {
   "schema": "EXPECTED_RETURN_BLOCKER_TRIAGE_V1",
   "model": "V8.10.8",
-  "asof_price_date": "2026-12-16",
+  "asof_price_date": "2026-12-17",
   "source_sha256": {
-    "research": "16830ea1eb315e073aae1c399895b09fb81c3d08ffa4691421926c470c940431",
-    "returns": "33ceff4a62b2bf6f034b85ee404a11c8bd4583b8dbcc4885f98bea21c45522e3",
-    "history": "312f4806e25f574fe35753ce5dc7a5df50cdddfd3812760a1137ce2adf8a0a02",
-    "full_results_gzip": "469deaeb7bbd36c40fe252f1d8c5d0622e70dbea5e38b1e3b85c631bae4d4816"
+    "research": "3797ab55dddf94ac765ce8d5a6076c09a55d84e5e7459066bb6f95f20b03d164",
+    "returns": "517b4e5d9be3841a02d3c1c985dbc4df1805d32f7fe36d2f30425e3926a037c2",
+    "history": "b9cad77cb5bb34bb2d88c1ca98802fdcb372991723e967f15e1e22ce84637429",
+    "full_results_gzip": "03e8cdfa320f72a49c9c51bf396f939e754ffee085c9d2c7074547e3eb23ec2a"
   },
-  "issuer_count": 2007,
+  "issuer_count": 2008,
   "issuer_status_counts": {
-    "NO_COMPARABLE_FORECAST": 1280,
-    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 701,
-    "EXPECTED_RETURN_SCENARIOS_INVALID": 26
+    "NO_COMPARABLE_FORECAST": 1289,
+    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 691,
+    "EXPECTED_RETURN_SCENARIOS_INVALID": 28
   },
-  "invalid_scenario_count": 26,
+  "invalid_scenario_count": 28,
   "invalid_scenario_issuers": [
     {
       "market": "TPEX",
@@ -46,15 +46,15 @@
     },
     {
       "market": "TPEX",
-      "code": "5310",
-      "name": "天剛",
+      "code": "5015",
+      "name": "華祺",
       "target_prices": {
-        "bear": 18.44045938312123,
-        "base": 18.582294943320036,
-        "bull": 15.53642563806779
+        "bear": null,
+        "base": 3.757763391226328,
+        "bull": 15.023155442573733
       },
       "reasons": [
-        "BEAR_BASE_BULL_NOT_STRICTLY_ASCENDING"
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
       ],
       "status": "REVIEW_ONLY_NO_ESTIMATE"
     },
@@ -116,20 +116,6 @@
     },
     {
       "market": "TPEX",
-      "code": "6859",
-      "name": "伯特光",
-      "target_prices": {
-        "bear": null,
-        "base": 6.124428927752208,
-        "bull": 55.81772573296828
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TPEX",
       "code": "8111",
       "name": "立碁",
       "target_prices": {
@@ -150,6 +136,20 @@
         "bear": null,
         "base": 11.202210713354052,
         "bull": 52.35284940952264
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TWSE",
+      "code": "1473",
+      "name": "台南",
+      "target_prices": {
+        "bear": null,
+        "base": 0.13800142305111945,
+        "bull": 9.037144457819533
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -270,6 +270,20 @@
     },
     {
       "market": "TWSE",
+      "code": "2945",
+      "name": "三商家購",
+      "target_prices": {
+        "bear": null,
+        "base": 33.62271166427145,
+        "bull": 135.088100107227
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TWSE",
       "code": "3035",
       "name": "智原",
       "target_prices": {
@@ -304,6 +318,20 @@
         "bear": null,
         "base": 2.438568245860597,
         "bull": 110.43205125940969
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TWSE",
+      "code": "4133",
+      "name": "亞諾法",
+      "target_prices": {
+        "bear": null,
+        "base": 1.1990085436549842,
+        "bull": 7.748447145475414
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -381,7 +409,7 @@
       "status": "REVIEW_ONLY_NO_ESTIMATE"
     }
   ],
-  "existing_historical_original_receipts": 1848,
+  "existing_historical_original_receipts": 1865,
   "admitted_historical_pit_batches": 0,
   "unadmitted_financial_mirrors": [
     {
