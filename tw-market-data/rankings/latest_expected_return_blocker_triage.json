@@ -1,17 +1,17 @@
 {
   "schema": "EXPECTED_RETURN_BLOCKER_TRIAGE_V1",
   "model": "V8.10.8",
-  "asof_price_date": "2026-12-17",
+  "asof_price_date": "2026-12-18",
   "source_sha256": {
-    "research": "9cea64f402beb1428721a2701a4c658e00bc308317e9ecc17515f699fe3f2bb8",
-    "returns": "c63686ba178da89aee83e3143f571c47c6a3795287b4365c0ab114c6993ca2bf",
-    "history": "a5249a37a56ca90d02c9bf3276aeea9b4042ab568159caf5c98f226d24f25c36",
-    "full_results_gzip": "2b09c38a27317fbc4993e9e2e0b5723434a565315f36fdb914d71a92515d17b2"
+    "research": "9ad01d540153bb926c37b578fbb7e535d4ffd90e6e44ebd1771b178c5f33db0a",
+    "returns": "950649d57523d79588139dd10155ba1576c1c7aa6d020420eb953e6dec930686",
+    "history": "13c13fd53403369cf2e3172ace1c9d3d5d86da778d1d43405804df6ca45c5bbb",
+    "full_results_gzip": "e94b47a1396e2f941f678ea0fd34eaa873ec33ac16ee9eb5255e2145d32ae092"
   },
-  "issuer_count": 2008,
+  "issuer_count": 2014,
   "issuer_status_counts": {
-    "NO_COMPARABLE_FORECAST": 1289,
-    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 691,
+    "NO_COMPARABLE_FORECAST": 1302,
+    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 684,
     "EXPECTED_RETURN_SCENARIOS_INVALID": 28
   },
   "invalid_scenario_count": 28,
@@ -24,6 +24,20 @@
         "bear": null,
         "base": 8.981757189266412,
         "bull": 41.66007886352035
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TPEX",
+      "code": "2743",
+      "name": "山富",
+      "target_prices": {
+        "bear": null,
+        "base": 20.26073668871079,
+        "bull": 105.52674767638027
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -46,12 +60,12 @@
     },
     {
       "market": "TPEX",
-      "code": "5015",
-      "name": "華祺",
+      "code": "5356",
+      "name": "協益",
       "target_prices": {
         "bear": null,
-        "base": 3.757763391226328,
-        "bull": 15.023155442573733
+        "base": 2.233252399327992,
+        "bull": 36.213270651901865
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -116,6 +130,20 @@
     },
     {
       "market": "TPEX",
+      "code": "6859",
+      "name": "伯特光",
+      "target_prices": {
+        "bear": null,
+        "base": 6.124428927752208,
+        "bull": 55.81772573296828
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TPEX",
       "code": "8111",
       "name": "立碁",
       "target_prices": {
@@ -130,12 +158,12 @@
     },
     {
       "market": "TWSE",
-      "code": "1339",
-      "name": "昭輝",
+      "code": "1109",
+      "name": "信大",
       "target_prices": {
         "bear": null,
-        "base": 11.202210713354052,
-        "bull": 52.35284940952264
+        "base": 3.1970216425826625,
+        "bull": 17.43265409664388
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -144,12 +172,12 @@
     },
     {
       "market": "TWSE",
-      "code": "1473",
-      "name": "台南",
+      "code": "1339",
+      "name": "昭輝",
       "target_prices": {
         "bear": null,
-        "base": 0.13800142305111945,
-        "bull": 9.037144457819533
+        "base": 11.202210713354052,
+        "bull": 52.35284940952264
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -270,20 +298,6 @@
     },
     {
       "market": "TWSE",
-      "code": "2945",
-      "name": "三商家購",
-      "target_prices": {
-        "bear": null,
-        "base": 33.62271166427145,
-        "bull": 135.088100107227
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TWSE",
       "code": "3035",
       "name": "智原",
       "target_prices": {
@@ -318,20 +332,6 @@
         "bear": null,
         "base": 2.438568245860597,
         "bull": 110.43205125940969
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TWSE",
-      "code": "4133",
-      "name": "亞諾法",
-      "target_prices": {
-        "bear": null,
-        "base": 1.1990085436549842,
-        "bull": 7.748447145475414
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -409,7 +409,7 @@
       "status": "REVIEW_ONLY_NO_ESTIMATE"
     }
   ],
-  "existing_historical_original_receipts": 1883,
+  "existing_historical_original_receipts": 1901,
   "admitted_historical_pit_batches": 0,
   "unadmitted_financial_mirrors": [
     {
