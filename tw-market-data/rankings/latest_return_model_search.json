@@ -1,8 +1,8 @@
 {
   "schema": "RETURN_MODEL_SEARCH_STATUS_V1",
-  "observed_at": "2026-12-18T11:44:02.985104+00:00",
+  "observed_at": "2026-12-18T13:57:14.230625+00:00",
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-18T19:43:24.138270+08:00",
+  "estimate_vintage": "2026-12-18T21:55:58.670365+08:00",
   "asof_price_date": "2026-12-18",
   "experiment_id": "search-1bd7a00c1991103076642296",
   "registered_at": "2026-11-10T01:49:47.010246+00:00",
@@ -2947,11 +2947,11 @@
     "ocf_to_sales": 712,
     "momentum_63_21_pct": 0
   },
-  "adv20_coverage": 383,
+  "adv20_coverage": 384,
   "input_coverage_by_market": {
     "TPEX": {
       "source_universe_count": 262,
-      "adv20_coverage": 254
+      "adv20_coverage": 255
     },
     "TWSE": {
       "source_universe_count": 450,
@@ -5462,11 +5462,6 @@
   ],
   "feature_source_errors": [
     {
-      "code": "3529",
-      "feature": "adv20_ntd",
-      "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
-    },
-    {
       "code": "5274",
       "feature": "adv20_ntd",
       "reason": "CONFLICTING_MARKET_AND_ISSUER_TURNOVER"
@@ -6786,7 +6781,6 @@
       "market": "TPEX",
       "code": "3529",
       "missing_evidence": [
-        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
       ],
       "recommendation_blocked": false,
@@ -13652,7 +13646,7 @@
     }
   ],
   "input_repair_counts": {
-    "OFFICIAL_20_SESSION_TURNOVER_HISTORY": 329,
+    "OFFICIAL_20_SESSION_TURNOVER_HISTORY": 328,
     "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW": 712
   },
   "input_repair_queue_is_not_certified_source_data": true,
@@ -13660,9 +13654,9 @@
   "current_research_screens": {
     "schema": "CURRENT_REGISTERED_RESEARCH_SCREENS_V1",
     "model": "V8.10.8",
-    "estimate_vintage": "2026-12-18T19:43:24.138270+08:00",
+    "estimate_vintage": "2026-12-18T21:55:58.670365+08:00",
     "asof_price_date": "2026-12-18",
-    "features_checked_at": "2026-12-18T11:44:01.786118+00:00",
+    "features_checked_at": "2026-12-18T13:57:12.114571+00:00",
     "experiment_id": "search-1bd7a00c1991103076642296",
     "screens": [
       {
@@ -13687,8 +13681,8 @@
         "positions": [],
         "cash_weight": null,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 498,
-          "REQUIRED_FEATURE_MISSING": 214
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 497,
+          "REQUIRED_FEATURE_MISSING": 215
         },
         "status": "INPUT_COVERAGE_INCOMPLETE_NOT_A_PERFORMANCE_CANDIDATE"
       },
@@ -13706,7 +13700,7 @@
           "sector_cap": 0.25,
           "parameter_id": "fba4fc7e0f98702ddc21"
         },
-        "eligible_issuer_count": 214,
+        "eligible_issuer_count": 215,
         "inputs_ready": true,
         "positions": [
           {
@@ -13714,7 +13708,7 @@
             "market": "TWSE",
             "industry": "塑膠工業",
             "weight": 0.1,
-            "score": 0.9248826291079812,
+            "score": 0.9252336448598131,
             "name": "南亞",
             "reference_close": 197.0,
             "price_date": "2026-12-18",
@@ -13760,7 +13754,7 @@
             "market": "TWSE",
             "industry": "化學工業",
             "weight": 0.1,
-            "score": 0.9225352112676056,
+            "score": 0.9228971962616823,
             "name": "和益",
             "reference_close": 35.05,
             "price_date": "2026-12-18",
@@ -13806,7 +13800,7 @@
             "market": "TPEX",
             "industry": "其他電子業",
             "weight": 0.1,
-            "score": 0.903755868544601,
+            "score": 0.9042056074766356,
             "name": "聖暉*",
             "reference_close": 683.0,
             "price_date": "2026-12-18",
@@ -13852,7 +13846,7 @@
             "market": "TPEX",
             "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.8943661971830986,
+            "score": 0.8948598130841121,
             "name": "光頡",
             "reference_close": 91.5,
             "price_date": "2026-12-18",
@@ -13897,7 +13891,7 @@
             "market": "TWSE",
             "industry": "油電燃氣業",
             "weight": 0.1,
-            "score": 0.8849765258215962,
+            "score": 0.8855140186915889,
             "name": "台塑化",
             "reference_close": 72.3,
             "price_date": "2026-12-18",
@@ -13942,7 +13936,7 @@
             "market": "TPEX",
             "industry": "其他",
             "weight": 0.1,
-            "score": 0.8685446009389671,
+            "score": 0.8691588785046729,
             "name": "大甲",
             "reference_close": 127.0,
             "price_date": "2026-12-18",
@@ -13989,7 +13983,7 @@
             "market": "TPEX",
             "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.8661971830985915,
+            "score": 0.8668224299065421,
             "name": "信昌電",
             "reference_close": 151.5,
             "price_date": "2026-12-18",
@@ -14034,7 +14028,7 @@
             "market": "TPEX",
             "industry": "半導體業",
             "weight": 0.1,
-            "score": 0.8615023474178404,
+            "score": 0.8621495327102804,
             "name": "晶宏",
             "reference_close": 60.1,
             "price_date": "2026-12-18",
@@ -14080,7 +14074,7 @@
             "market": "TPEX",
             "industry": "光電業",
             "weight": 0.1,
-            "score": 0.8591549295774648,
+            "score": 0.8598130841121496,
             "name": "由田",
             "reference_close": 137.0,
             "price_date": "2026-12-18",
@@ -14129,7 +14123,7 @@
             "market": "TPEX",
             "industry": "資訊服務業",
             "weight": 0.1,
-            "score": 0.8591549295774648,
+            "score": 0.8598130841121496,
             "name": "晉泰",
             "reference_close": 46.5,
             "price_date": "2026-12-18",
@@ -14173,7 +14167,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 498
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 497
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       },
@@ -14195,8 +14189,8 @@
         "positions": [],
         "cash_weight": null,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 498,
-          "REQUIRED_FEATURE_MISSING": 214
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 497,
+          "REQUIRED_FEATURE_MISSING": 215
         },
         "status": "INPUT_COVERAGE_INCOMPLETE_NOT_A_PERFORMANCE_CANDIDATE"
       },
@@ -14214,7 +14208,7 @@
           "sector_cap": 0.25,
           "parameter_id": "ddf5981eb5c5a8b7694b"
         },
-        "eligible_issuer_count": 214,
+        "eligible_issuer_count": 215,
         "inputs_ready": true,
         "positions": [
           {
@@ -14222,7 +14216,7 @@
             "market": "TPEX",
             "industry": "生技醫療業",
             "weight": 0.1,
-            "score": 0.9671361502347418,
+            "score": 0.9649532710280374,
             "name": "長聖",
             "reference_close": 145.5,
             "price_date": "2026-12-18",
@@ -14267,7 +14261,7 @@
             "market": "TWSE",
             "industry": "其他",
             "weight": 0.1,
-            "score": 0.960093896713615,
+            "score": 0.9602803738317758,
             "name": "廣豐",
             "reference_close": 14.5,
             "price_date": "2026-12-18",
@@ -14313,7 +14307,7 @@
             "market": "TPEX",
             "industry": "半導體業",
             "weight": 0.1,
-            "score": 0.9248826291079812,
+            "score": 0.9228971962616823,
             "name": "晶宏",
             "reference_close": 60.1,
             "price_date": "2026-12-18",
@@ -14359,7 +14353,7 @@
             "market": "TPEX",
             "industry": "半導體業",
             "weight": 0.1,
-            "score": 0.9178403755868545,
+            "score": 0.9158878504672897,
             "name": "欣銓",
             "reference_close": 147.5,
             "price_date": "2026-12-18",
@@ -14404,7 +14398,7 @@
             "market": "TPEX",
             "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.9107981220657277,
+            "score": 0.9112149532710281,
             "name": "亞泰金屬",
             "reference_close": 268.5,
             "price_date": "2026-12-18",
@@ -14449,7 +14443,7 @@
             "market": "TWSE",
             "industry": "其他電子業",
             "weight": 0.1,
-            "score": 0.8990610328638498,
+            "score": 0.897196261682243,
             "name": "亞翔",
             "reference_close": 575.0,
             "price_date": "2026-12-18",
@@ -14494,7 +14488,7 @@
             "market": "TWSE",
             "industry": "電機機械",
             "weight": 0.1,
-            "score": 0.8826291079812206,
+            "score": 0.8808411214953271,
             "name": "中砂",
             "reference_close": 620.0,
             "price_date": "2026-12-18",
@@ -14540,7 +14534,7 @@
             "market": "TPEX",
             "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.8732394366197183,
+            "score": 0.8714953271028038,
             "name": "光頡",
             "reference_close": 91.5,
             "price_date": "2026-12-18",
@@ -14585,7 +14579,7 @@
             "market": "TWSE",
             "industry": "電機機械",
             "weight": 0.1,
-            "score": 0.8474178403755869,
+            "score": 0.8457943925233645,
             "name": "華城",
             "reference_close": 617.0,
             "price_date": "2026-12-18",
@@ -14630,7 +14624,7 @@
             "market": "TWSE",
             "industry": "其他",
             "weight": 0.1,
-            "score": 0.8474178403755868,
+            "score": 0.8457943925233645,
             "name": "中鼎",
             "reference_close": 56.9,
             "price_date": "2026-12-18",
@@ -14675,7 +14669,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 498
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 497
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       },
@@ -14692,7 +14686,7 @@
           "sector_cap": 0.25,
           "parameter_id": "2764cce4402ae2e48d2a"
         },
-        "eligible_issuer_count": 214,
+        "eligible_issuer_count": 215,
         "inputs_ready": true,
         "positions": [
           {
@@ -14746,7 +14740,7 @@
             "market": "TPEX",
             "industry": "電子零組件業",
             "weight": 0.1,
-            "score": 0.9953051643192489,
+            "score": 0.9953271028037384,
             "name": "台燿",
             "reference_close": 576.0,
             "price_date": "2026-12-18",
@@ -14793,7 +14787,7 @@
             "market": "TWSE",
             "industry": "電腦及週邊設備業",
             "weight": 0.1,
-            "score": 0.9906103286384976,
+            "score": 0.9906542056074766,
             "name": "廣達",
             "reference_close": 281.0,
             "price_date": "2026-12-18",
@@ -14841,7 +14835,7 @@
             "market": "TWSE",
             "industry": "其他電子業",
             "weight": 0.1,
-            "score": 0.9859154929577465,
+            "score": 0.985981308411215,
             "name": "昇貿",
             "reference_close": 104.0,
             "price_date": "2026-12-18",
@@ -14887,7 +14881,7 @@
             "market": "TPEX",
             "industry": "半導體業",
             "weight": 0.1,
-            "score": 0.9812206572769953,
+            "score": 0.9813084112149533,
             "name": "千附",
             "reference_close": 58.8,
             "price_date": "2026-12-18",
@@ -14933,7 +14927,7 @@
             "market": "TWSE",
             "industry": "其他電子業",
             "weight": 0.1,
-            "score": 0.9765258215962441,
+            "score": 0.9766355140186916,
             "name": "亞翔",
             "reference_close": 575.0,
             "price_date": "2026-12-18",
@@ -14978,7 +14972,7 @@
             "market": "TWSE",
             "industry": "化學工業",
             "weight": 0.1,
-            "score": 0.971830985915493,
+            "score": 0.9719626168224299,
             "name": "康普",
             "reference_close": 64.0,
             "price_date": "2026-12-18",
@@ -15025,7 +15019,7 @@
             "market": "TWSE",
             "industry": "油電燃氣業",
             "weight": 0.1,
-            "score": 0.9624413145539906,
+            "score": 0.9626168224299065,
             "name": "台塑化",
             "reference_close": 72.3,
             "price_date": "2026-12-18",
@@ -15070,7 +15064,7 @@
             "market": "TPEX",
             "industry": "半導體業",
             "weight": 0.1,
-            "score": 0.9436619718309859,
+            "score": 0.9439252336448598,
             "name": "翔名",
             "reference_close": 151.0,
             "price_date": "2026-12-18",
@@ -15115,7 +15109,7 @@
             "market": "TWSE",
             "industry": "生技醫療業",
             "weight": 0.1,
-            "score": 0.9389671361502347,
+            "score": 0.9392523364485982,
             "name": "美時",
             "reference_close": 176.5,
             "price_date": "2026-12-18",
@@ -15160,7 +15154,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 498
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 497
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       }
