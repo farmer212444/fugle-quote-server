@@ -48,6 +48,7 @@ def research_stages(phase='full'):
         ('expected_return_readiness', ['expected_return_readiness.py']),
         ('recent_drawdown_shadow', ['recent_drawdown_guard.py']),
         ('marketwide_drawdown_coverage', ['marketwide_drawdown_coverage.py']),
+        ('sector_breadth_watch', ['sector_breadth_watch.py']),
         ('buy_decision_shadow', ['v8b8_buy_decision_shadow.py']),
         ('expected_return_blocker_triage', ['expected_return_blocker_triage.py']),
         ('shadow_comparison', ['institutional_shadow.py']),
