@@ -1,8 +1,8 @@
 {
   "model": "V8.10.8",
-  "vintage": "2026-12-21T15:39:29.759327+08:00",
+  "vintage": "2026-12-21T23:40:43.542895+08:00",
   "price_date": "2026-12-21",
-  "eligible_research_count": 731,
+  "eligible_research_count": 732,
   "tracked_issuer_count": 2014,
   "formal_Aplus_source_count": 0,
   "requested_top_n": 50,
@@ -48802,6 +48802,113 @@
       "formal_Aplus": false
     },
     {
+      "code": "4557",
+      "name": "永新-KY",
+      "market": "TWSE",
+      "research_upside_pct": 0.11945866232332403,
+      "research_source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
+      "lane": "VALUED_BELOW25",
+      "source_status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ],
+      "route_jobs": [
+        {
+          "gate": "original_eight_quarter_statements",
+          "route": "FINANCIAL_ORIGINALS",
+          "next_check": "Fetch eight dated issuer originals, verify units, revisions and notes",
+          "verified": false
+        },
+        {
+          "gate": "cash_and_working_capital",
+          "route": "FINANCIAL_CASH",
+          "next_check": "Reconcile operating cash flow, receivables, inventory, payables and capex",
+          "verified": false
+        },
+        {
+          "gate": "nonoperating_components",
+          "route": "FINANCIAL_NOTES",
+          "next_check": "Reconcile recurring versus volatile nonoperating income components",
+          "verified": false
+        },
+        {
+          "gate": "fully_diluted_shares",
+          "route": "CAPITAL_LEGAL",
+          "next_check": "Verify current common shares, outstanding CB, resets and conversion terms",
+          "verified": false
+        },
+        {
+          "gate": "matched_peers_and_cycle",
+          "route": "VALUATION_REVIEW",
+          "next_check": "Verify business-matched peer sample and full-cycle PE assumptions",
+          "verified": false
+        },
+        {
+          "gate": "management_promises",
+          "route": "HUMAN_REVIEW",
+          "next_check": "Verify management guidance and subsequent delivery from dated source",
+          "verified": false
+        },
+        {
+          "gate": "auditor_scope",
+          "route": "HUMAN_REVIEW",
+          "next_check": "Assess qualified reviews, emphasis paragraphs and materiality",
+          "verified": false
+        },
+        {
+          "gate": "tradability",
+          "route": "MARKET_HISTORY",
+          "next_check": "Collect 20+ dated sessions, spreads and position exit-capacity stress",
+          "verified": false
+        },
+        {
+          "gate": "forecast_bridge",
+          "route": "OPERATING_BRIDGE",
+          "next_check": "Verify issuer capacity, utilization, ASP, orders, costs and EPS bridge",
+          "verified": false
+        },
+        {
+          "gate": "insider_claims",
+          "route": "DISCLOSURE_REVIEW",
+          "next_check": "Match signed insider trade disclosures to issuer, person and date",
+          "verified": false
+        },
+        {
+          "gate": "dividend_window",
+          "route": "CORPORATE_ACTIONS",
+          "next_check": "Verify ex-date, payment, distribution amount and relevant window",
+          "verified": false
+        },
+        {
+          "gate": "point_in_time",
+          "route": "HISTORICAL_PIT",
+          "next_check": "Verify original public timestamps, revisions and then-known issuer universe",
+          "verified": false
+        },
+        {
+          "gate": "out_of_sample_validation",
+          "route": "HISTORICAL_BACKTEST",
+          "next_check": "Require frozen historical model vintages, actions, fees and prices",
+          "verified": false
+        }
+      ],
+      "next_route": "FINANCIAL_ORIGINALS",
+      "evidence_state": "PENDING_NOT_CERTIFIED",
+      "formal_Aplus": false
+    },
+    {
       "code": "4545",
       "name": "銘鈺",
       "market": "TWSE",
@@ -61107,10 +61214,10 @@
       "formal_Aplus": false
     },
     {
-      "code": "6469",
-      "name": "大樹",
-      "market": "TPEX",
-      "research_upside_pct": -20.07762836840252,
+      "code": "5388",
+      "name": "中磊",
+      "market": "TWSE",
+      "research_upside_pct": -20.108633732820223,
       "research_source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
       "lane": "VALUED_BELOW25",
       "source_status": "CERTIFICATION_PENDING",
@@ -61214,10 +61321,10 @@
       "formal_Aplus": false
     },
     {
-      "code": "5388",
-      "name": "中磊",
-      "market": "TWSE",
-      "research_upside_pct": -20.108633732820223,
+      "code": "6469",
+      "name": "大樹",
+      "market": "TPEX",
+      "research_upside_pct": -20.16331041622782,
       "research_source_tier": "OFFICIAL_CURRENT_BATCH_WITH_UNVERIFIED_HISTORICAL_DETAIL",
       "lane": "VALUED_BELOW25",
       "source_status": "CERTIFICATION_PENDING",
@@ -115298,20 +115405,6 @@
       "formal_Aplus": false
     },
     {
-      "code": "4557",
-      "name": "永新-KY",
-      "market": "TWSE",
-      "research_upside_pct": null,
-      "research_source_tier": null,
-      "lane": "INPUT_REPAIR",
-      "source_status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": [],
-      "route_jobs": [],
-      "next_route": "REPAIR_VALUATION_INPUTS",
-      "evidence_state": "PENDING_NOT_CERTIFIED",
-      "formal_Aplus": false
-    },
-    {
       "code": "4558",
       "name": "寶緯",
       "market": "TPEX",
@@ -145436,39 +145529,39 @@
     }
   ],
   "gate_pending_counts": {
-    "original_eight_quarter_statements": 731,
-    "cash_and_working_capital": 731,
-    "nonoperating_components": 731,
-    "fully_diluted_shares": 731,
-    "matched_peers_and_cycle": 731,
-    "management_promises": 731,
-    "auditor_scope": 731,
-    "tradability": 731,
-    "forecast_bridge": 731,
-    "insider_claims": 731,
-    "dividend_window": 731,
-    "point_in_time": 731,
-    "out_of_sample_validation": 731
+    "original_eight_quarter_statements": 732,
+    "cash_and_working_capital": 732,
+    "nonoperating_components": 732,
+    "fully_diluted_shares": 732,
+    "matched_peers_and_cycle": 732,
+    "management_promises": 732,
+    "auditor_scope": 732,
+    "tradability": 732,
+    "forecast_bridge": 732,
+    "insider_claims": 732,
+    "dividend_window": 732,
+    "point_in_time": 732,
+    "out_of_sample_validation": 732
   },
   "route_pending_counts": {
-    "CAPITAL_LEGAL": 731,
-    "CORPORATE_ACTIONS": 731,
-    "DISCLOSURE_REVIEW": 731,
-    "FINANCIAL_CASH": 731,
-    "FINANCIAL_NOTES": 731,
-    "FINANCIAL_ORIGINALS": 731,
-    "HISTORICAL_BACKTEST": 731,
-    "HISTORICAL_PIT": 731,
-    "HUMAN_REVIEW": 1462,
-    "MARKET_HISTORY": 731,
-    "OPERATING_BRIDGE": 731,
-    "VALUATION_REVIEW": 731
+    "CAPITAL_LEGAL": 732,
+    "CORPORATE_ACTIONS": 732,
+    "DISCLOSURE_REVIEW": 732,
+    "FINANCIAL_CASH": 732,
+    "FINANCIAL_NOTES": 732,
+    "FINANCIAL_ORIGINALS": 732,
+    "HISTORICAL_BACKTEST": 732,
+    "HISTORICAL_PIT": 732,
+    "HUMAN_REVIEW": 1464,
+    "MARKET_HISTORY": 732,
+    "OPERATING_BRIDGE": 732,
+    "VALUATION_REVIEW": 732
   },
   "lane_counts": {
     "HIGH_UPSIDE_GE30": 211,
     "DISCOVERY_25_TO30": 36,
-    "VALUED_BELOW25": 484,
-    "INPUT_REPAIR": 1283
+    "VALUED_BELOW25": 485,
+    "INPUT_REPAIR": 1282
   },
   "source_errors": [],
   "certification_from_dispatch": 0,

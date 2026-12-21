@@ -1,7 +1,7 @@
 # Evidence dispatch – V8.10.8
 
-研究估計：2026-12-21T15:39:29.759327+08:00；參考價格日：2026-12-21。
-可估值：731；逐家列管：2014；正式新增A+：0。
+研究估計：2026-12-21T23:40:43.542895+08:00；參考價格日：2026-12-21。
+可估值：732；逐家列管：2014；正式新增A+：0。
 此檔只列示證據蒐集與人工覆核工作，不構成品質通過或投資報酬回測。
 
 ## 前50名應驗證候選
@@ -63,18 +63,18 @@
 
 |門檻|待驗股票數|蒐集／覆核路線|
 |---|---:|---|
-|original_eight_quarter_statements|731|FINANCIAL_ORIGINALS|
-|cash_and_working_capital|731|FINANCIAL_CASH|
-|nonoperating_components|731|FINANCIAL_NOTES|
-|fully_diluted_shares|731|CAPITAL_LEGAL|
-|matched_peers_and_cycle|731|VALUATION_REVIEW|
-|management_promises|731|HUMAN_REVIEW|
-|auditor_scope|731|HUMAN_REVIEW|
-|tradability|731|MARKET_HISTORY|
-|forecast_bridge|731|OPERATING_BRIDGE|
-|insider_claims|731|DISCLOSURE_REVIEW|
-|dividend_window|731|CORPORATE_ACTIONS|
-|point_in_time|731|HISTORICAL_PIT|
-|out_of_sample_validation|731|HISTORICAL_BACKTEST|
+|original_eight_quarter_statements|732|FINANCIAL_ORIGINALS|
+|cash_and_working_capital|732|FINANCIAL_CASH|
+|nonoperating_components|732|FINANCIAL_NOTES|
+|fully_diluted_shares|732|CAPITAL_LEGAL|
+|matched_peers_and_cycle|732|VALUATION_REVIEW|
+|management_promises|732|HUMAN_REVIEW|
+|auditor_scope|732|HUMAN_REVIEW|
+|tradability|732|MARKET_HISTORY|
+|forecast_bridge|732|OPERATING_BRIDGE|
+|insider_claims|732|DISCLOSURE_REVIEW|
+|dividend_window|732|CORPORATE_ACTIONS|
+|point_in_time|732|HISTORICAL_PIT|
+|out_of_sample_validation|732|HISTORICAL_BACKTEST|
 
 注意：管理層承諾、查核意見重要性、特殊產業營運假設等需要有可稽核來源的覆核；本排程不會自動標PASS。

@@ -1,8 +1,8 @@
 {
   "schema": "RETURN_MODEL_SEARCH_STATUS_V1",
-  "observed_at": "2026-12-21T07:40:28.156717+00:00",
+  "observed_at": "2026-12-21T15:41:38.285828+00:00",
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-21T15:39:29.759327+08:00",
+  "estimate_vintage": "2026-12-21T23:40:43.542895+08:00",
   "asof_price_date": "2026-12-21",
   "experiment_id": "search-1bd7a00c1991103076642296",
   "registered_at": "2026-11-10T01:49:47.010246+00:00",
@@ -2939,12 +2939,12 @@
     }
   ],
   "family_count": 5,
-  "source_universe_count": 731,
+  "source_universe_count": 732,
   "feature_coverage": {
-    "forward_upside_pct": 731,
-    "revenue_acceleration_pp": 731,
-    "gross_margin_delta_pp": 731,
-    "ocf_to_sales": 731,
+    "forward_upside_pct": 732,
+    "revenue_acceleration_pp": 732,
+    "gross_margin_delta_pp": 732,
+    "ocf_to_sales": 732,
     "momentum_63_21_pct": 0
   },
   "adv20_coverage": 399,
@@ -2954,7 +2954,7 @@
       "adv20_coverage": 269
     },
     "TWSE": {
-      "source_universe_count": 456,
+      "source_universe_count": 457,
       "adv20_coverage": 130
     }
   },
@@ -11982,6 +11982,17 @@
     },
     {
       "market": "TWSE",
+      "code": "4557",
+      "missing_evidence": [
+        "OFFICIAL_20_SESSION_TURNOVER_HISTORY",
+        "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
+      ],
+      "recommendation_blocked": false,
+      "evidence_not_inferred": true,
+      "formal_Aplus_created": 0
+    },
+    {
+      "market": "TWSE",
       "code": "4560",
       "missing_evidence": [
         "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW"
@@ -13840,17 +13851,17 @@
     }
   ],
   "input_repair_counts": {
-    "OFFICIAL_20_SESSION_TURNOVER_HISTORY": 332,
-    "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW": 731
+    "OFFICIAL_20_SESSION_TURNOVER_HISTORY": 333,
+    "OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW": 732
   },
   "input_repair_queue_is_not_certified_source_data": true,
   "all_registered_search_trials": 8880,
   "current_research_screens": {
     "schema": "CURRENT_REGISTERED_RESEARCH_SCREENS_V1",
     "model": "V8.10.8",
-    "estimate_vintage": "2026-12-21T15:39:29.759327+08:00",
+    "estimate_vintage": "2026-12-21T23:40:43.542895+08:00",
     "asof_price_date": "2026-12-21",
-    "features_checked_at": "2026-12-21T07:40:26.482759+00:00",
+    "features_checked_at": "2026-12-21T15:41:36.639317+00:00",
     "experiment_id": "search-1bd7a00c1991103076642296",
     "screens": [
       {
@@ -13875,7 +13886,7 @@
         "positions": [],
         "cash_weight": null,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 518,
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 519,
           "REQUIRED_FEATURE_MISSING": 213
         },
         "status": "INPUT_COVERAGE_INCOMPLETE_NOT_A_PERFORMANCE_CANDIDATE"
@@ -14336,7 +14347,8 @@
               "TAX_RATE_20PCT_SENSITIVITY_NOT_VERIFIED",
               "NEGATIVE_OCF_CYCLE_AND_COLLECTION_REVIEW",
               "MONTHLY_OR_YTD_REVENUE_GROWTH_NONPOSITIVE",
-              "BASE_PROFIT_MAJORITY_FROM_NONOPERATING_ASSUMPTION_COMPONENT_REVIEW_REQUIRED"
+              "BASE_PROFIT_MAJORITY_FROM_NONOPERATING_ASSUMPTION_COMPONENT_REVIEW_REQUIRED",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -14361,7 +14373,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 518
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 519
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       },
@@ -14383,7 +14395,7 @@
         "positions": [],
         "cash_weight": null,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 518,
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 519,
           "REQUIRED_FEATURE_MISSING": 213
         },
         "status": "INPUT_COVERAGE_INCOMPLETE_NOT_A_PERFORMANCE_CANDIDATE"
@@ -14610,7 +14622,8 @@
               "momentum_63_21_pct": null
             },
             "warning_flags": [
-              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES"
+              "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -14701,7 +14714,8 @@
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED"
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -14863,7 +14877,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 518
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 519
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       },
@@ -14907,7 +14921,8 @@
             },
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
-              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED"
+              "POST_SNAPSHOT_CB_TERMS_UNVERIFIED",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -15233,7 +15248,9 @@
             "warning_flags": [
               "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
               "MARGIN_NORMALIZATION_NEEDS_ISSUER_DRIVER_REVIEW",
-              "YTD_GROSS_MARGIN_DECLINED"
+              "YTD_GROSS_MARGIN_DECLINED",
+              "INSIDER_SELL_RESEARCH_REVIEW_REQUIRED",
+              "INSIDER_SELL_AND_OPERATING_WEAKNESS_SHADOW_REVIEW"
             ],
             "pending_gates": [
               "original_eight_quarter_statements",
@@ -15348,7 +15365,7 @@
         ],
         "cash_weight": 0,
         "exclusions": {
-          "ADV20_MISSING_OR_BELOW_THRESHOLD": 518
+          "ADV20_MISSING_OR_BELOW_THRESHOLD": 519
         },
         "status": "RESEARCH_PORTFOLIO_FROZEN_NOT_A_BUY_SIGNAL"
       }

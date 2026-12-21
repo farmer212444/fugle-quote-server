@@ -1,7 +1,7 @@
 {
   "model": "V8.10.8",
   "asof_price_date": "2026-12-21",
-  "source_estimate_vintage": "2026-12-21T15:39:29.759327+08:00",
+  "source_estimate_vintage": "2026-12-21T23:40:43.542895+08:00",
   "universe_priced": 2003,
   "normalized_financial_issuers": 1986,
   "model_issuer_rows": 2014,
@@ -10743,6 +10743,32 @@
       "exclusion_reasons": []
     },
     {
+      "code": "4557",
+      "market": "TWSE",
+      "name": "永新-KY",
+      "lane": "OTHER_VALUED_EVIDENCE_REVIEW",
+      "research_upside_pct": 0.11945866232332403,
+      "certification": "NOT_CERTIFIED",
+      "required_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ],
+      "review_state": "PENDING_SOURCE_VERIFICATION",
+      "source_status": "CERTIFICATION_PENDING",
+      "exclusion_reasons": []
+    },
+    {
       "code": "4545",
       "market": "TWSE",
       "name": "銘鈺",
@@ -13733,11 +13759,11 @@
       "exclusion_reasons": []
     },
     {
-      "code": "6469",
-      "market": "TPEX",
-      "name": "大樹",
+      "code": "5388",
+      "market": "TWSE",
+      "name": "中磊",
       "lane": "OTHER_VALUED_EVIDENCE_REVIEW",
-      "research_upside_pct": -20.07762836840252,
+      "research_upside_pct": -20.108633732820223,
       "certification": "NOT_CERTIFIED",
       "required_gates": [
         "original_eight_quarter_statements",
@@ -13759,11 +13785,11 @@
       "exclusion_reasons": []
     },
     {
-      "code": "5388",
-      "market": "TWSE",
-      "name": "中磊",
+      "code": "6469",
+      "market": "TPEX",
+      "name": "大樹",
       "lane": "OTHER_VALUED_EVIDENCE_REVIEW",
-      "research_upside_pct": -20.108633732820223,
+      "research_upside_pct": -20.16331041622782,
       "certification": "NOT_CERTIFIED",
       "required_gates": [
         "original_eight_quarter_statements",
@@ -36791,34 +36817,6 @@
       ]
     },
     {
-      "code": "4557",
-      "market": "TWSE",
-      "name": "永新-KY",
-      "lane": "UNVALUED_INPUT_REPAIR",
-      "research_upside_pct": null,
-      "certification": "NOT_CERTIFIED",
-      "required_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ],
-      "review_state": "PENDING_SOURCE_VERIFICATION",
-      "source_status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "exclusion_reasons": [
-        "TURNOVER_FILTER_BELOW_1M_TWD"
-      ]
-    },
-    {
       "code": "4558",
       "market": "TPEX",
       "name": "寶緯",
@@ -55313,8 +55311,8 @@
   ],
   "counts": {
     "HIGH_UPSIDE_EVIDENCE_REVIEW": 211,
-    "OTHER_VALUED_EVIDENCE_REVIEW": 520,
-    "UNVALUED_INPUT_REPAIR": 1283
+    "OTHER_VALUED_EVIDENCE_REVIEW": 521,
+    "UNVALUED_INPUT_REPAIR": 1282
   },
   "blocking_rules": [
     "Never mark PASS without issuer-specific source, publication time, financial period and document hash.",

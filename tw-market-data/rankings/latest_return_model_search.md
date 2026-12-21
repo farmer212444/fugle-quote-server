@@ -19,13 +19,13 @@
 缺件公司即使沒有入選任何策略，仍保留在機器可讀的 input_repair_queue；不自動填補、補零、降低證據門檻或授予A+。
 |缺件類型|公司數|
 |---|---:|
-|OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW|731|
-|OFFICIAL_20_SESSION_TURNOVER_HISTORY|332|
+|OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW|732|
+|OFFICIAL_20_SESSION_TURNOVER_HISTORY|333|
 
 |市場|研究母體|有效20日成交額|
 |---|---:|---:|
 |TPEX|275|269|
-|TWSE|456|130|
+|TWSE|457|130|
 
 |持有交易日|參數數|當期可生成候選|已驗證報酬期數|滾動測試期數|
 |---:|---:|---:|---:|---:|
