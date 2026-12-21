@@ -54,6 +54,9 @@ on:
       - 'scripts/historical_pit_readiness.py'
       - 'scripts/history_archive.py'
       - 'scripts/run_research_pipeline.py'
+      - 'scripts/sector_breadth_watch.py'
+      - 'tests/test_sector_breadth_watch.py'
+      - 'tw-market-data/config/sector_breadth_watch_v1.json'
       - 'scripts/prospective_drawdown_challenge.py'
       - 'tests/test_prospective_drawdown_challenge.py'
       - 'scripts/return_model_search.py'
@@ -164,6 +167,9 @@ on:
       - 'scripts/historical_pit_readiness.py'
       - 'scripts/history_archive.py'
       - 'scripts/run_research_pipeline.py'
+      - 'scripts/sector_breadth_watch.py'
+      - 'tests/test_sector_breadth_watch.py'
+      - 'tw-market-data/config/sector_breadth_watch_v1.json'
       - 'scripts/prospective_drawdown_challenge.py'
       - 'tests/test_prospective_drawdown_challenge.py'
       - 'scripts/return_model_search.py'
@@ -308,6 +314,7 @@ jobs:
           python -m unittest -v tests.test_9802_cash_review
           python -m unittest -v tests.test_superforecast_ledger
           python -m unittest -v tests.test_expected_returns tests.test_expected_return_readiness
+          python -m unittest discover -s tests -p test_sector_breadth_watch.py -v
           python -m unittest -v tests.test_prospective_drawdown_challenge
           python -m unittest -v tests.test_v8b8_buy_decision_shadow
           python -m unittest -v tests.test_current_research_screens tests.test_tpex_research_liquidity tests.test_return_model_search
