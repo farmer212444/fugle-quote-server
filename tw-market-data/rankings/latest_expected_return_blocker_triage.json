@@ -1,20 +1,20 @@
 {
   "schema": "EXPECTED_RETURN_BLOCKER_TRIAGE_V1",
   "model": "V8.10.8",
-  "asof_price_date": "2026-12-18",
+  "asof_price_date": "2026-12-21",
   "source_sha256": {
-    "research": "dbd9cc8e381f033635ea74d86adb0919abf090ba060ea064842a5471ccdcd328",
-    "returns": "021e7f87ea11326f8a8c79f6338b976635dbc53578f70295e0b16a75ce6d2cb6",
-    "history": "e4c86b12ffe1ff897152a5d991faf3b61e59c7d12d82ee2f5d0c9af4c246d2f0",
-    "full_results_gzip": "8005fb1573fb0455c15d1ae6147c5a4e10f3910f6980d789236a290ea2d30da1"
+    "research": "1c5a3df712b91e210096bc341610c34a3bc2854dd422d9831b0ac13728e78273",
+    "returns": "9d624909deda4a861c3a160ede0d2e1b7c0a9c1c0e6ee97f3008eef3fb3eabff",
+    "history": "9a05758a6e1c25dcadb34872c68df5a1a6f5677051220eb3371613359268c426",
+    "full_results_gzip": "5d07c1ad43b9d1ed6d395b736407b75157f9ec189880ab6408ba6bd0bdb34012"
   },
   "issuer_count": 2014,
   "issuer_status_counts": {
-    "NO_COMPARABLE_FORECAST": 1302,
-    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 684,
-    "EXPECTED_RETURN_SCENARIOS_INVALID": 28
+    "NO_COMPARABLE_FORECAST": 1283,
+    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 702,
+    "EXPECTED_RETURN_SCENARIOS_INVALID": 29
   },
-  "invalid_scenario_count": 28,
+  "invalid_scenario_count": 29,
   "invalid_scenario_issuers": [
     {
       "market": "TPEX",
@@ -24,20 +24,6 @@
         "bear": null,
         "base": 8.981757189266412,
         "bull": 41.66007886352035
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TPEX",
-      "code": "2743",
-      "name": "山富",
-      "target_prices": {
-        "bear": null,
-        "base": 20.26073668871079,
-        "bull": 105.52674767638027
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -178,6 +164,20 @@
         "bear": null,
         "base": 11.202210713354052,
         "bull": 52.35284940952264
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TWSE",
+      "code": "1539",
+      "name": "巨庭",
+      "target_prices": {
+        "bear": null,
+        "base": 0.6372077583135836,
+        "bull": 7.737046238889049
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -340,6 +340,20 @@
     },
     {
       "market": "TWSE",
+      "code": "4133",
+      "name": "亞諾法",
+      "target_prices": {
+        "bear": null,
+        "base": 1.1990085436549842,
+        "bull": 7.748447145475414
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TWSE",
       "code": "5388",
       "name": "中磊",
       "target_prices": {
@@ -409,7 +423,7 @@
       "status": "REVIEW_ONLY_NO_ESTIMATE"
     }
   ],
-  "existing_historical_original_receipts": 1918,
+  "existing_historical_original_receipts": 1936,
   "admitted_historical_pit_batches": 0,
   "unadmitted_financial_mirrors": [
     {

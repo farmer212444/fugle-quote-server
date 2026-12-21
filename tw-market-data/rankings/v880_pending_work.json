@@ -1,6 +1,6 @@
 {
   "model": "V8.10.8",
-  "asof": "2026-12-21T01:56:15.293808+08:00",
+  "asof": "2026-12-21T15:22:43.634904+08:00",
   "rows": [
     {
       "code": "1240",
@@ -11,7 +11,7 @@
     {
       "code": "1259",
       "name": "安心",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -63,8 +63,22 @@
     {
       "code": "1295",
       "name": "生合",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "1336",
@@ -325,8 +339,22 @@
     {
       "code": "1788",
       "name": "杏昌",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "1796",
@@ -383,7 +411,7 @@
     {
       "code": "2035",
       "name": "唐榮公司",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -409,22 +437,8 @@
     {
       "code": "2063",
       "name": "世鎧精密",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "2064",
@@ -441,8 +455,22 @@
     {
       "code": "2066",
       "name": "世德",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2067",
@@ -499,8 +527,22 @@
     {
       "code": "2230",
       "name": "泰茂",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2235",
@@ -511,7 +553,7 @@
     {
       "code": "2249",
       "name": "湧盛",
-      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -569,7 +611,7 @@
     {
       "code": "2718",
       "name": "全心投控",
-      "status": "MONTHLY_FINANCIAL_REVENUE_BASIS_RECONCILIATION_PENDING",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -581,24 +623,6 @@
     {
       "code": "2724",
       "name": "藝舍-KY",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
-      "pending_gates": []
-    },
-    {
-      "code": "2726",
-      "name": "雅茗-KY",
-      "status": "PRICE_FILTER_BELOW_8_TWD",
-      "pending_gates": []
-    },
-    {
-      "code": "2729",
-      "name": "瓦城",
-      "status": "CURRENT_FINANCIAL_STATEMENT_MISSING",
-      "pending_gates": []
-    },
-    {
-      "code": "2732",
-      "name": "六角",
       "status": "CERTIFICATION_PENDING",
       "pending_gates": [
         "original_eight_quarter_statements",
@@ -615,6 +639,24 @@
         "point_in_time",
         "out_of_sample_validation"
       ]
+    },
+    {
+      "code": "2726",
+      "name": "雅茗-KY",
+      "status": "PRICE_FILTER_BELOW_8_TWD",
+      "pending_gates": []
+    },
+    {
+      "code": "2729",
+      "name": "瓦城",
+      "status": "CURRENT_FINANCIAL_STATEMENT_MISSING",
+      "pending_gates": []
+    },
+    {
+      "code": "2732",
+      "name": "六角",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "2734",
@@ -637,22 +679,8 @@
     {
       "code": "2743",
       "name": "山富",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "2745",
@@ -715,8 +743,22 @@
     {
       "code": "2756",
       "name": "聯發國際",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2916",
@@ -763,19 +805,19 @@
     {
       "code": "2948",
       "name": "寶陞",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
       "code": "2949",
       "name": "欣新網",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
       "code": "3064",
       "name": "泰偉",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -807,22 +849,8 @@
     {
       "code": "3071",
       "name": "協禧",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3073",
@@ -871,22 +899,8 @@
     {
       "code": "3086",
       "name": "華義*",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3088",
@@ -931,7 +945,7 @@
     {
       "code": "3095",
       "name": "及成",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -995,8 +1009,22 @@
     {
       "code": "3128",
       "name": "昇銳",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3131",
@@ -1239,8 +1267,22 @@
     {
       "code": "3206",
       "name": "志豐",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3207",
@@ -1457,22 +1499,8 @@
     {
       "code": "3232",
       "name": "昱捷",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3234",
@@ -1523,7 +1551,7 @@
     {
       "code": "3259",
       "name": "鑫創",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -1601,42 +1629,14 @@
     {
       "code": "3276",
       "name": "宇環",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3284",
       "name": "太普高",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3285",
@@ -1681,8 +1681,22 @@
     {
       "code": "3288",
       "name": "點晶",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3289",
@@ -1819,22 +1833,8 @@
     {
       "code": "3313",
       "name": "斐成",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3317",
@@ -1859,8 +1859,22 @@
     {
       "code": "3322",
       "name": "建舜電",
-      "status": "PRICE_FILTER_BELOW_8_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3323",
@@ -1937,8 +1951,22 @@
     {
       "code": "3349",
       "name": "寶德",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3354",
@@ -2147,8 +2175,22 @@
     {
       "code": "3434",
       "name": "哲固",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3438",
@@ -2415,8 +2457,22 @@
     {
       "code": "3511",
       "name": "矽瑪",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3512",
@@ -2895,22 +2951,8 @@
     {
       "code": "3611",
       "name": "鼎翰",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3615",
@@ -2987,7 +3029,7 @@
     {
       "code": "3629",
       "name": "地心引力",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -3071,22 +3113,8 @@
     {
       "code": "3666",
       "name": "光耀",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3672",
@@ -3137,8 +3165,22 @@
     {
       "code": "3684",
       "name": "榮昌",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3685",
@@ -3301,8 +3343,22 @@
     {
       "code": "4102",
       "name": "永日",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "4105",
@@ -3359,7 +3415,7 @@
     {
       "code": "4113",
       "name": "聯上",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -3443,22 +3499,8 @@
     {
       "code": "4127",
       "name": "天良",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "4128",
@@ -3615,8 +3657,22 @@
     {
       "code": "4171",
       "name": "瑞基",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "4173",
@@ -3691,7 +3747,7 @@
     {
       "code": "4205",
       "name": "中華食",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -3743,7 +3799,7 @@
     {
       "code": "4305",
       "name": "世坤",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -3773,22 +3829,8 @@
     {
       "code": "4416",
       "name": "三圓",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "4417",
@@ -4179,8 +4221,22 @@
     {
       "code": "4580",
       "name": "捷流閥業",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "4584",
@@ -4217,18 +4273,6 @@
     {
       "code": "4706",
       "name": "大恭",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
-    },
-    {
-      "code": "4707",
-      "name": "磐亞",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
-      "pending_gates": []
-    },
-    {
-      "code": "4711",
-      "name": "永純",
       "status": "CERTIFICATION_PENDING",
       "pending_gates": [
         "original_eight_quarter_statements",
@@ -4245,6 +4289,18 @@
         "point_in_time",
         "out_of_sample_validation"
       ]
+    },
+    {
+      "code": "4707",
+      "name": "磐亞",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "pending_gates": []
+    },
+    {
+      "code": "4711",
+      "name": "永純",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "4714",
@@ -4341,8 +4397,22 @@
     {
       "code": "4735",
       "name": "豪展",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "4741",
@@ -4413,8 +4483,22 @@
     {
       "code": "4747",
       "name": "強生*",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "4749",
@@ -4439,8 +4523,22 @@
     {
       "code": "4754",
       "name": "國碳科",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "4760",
@@ -4535,7 +4633,7 @@
     {
       "code": "4907",
       "name": "富宇",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -4765,22 +4863,8 @@
     {
       "code": "4972",
       "name": "湯石照明",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "4973",
@@ -4865,8 +4949,22 @@
     {
       "code": "4995",
       "name": "晶達",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "5009",
@@ -4943,14 +5041,42 @@
     {
       "code": "5016",
       "name": "松和",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "5201",
       "name": "凱衛",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "5202",
@@ -5065,7 +5191,7 @@
     {
       "code": "5223",
       "name": "安力-KY",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -5109,22 +5235,8 @@
     {
       "code": "5251",
       "name": "天鉞電",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "5263",
@@ -5135,7 +5247,7 @@
     {
       "code": "5272",
       "name": "笙科",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
       "pending_gates": []
     },
     {
@@ -5291,22 +5403,8 @@
     {
       "code": "5312",
       "name": "寶島科",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "5314",
@@ -5343,8 +5441,22 @@
     {
       "code": "5324",
       "name": "士開",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "5328",
@@ -5381,7 +5493,7 @@
     {
       "code": "5345",
       "name": "馥鴻",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -6057,14 +6169,28 @@
     {
       "code": "5601",
       "name": "台聯櫃",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
       "code": "5603",
       "name": "陸海",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "5604",
@@ -6199,7 +6325,7 @@
     {
       "code": "6028",
       "name": "公勝保經",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
       "pending_gates": []
     },
     {
@@ -6341,8 +6467,22 @@
     {
       "code": "6124",
       "name": "業強",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6125",
@@ -6599,8 +6739,22 @@
     {
       "code": "6151",
       "name": "晉倫",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6154",
@@ -6911,8 +7065,22 @@
     {
       "code": "6198",
       "name": "瑞築",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6199",
@@ -7017,7 +7185,7 @@
     {
       "code": "6210",
       "name": "慶生",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -7061,8 +7229,22 @@
     {
       "code": "6220",
       "name": "岳豐",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6221",
@@ -7231,8 +7413,22 @@
     {
       "code": "6240",
       "name": "松崗",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6241",
@@ -7703,7 +7899,7 @@
     {
       "code": "6461",
       "name": "益得",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
       "pending_gates": []
     },
     {
@@ -7881,22 +8077,8 @@
     {
       "code": "6494",
       "name": "九齊",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "6496",
@@ -7947,8 +8129,22 @@
     {
       "code": "6506",
       "name": "雙邦",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6508",
@@ -7999,7 +8195,7 @@
     {
       "code": "6512",
       "name": "啟發電",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -8267,22 +8463,8 @@
     {
       "code": "6574",
       "name": "霈方",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "6576",
@@ -8353,22 +8535,8 @@
     {
       "code": "6588",
       "name": "東典光電",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "pending_gates": []
     },
     {
       "code": "6590",
@@ -8639,22 +8807,8 @@
     {
       "code": "6654",
       "name": "天正國際",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "6661",
@@ -8757,22 +8911,8 @@
     {
       "code": "6684",
       "name": "安格",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "6690",
@@ -8909,13 +9049,27 @@
     {
       "code": "6720",
       "name": "久昌",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6721",
       "name": "信實",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -8981,7 +9135,7 @@
     {
       "code": "6730",
       "name": "常廣",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -9217,8 +9371,22 @@
     {
       "code": "6804",
       "name": "明係",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6811",
@@ -9283,7 +9451,7 @@
     {
       "code": "6825",
       "name": "和暢科技",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
       "pending_gates": []
     },
     {
@@ -9295,8 +9463,22 @@
     {
       "code": "6840",
       "name": "東研信超",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6841",
@@ -9321,13 +9503,27 @@
     {
       "code": "6843",
       "name": "進典",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6844",
       "name": "諾貝兒",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "MONTHLY_FINANCIAL_REVENUE_BASIS_RECONCILIATION_PENDING",
       "pending_gates": []
     },
     {
@@ -9339,13 +9535,13 @@
     {
       "code": "6855",
       "name": "數泓科",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
       "code": "6856",
       "name": "鑫傳",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -9395,8 +9591,22 @@
     {
       "code": "6875",
       "name": "國邑*",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6877",
@@ -9467,7 +9677,7 @@
     {
       "code": "6895",
       "name": "宏碩系統",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -9479,22 +9689,8 @@
     {
       "code": "6899",
       "name": "創為精密",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "6903",
@@ -9505,7 +9701,7 @@
     {
       "code": "6904",
       "name": "伯鑫",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -9597,7 +9793,7 @@
     {
       "code": "6929",
       "name": "佑全",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -9635,7 +9831,7 @@
     {
       "code": "6961",
       "name": "旅天下",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -9673,8 +9869,22 @@
     {
       "code": "6982",
       "name": "大井泵浦",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6983",
@@ -9685,7 +9895,7 @@
     {
       "code": "6986",
       "name": "和迅",
-      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -9697,7 +9907,7 @@
     {
       "code": "6997",
       "name": "博弘",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -9847,7 +10057,7 @@
     {
       "code": "7713",
       "name": "威力德生醫",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -10003,8 +10213,22 @@
     {
       "code": "7747",
       "name": "昕奇雲端",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "7751",
@@ -10079,7 +10303,7 @@
     {
       "code": "7782",
       "name": "光速火箭",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -10105,7 +10329,7 @@
     {
       "code": "7794",
       "name": "宏碁智新",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
       "pending_gates": []
     },
     {
@@ -10137,7 +10361,7 @@
     {
       "code": "7806",
       "name": "精華生醫",
-      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -10253,8 +10477,22 @@
     {
       "code": "8032",
       "name": "光菱",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "8034",
@@ -10585,22 +10823,8 @@
     {
       "code": "8085",
       "name": "福華",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "8086",
@@ -10727,8 +10951,22 @@
     {
       "code": "8107",
       "name": "大億金茂",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "8109",
@@ -10963,8 +11201,22 @@
     {
       "code": "8284",
       "name": "三竹",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "8289",
@@ -11113,8 +11365,22 @@
     {
       "code": "8403",
       "name": "盛弘",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "8409",
@@ -11171,7 +11437,7 @@
     {
       "code": "8421",
       "name": "旭源",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "CURRENT_OFFICIAL_AND_HISTORY_BASIS_MISMATCH",
       "pending_gates": []
     },
     {
@@ -11183,6 +11449,12 @@
     {
       "code": "8424",
       "name": "惠普",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
+    },
+    {
+      "code": "8426",
+      "name": "紅木-KY",
       "status": "CERTIFICATION_PENDING",
       "pending_gates": [
         "original_eight_quarter_statements",
@@ -11199,12 +11471,6 @@
         "point_in_time",
         "out_of_sample_validation"
       ]
-    },
-    {
-      "code": "8426",
-      "name": "紅木-KY",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
     },
     {
       "code": "8431",
@@ -11255,8 +11521,22 @@
     {
       "code": "8435",
       "name": "鉅邁",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "8436",
@@ -11281,42 +11561,14 @@
     {
       "code": "8437",
       "name": "大地-KY",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "8440",
       "name": "綠電",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "8444",
@@ -11371,22 +11623,8 @@
     {
       "code": "8489",
       "name": "三貝德",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "8905",
@@ -11423,7 +11661,7 @@
     {
       "code": "8917",
       "name": "欣泰",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
       "pending_gates": []
     },
     {
@@ -11435,7 +11673,7 @@
     {
       "code": "8923",
       "name": "時報",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -11447,22 +11685,8 @@
     {
       "code": "8927",
       "name": "北基",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "8928",
@@ -11861,8 +12085,22 @@
     {
       "code": "1203",
       "name": "味王",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "1210",
@@ -11999,8 +12237,22 @@
     {
       "code": "1225",
       "name": "福懋油",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "1227",
@@ -12431,22 +12683,8 @@
     {
       "code": "1338",
       "name": "廣華-KY",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "1339",
@@ -12587,7 +12825,7 @@
     {
       "code": "1418",
       "name": "東華",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -12691,7 +12929,7 @@
     {
       "code": "1438",
       "name": "三地開發",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -12799,6 +13037,12 @@
     {
       "code": "1451",
       "name": "年興",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
+    },
+    {
+      "code": "1452",
+      "name": "宏益",
       "status": "CERTIFICATION_PENDING",
       "pending_gates": [
         "original_eight_quarter_statements",
@@ -12815,12 +13059,6 @@
         "point_in_time",
         "out_of_sample_validation"
       ]
-    },
-    {
-      "code": "1452",
-      "name": "宏益",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
     },
     {
       "code": "1453",
@@ -12867,42 +13105,14 @@
     {
       "code": "1463",
       "name": "強盛新",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "1464",
       "name": "得力",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "1465",
@@ -12957,22 +13167,8 @@
     {
       "code": "1472",
       "name": "三洋實業",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "1473",
@@ -13133,7 +13329,7 @@
     {
       "code": "1516",
       "name": "川飛",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -13381,19 +13577,33 @@
     {
       "code": "1538",
       "name": "正峰",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "PRICE_FILTER_BELOW_8_TWD",
       "pending_gates": []
     },
     {
       "code": "1539",
       "name": "巨庭",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "1540",
       "name": "喬福",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -14113,8 +14323,22 @@
     {
       "code": "1726",
       "name": "永記",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "1727",
@@ -14139,22 +14363,8 @@
     {
       "code": "1730",
       "name": "花仙子",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "1731",
@@ -14311,22 +14521,8 @@
     {
       "code": "1762",
       "name": "中化生",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "1773",
@@ -14357,8 +14553,22 @@
     {
       "code": "1783",
       "name": "和康生",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "1786",
@@ -14869,7 +15079,7 @@
     {
       "code": "2028",
       "name": "威致",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
       "pending_gates": []
     },
     {
@@ -14967,22 +15177,8 @@
     {
       "code": "2038",
       "name": "海光",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "2049",
@@ -15147,8 +15343,22 @@
     {
       "code": "2104",
       "name": "國際中橡",
-      "status": "PRICE_FILTER_BELOW_8_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2105",
@@ -15233,6 +15443,18 @@
     {
       "code": "2109",
       "name": "華豐",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
+    },
+    {
+      "code": "2114",
+      "name": "鑫永銓",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "pending_gates": []
+    },
+    {
+      "code": "2115",
+      "name": "六暉-KY",
       "status": "CERTIFICATION_PENDING",
       "pending_gates": [
         "original_eight_quarter_statements",
@@ -15249,18 +15471,6 @@
         "point_in_time",
         "out_of_sample_validation"
       ]
-    },
-    {
-      "code": "2114",
-      "name": "鑫永銓",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
-      "pending_gates": []
-    },
-    {
-      "code": "2115",
-      "name": "六暉-KY",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
     },
     {
       "code": "2201",
@@ -15357,8 +15567,22 @@
     {
       "code": "2227",
       "name": "裕日車",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2228",
@@ -15501,8 +15725,22 @@
     {
       "code": "2248",
       "name": "華勝-KY",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2250",
@@ -15707,7 +15945,7 @@
     {
       "code": "2314",
       "name": "台揚",
-      "status": "PRICE_FILTER_BELOW_8_TWD",
+      "status": "REFERENCE_PRICE_MISSING",
       "pending_gates": []
     },
     {
@@ -17091,42 +17329,14 @@
     {
       "code": "2431",
       "name": "聯昌",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "2432",
       "name": "倚天酷碁-創",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "2433",
@@ -17303,8 +17513,22 @@
     {
       "code": "2450",
       "name": "神腦",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2451",
@@ -17675,8 +17899,22 @@
     {
       "code": "2477",
       "name": "美隆電",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2478",
@@ -18053,42 +18291,14 @@
     {
       "code": "2506",
       "name": "太設",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "2509",
       "name": "全坤建",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "2511",
@@ -18897,8 +19107,22 @@
     {
       "code": "2705",
       "name": "六福",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2706",
@@ -19001,8 +19225,22 @@
     {
       "code": "2739",
       "name": "寒舍",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "2748",
@@ -19229,7 +19467,7 @@
     {
       "code": "2901",
       "name": "欣欣",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -20053,22 +20291,8 @@
     {
       "code": "3043",
       "name": "科風",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3044",
@@ -20233,22 +20457,8 @@
     {
       "code": "3052",
       "name": "夆典",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3054",
@@ -20543,8 +20753,22 @@
     {
       "code": "3168",
       "name": "眾福科",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3189",
@@ -20649,22 +20873,8 @@
     {
       "code": "3266",
       "name": "昇陽",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3296",
@@ -20741,22 +20951,8 @@
     {
       "code": "3321",
       "name": "同泰",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "3338",
@@ -20907,8 +21103,22 @@
     {
       "code": "3419",
       "name": "譁裕",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3432",
@@ -20959,8 +21169,22 @@
     {
       "code": "3447",
       "name": "展達",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3450",
@@ -21097,8 +21321,22 @@
     {
       "code": "3530",
       "name": "晶相光",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "3532",
@@ -21829,8 +22067,22 @@
     {
       "code": "4108",
       "name": "懷特",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "4119",
@@ -21855,8 +22107,22 @@
     {
       "code": "4133",
       "name": "亞諾法",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "4137",
@@ -22023,22 +22289,8 @@
     {
       "code": "4439",
       "name": "冠星-KY",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "4440",
@@ -22229,22 +22481,8 @@
     {
       "code": "4557",
       "name": "永新-KY",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "4560",
@@ -22369,22 +22607,8 @@
     {
       "code": "4572",
       "name": "駐龍",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "4576",
@@ -22415,7 +22639,7 @@
     {
       "code": "4582",
       "name": "聚恆-創",
-      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -22461,7 +22685,7 @@
     {
       "code": "4588",
       "name": "玖鼎電力",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
       "pending_gates": []
     },
     {
@@ -23139,8 +23363,22 @@
     {
       "code": "5215",
       "name": "科嘉-KY",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "5222",
@@ -23629,8 +23867,22 @@
     {
       "code": "5538",
       "name": "東明-KY",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "5546",
@@ -23733,7 +23985,7 @@
     {
       "code": "5906",
       "name": "台南-KY",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -24421,7 +24673,7 @@
     {
       "code": "6216",
       "name": "居易",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
       "pending_gates": []
     },
     {
@@ -24673,7 +24925,7 @@
     {
       "code": "6281",
       "name": "全國電",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
       "pending_gates": []
     },
     {
@@ -24699,22 +24951,8 @@
     {
       "code": "6283",
       "name": "淳安",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "6285",
@@ -25341,8 +25579,22 @@
     {
       "code": "6582",
       "name": "申豐",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6585",
@@ -25513,7 +25765,7 @@
     {
       "code": "6641",
       "name": "基士德-KY",
-      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -25743,22 +25995,8 @@
     {
       "code": "6698",
       "name": "旭暉應材",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "6706",
@@ -26011,18 +26249,6 @@
     {
       "code": "6792",
       "name": "詠業",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
-    },
-    {
-      "code": "6794",
-      "name": "向榮生技",
-      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
-      "pending_gates": []
-    },
-    {
-      "code": "6796",
-      "name": "晉弘",
       "status": "CERTIFICATION_PENDING",
       "pending_gates": [
         "original_eight_quarter_statements",
@@ -26039,6 +26265,18 @@
         "point_in_time",
         "out_of_sample_validation"
       ]
+    },
+    {
+      "code": "6794",
+      "name": "向榮生技",
+      "status": "TAX_PARENT_EARNINGS_COMPONENTS_MISSING",
+      "pending_gates": []
+    },
+    {
+      "code": "6796",
+      "name": "晉弘",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "6799",
@@ -26149,8 +26387,22 @@
     {
       "code": "6835",
       "name": "圓裕",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "6838",
@@ -26345,7 +26597,7 @@
     {
       "code": "6908",
       "name": "宏碁遊戲-創",
-      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
       "pending_gates": []
     },
     {
@@ -26423,7 +26675,7 @@
     {
       "code": "6921",
       "name": "嘉雨思-創",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "REFERENCE_PRICE_OR_VOLUME_INVALID",
       "pending_gates": []
     },
     {
@@ -26487,7 +26739,7 @@
     {
       "code": "6934",
       "name": "心誠鎂",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
       "pending_gates": []
     },
     {
@@ -26565,22 +26817,8 @@
     {
       "code": "6951",
       "name": "青新-創",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "6952",
@@ -26877,7 +27115,7 @@
     {
       "code": "7760",
       "name": "享溫馨",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "status": "MISSING_NORMALIZED_EIGHT_QUARTERS",
       "pending_gates": []
     },
     {
@@ -27243,22 +27481,8 @@
     {
       "code": "8072",
       "name": "陞泰",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "8081",
@@ -27461,22 +27685,8 @@
     {
       "code": "8201",
       "name": "無敵",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "8210",
@@ -27725,22 +27935,8 @@
     {
       "code": "8442",
       "name": "威宏-KY",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "8443",
@@ -27837,22 +28033,8 @@
     {
       "code": "8467",
       "name": "波力-KY",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "8473",
@@ -28299,8 +28481,22 @@
     {
       "code": "9918",
       "name": "欣天然",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "9919",
@@ -28443,22 +28639,8 @@
     {
       "code": "9931",
       "name": "欣高",
-      "status": "CERTIFICATION_PENDING",
-      "pending_gates": [
-        "original_eight_quarter_statements",
-        "cash_and_working_capital",
-        "nonoperating_components",
-        "fully_diluted_shares",
-        "matched_peers_and_cycle",
-        "management_promises",
-        "auditor_scope",
-        "tradability",
-        "forecast_bridge",
-        "insider_claims",
-        "dividend_window",
-        "point_in_time",
-        "out_of_sample_validation"
-      ]
+      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
+      "pending_gates": []
     },
     {
       "code": "9933",
@@ -28523,8 +28705,22 @@
     {
       "code": "9937",
       "name": "全國",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "9938",
@@ -28635,8 +28831,22 @@
     {
       "code": "9944",
       "name": "新麗",
-      "status": "TURNOVER_FILTER_BELOW_1M_TWD",
-      "pending_gates": []
+      "status": "CERTIFICATION_PENDING",
+      "pending_gates": [
+        "original_eight_quarter_statements",
+        "cash_and_working_capital",
+        "nonoperating_components",
+        "fully_diluted_shares",
+        "matched_peers_and_cycle",
+        "management_promises",
+        "auditor_scope",
+        "tradability",
+        "forecast_bridge",
+        "insider_claims",
+        "dividend_window",
+        "point_in_time",
+        "out_of_sample_validation"
+      ]
     },
     {
       "code": "9945",
