@@ -1,20 +1,20 @@
 {
   "schema": "EXPECTED_RETURN_BLOCKER_TRIAGE_V1",
   "model": "V8.10.8",
-  "asof_price_date": "2026-12-21",
+  "asof_price_date": "2026-12-22",
   "source_sha256": {
-    "research": "b86c3138b9e2a72d21b11aa180d7992520c36c3e4481ac546eab775f9db98c21",
-    "returns": "d65881f7457b151d2694b86cff409d621bd1514c1ec2f3b3a13e35e8ba4ca0b0",
-    "history": "8428e290c1e1b86843551046881276a88ff0b393950ce0b6801a4baf0112d993",
-    "full_results_gzip": "c3dfb931b32928fb804d1fa194b6a26f102b0abefbeb845c0b4740b14d26d22f"
+    "research": "39238cac88108e66e2626a96643c46745e5d8d9571ea9229b1bb0a557c33a0d1",
+    "returns": "e9294f4884e420aba2fd1230e4370abaf09db463a74d5bffe6eb40c51a39e562",
+    "history": "b19884a2ffb6ffdf865a3c514161155d5f70cc8943809b994155480b82736ab1",
+    "full_results_gzip": "32fa8025bf79b47dc2635a3008ffef512c153e9f18c403aedf0cb340c0ad592a"
   },
-  "issuer_count": 2014,
+  "issuer_count": 2015,
   "issuer_status_counts": {
-    "NO_COMPARABLE_FORECAST": 1282,
-    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 703,
-    "EXPECTED_RETURN_SCENARIOS_INVALID": 29
+    "NO_COMPARABLE_FORECAST": 1312,
+    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 680,
+    "EXPECTED_RETURN_SCENARIOS_INVALID": 23
   },
-  "invalid_scenario_count": 29,
+  "invalid_scenario_count": 23,
   "invalid_scenario_issuers": [
     {
       "market": "TPEX",
@@ -38,20 +38,6 @@
         "bear": null,
         "base": 0.5667749265276897,
         "bull": 3.2362369110653786
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TPEX",
-      "code": "5356",
-      "name": "協益",
-      "target_prices": {
-        "bear": null,
-        "base": 2.233252399327992,
-        "bull": 36.213270651901865
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -116,68 +102,12 @@
     },
     {
       "market": "TPEX",
-      "code": "6859",
-      "name": "伯特光",
-      "target_prices": {
-        "bear": null,
-        "base": 6.124428927752208,
-        "bull": 55.81772573296828
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TPEX",
       "code": "8111",
       "name": "立碁",
       "target_prices": {
         "bear": null,
         "base": 1.0010437356374196,
         "bull": 7.121127894882677
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TWSE",
-      "code": "1109",
-      "name": "信大",
-      "target_prices": {
-        "bear": null,
-        "base": 3.1970216425826625,
-        "bull": 17.43265409664388
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TWSE",
-      "code": "1339",
-      "name": "昭輝",
-      "target_prices": {
-        "bear": null,
-        "base": 11.202210713354052,
-        "bull": 52.35284940952264
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TWSE",
-      "code": "1539",
-      "name": "巨庭",
-      "target_prices": {
-        "bear": null,
-        "base": 0.6372077583135836,
-        "bull": 7.737046238889049
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -340,20 +270,6 @@
     },
     {
       "market": "TWSE",
-      "code": "4133",
-      "name": "亞諾法",
-      "target_prices": {
-        "bear": null,
-        "base": 1.1990085436549842,
-        "bull": 7.748447145475414
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TWSE",
       "code": "5388",
       "name": "中磊",
       "target_prices": {
@@ -423,7 +339,7 @@
       "status": "REVIEW_ONLY_NO_ESTIMATE"
     }
   ],
-  "existing_historical_original_receipts": 1957,
+  "existing_historical_original_receipts": 1985,
   "admitted_historical_pit_batches": 0,
   "unadmitted_financial_mirrors": [
     {
