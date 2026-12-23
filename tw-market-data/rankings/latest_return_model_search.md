@@ -20,12 +20,12 @@
 |缺件類型|公司數|
 |---|---:|
 |OFFICIAL_64_SESSION_MOMENTUM_AND_ACTION_REVIEW|707|
-|OFFICIAL_20_SESSION_TURNOVER_HISTORY|306|
+|OFFICIAL_20_SESSION_TURNOVER_HISTORY|303|
 
 |市場|研究母體|有效20日成交額|
 |---|---:|---:|
-|TPEX|266|260|
-|TWSE|441|141|
+|TPEX|266|262|
+|TWSE|441|142|
 
 |持有交易日|參數數|當期可生成候選|已驗證報酬期數|滾動測試期數|
 |---:|---:|---:|---:|---:|
