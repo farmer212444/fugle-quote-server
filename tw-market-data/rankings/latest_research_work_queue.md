@@ -1,6 +1,6 @@
 # A+ 原始證據修復佇列
 
-模型：V8.10.8；估計：2026-12-24T03:43:31.547714+08:00。
+模型：V8.10.8；估計：2026-12-24T14:05:58.027979+08:00。
 僅涵蓋當次認證診斷名單。優先關注股，再按已完成門檻排序；潛在漲幅僅作同順位排序。
 同公司原始財報集中蒐集，各項仍須獨立查核；策略證據集中蒐集後仍須核對個股與子群適用性。
 
@@ -147,10 +147,10 @@
 |3030 德律|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |4116 明基醫|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2374 佳能|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
+|8249 菱光|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |6799 來頡|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |4931 新盛力|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |6805 富世達|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
-|8249 菱光|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |1618 合機|A_PLUS_PRICE_ONLY|0/13|0|13|fully_diluted_shares：已取得股數摘要；補可轉債、員工認股及稀釋分母原件|
 |2329 華泰|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
 |8438 昶昕|A_PLUS_PRICE_ONLY|0/13|0|13|tradability：已有成交額；補價差、滑價及清倉能力驗證|
