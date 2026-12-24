@@ -2,10 +2,10 @@
   "schema": "V893_OFFICIAL_TPEX_DAILY",
   "issuer": "3332",
   "market": "TPEX",
-  "price_reference_asof": "2026-12-23",
+  "price_reference_asof": "2026-12-24",
   "source_type": "OFFICIAL_TPEX_DAILY_MARKET",
   "original_raw_responses_preserved_in_actions_artifact_not_repository": false,
-  "durable_original_sessions": 461,
+  "durable_original_sessions": 462,
   "original_source_not_cryptographically_signed": true,
   "issuer_PIT_history_verified": false,
   "share_adjusted_history": false,
@@ -17068,9 +17068,61 @@
         "fillability_verified": false,
         "session_times_are_scheduled_not_broker_fills": true
       }
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "source_url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?response=json&date=115%2F12%2F24",
+      "original_response_sha256": "cd4d62f480554b58a3cb467e360f84a396d25b6caf69ee7e8ea7625cfa78cc39",
+      "captured_at_utc": "2026-12-24T17:13:00.773107+00:00",
+      "original_archive": {
+        "schema": "HISTORICAL_EXCHANGE_ORIGINAL_V1",
+        "market": "TPEX",
+        "identity": "2026-12-24",
+        "source_url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?response=json&date=115%2F12%2F24",
+        "captured_at_utc": "2026-12-24T17:13:00.773107+00:00",
+        "archive_path": "prices/originals/history/TPEX/2026-12-24/cd4d62f480554b58a3cb467e360f84a396d25b6caf69ee7e8ea7625cfa78cc39.json.gz",
+        "original_response_sha256": "cd4d62f480554b58a3cb467e360f84a396d25b6caf69ee7e8ea7625cfa78cc39",
+        "parsed_rows_sha256": "242c44fda2d9e83820db45de95fa8513e7034c3dfc17f35fda3ec389af230804",
+        "bytes": 2019175,
+        "issuer_publication_pit_verified": false,
+        "contemporaneous_universe_verified": false,
+        "fillability_verified": false,
+        "receipt_path": "prices/originals/history/TPEX/2026-12-24/a45891251023969aa4b1a05e0d2d6747c5ab08d032a801135467563c02be28b8.json"
+      },
+      "raw_market_response_stored_in_artifact": false,
+      "row": {
+        "date": "2026-12-24",
+        "code": "3332",
+        "market": "TPEX",
+        "close": 64.6,
+        "turnover_ntd": 129456,
+        "volume_shares": 2020,
+        "high": 64.6,
+        "low": 63.6,
+        "open": 63.6,
+        "open_at": "2026-12-24T09:00:00+08:00",
+        "close_at": "2026-12-24T13:30:00+08:00",
+        "fillability_verified": false,
+        "session_times_are_scheduled_not_broker_fills": true
+      }
     }
   },
   "sessions": [
+    {
+      "date": "2026-12-24",
+      "code": "3332",
+      "market": "TPEX",
+      "close": 64.6,
+      "turnover_ntd": 129456,
+      "volume_shares": 2020,
+      "high": 64.6,
+      "low": 63.6,
+      "open": 63.6,
+      "open_at": "2026-12-24T09:00:00+08:00",
+      "close_at": "2026-12-24T13:30:00+08:00",
+      "fillability_verified": false,
+      "session_times_are_scheduled_not_broker_fills": true
+    },
     {
       "date": "2026-12-23",
       "code": "3332",
@@ -23990,26 +24042,26 @@
   "liquidity": {
     "5": {
       "sessions": 5,
-      "first": "2026-12-17",
-      "last": "2026-12-23",
-      "median_turnover_ntd": 732964,
-      "min_turnover_ntd": 461639,
+      "first": "2026-12-18",
+      "last": "2026-12-24",
+      "median_turnover_ntd": 720908,
+      "min_turnover_ntd": 129456,
       "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 34.11
+      "idealized_5m_exit_sessions_at_20pct": 34.68
     },
     "20": {
       "sessions": 20,
-      "first": "2026-11-26",
-      "last": "2026-12-23",
-      "median_turnover_ntd": 727378.5,
-      "min_turnover_ntd": 188929,
+      "first": "2026-11-27",
+      "last": "2026-12-24",
+      "median_turnover_ntd": 721350.5,
+      "min_turnover_ntd": 129456,
       "zero_turnover_sessions": 0,
-      "idealized_5m_exit_sessions_at_20pct": 34.37
+      "idealized_5m_exit_sessions_at_20pct": 34.66
     },
     "60": {
       "sessions": 60,
-      "first": "2026-09-24",
-      "last": "2026-12-23",
+      "first": "2026-09-29",
+      "last": "2026-12-24",
       "median_turnover_ntd": 845461.0,
       "min_turnover_ntd": 0,
       "zero_turnover_sessions": 3,
