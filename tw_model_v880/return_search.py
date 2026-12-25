@@ -14,7 +14,7 @@ from .portfolio import finite
 from .execution import COST_FIELDS
 
 FOLDER='experiments/return_model_search_v1'
-FEATURES=('forward_upside_pct','revenue_acceleration_pp','gross_margin_delta_pp','ocf_to_sales','momentum_63_21_pct')
+FEATURES=('forward_upside_pct','revenue_acceleration_pp','gross_margin_delta_pp','ocf_to_sales','momentum_63_21_pct','reported_earnings_yield_pct')
 
 
 def require(ok,reason):
