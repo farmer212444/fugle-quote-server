@@ -344,7 +344,7 @@ def lean_current_screens(full,features,registered,asof):
             lean_facts=f['lean_facts'],features=f['features'],adv20_ntd=f['adv20_ntd'],
             formal_Aplus=False,expected_net_return=None,calibrated_win_probability=None))
     screen=dict(family=p['family'],parameter=p,eligible_issuer_count=selected['eligible_issuer_count'],
-        inputs_ready=selected['parameter_inputs_ready'],positions=positions,cash_weight=selected['cash_weight'],
+        inputs_ready=selected['parameter_inputs_ready'],positions=positions,cash_weight=selected['cash_weight'] if selected['parameter_inputs_ready'] else None,
         exclusions=selected['exclusions'],status=selected['status'])
     return dict(schema='CURRENT_REGISTERED_RESEARCH_SCREENS_V1',model=full['model'],
         estimate_vintage=full['estimate_vintage'],asof_price_date=full['asof_price_date'],
@@ -414,7 +414,8 @@ def render_lean(r):
     for row in screen['positions']:
         f=row['lean_facts']
         lines.append(f"|{row['code']} {row['name'] or ''}|{f['eps_ttm_indicative']:.2f}|{f['pe_ttm_indicative']:.2f}|{f['revenue_ytd_yoy_pct']:.2f}|{f['operating_profit_ytd_yoy_pct']:.2f}|{f['ocf_to_net_income']:.2f}|{f['adv20_ntd']/10000:.0f}|")
-    lines += ['',f"現金權重 {screen['cash_weight']:.0%}。",'',
+    cash=screen['cash_weight']
+    lines += ['',f"現金權重 {cash:.0%}。" if cash is not None else '必要資料或公司數不足，未生成完整組合。','',
         '沿用既有官方來源資料、成本及前瞻封存驗證架構。EPS由累計基本EPS推計，未獨立還原股本變動或稀釋；20筆行情不是已認證完整交易日曆。',
         '歷史PIT、下市股票、公司行動及實際成交仍未補齊。未證明勝率或超額報酬；不降低正式A+門檻，不自動交易。完整排除原因及來源雜湊見JSON。','']
     return '\n'.join(lines)
