@@ -21,11 +21,14 @@ transaction cost controls and A+ certification remain intact.
 - Rank by realized earnings yield, equivalent to ascending trailing PE.
   Select at most 15 companies, equal target weight 1/15, at most three per
   industry; unallocated weight remains cash. The strategy is a fixed
-  252-trading-session **prospective hypothesis**, not a tuned optimum.
+  252-trading-session **prospective hypothesis**, not a tuned optimum. Evaluate the first verified
+  completed prospective cohort directly, without needless parameter-fitting
+  periods. The original formal inference sample floor remains separate.
 - Financial firms need separate valuation; this model also underweights
   expensive growth stocks and will miss some early turnarounds. Dividend yield,
   debt, margin, customer concentration, and sector-cycle normalization remain
-  important individual checks. The old 13 A+ gates are not replaced by this screen.
+  important individual checks. Existing execution tests assume NT$10 million
+  research capital, not a personalized NT$50 million allocation. The old 13 A+ gates are not replaced by this screen.
 
 ## Run
 
