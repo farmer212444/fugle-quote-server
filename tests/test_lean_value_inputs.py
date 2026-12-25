@@ -1,11 +1,10 @@
-import copy
 import json
 import unittest
 from pathlib import Path
 
 from scripts.lean_value_inputs import (facts,reasons,review_list,ttm,number,FEATURE,
     MAX_PE,MIN_CASH_CONVERSION,MIN_ADV20,STOCK_COUNT,SECTOR_CAP,HOLDING_SESSIONS)
-from tw_model_v880.return_search import parameters,select_portfolio
+from tw_model_v880.return_search import parameters,select_portfolio,walk_forward
 
 ROOT=Path(__file__).resolve().parents[1]
 ASOF='2026-12-25T13:56:21+08:00'
@@ -83,6 +82,21 @@ class LeanRules(unittest.TestCase):
         self.assertEqual(len(selected['positions']),15)
         self.assertTrue(all(sum(r['weight'] for r in selected['positions'] if r['industry']==s)<=SECTOR_CAP for s in 'ABCDEF'))
         self.assertEqual(selected['formal_Aplus_created'],0)
+
+    def test_fixed_strategy_tests_first_verified_period_without_fit(self):
+        policy=json.loads((ROOT/'tw-market-data/config/return_model_search_lean_v2.json').read_text())
+        p,=parameters(policy)
+        item=dict(net_return=-.1,stress_net_return=-.11,benchmark_net_return=.1,
+                  stress_benchmark_net_return=.09,model_max_drawdown=.2,benchmark_max_drawdown=.1)
+        record=dict(signal_at='2025-01-01T00:00:00+00:00',exit_at='2026-01-01T00:00:00+00:00',
+                    first_verified_at='2026-01-02T00:00:00+00:00',holding_sessions=252,
+                    outcomes={p['parameter_id']:item})
+        r=walk_forward([record],[p],policy,ASOF)
+        self.assertEqual(r['walk_forward_test_periods'],1)
+        self.assertEqual(r['walk_forward_tests'][0]['net_return'],-.1)
+        self.assertEqual(r['latest_training_pick']['status'],'FIXED_HYPOTHESIS_NO_TRAINING')
+        self.assertFalse(r['evidence_supports_0050_edge'])
+        self.assertEqual(r['formal_Aplus_created'],0)
 
     def test_reject_future_feature_and_allow_cash_for_sector_cap(self):
         p,=parameters(json.loads((ROOT/'tw-market-data/config/return_model_search_lean_v2.json').read_text()))
