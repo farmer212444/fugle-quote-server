@@ -24,7 +24,9 @@ from tw_model_v880.math import number
 from tw_model_v880.portfolio import finite
 from tw_model_v880.return_search import FEATURES,FOLDER,parameters,require,select_portfolio,walk_forward,load_cohort,frozen_search_cohorts,registered_trial_count
 from tw_model_v880.validation_io import source,taipei_signal_date
-CONFIG='config/return_model_search_v1.json'
+from scripts.lean_value_inputs import build as lean_inputs, FEATURE as LEAN_FEATURE
+CONFIG='config/return_model_search_lean_v2.json'
+LEGACY_CONFIG='config/return_model_search_v1.json'
 
 
 def read(path):return json.loads(Path(path).read_bytes())
@@ -34,6 +36,7 @@ def registration(root,policy,research,now):
     dependencies=['scripts/return_model_search.py','tw_model_v880/return_search.py','scripts/benchmark_validation.py',
                   'scripts/benchmark_sources.py','scripts/forward_benchmark_sources.py','scripts/institutional_review.py',
                   'scripts/history_archive.py','scripts/tw_history_backfill.py','scripts/v893_tpex_daily_backfill.py','scripts/execution_quote_archive.py']
+    if 'lean_value' in policy['families']:dependencies.append('scripts/lean_value_inputs.py')
     method_sources={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in dependencies}
     spec=dict(policy=policy,parameters=parameters(policy),search_method_sha256=canonical_hash(method_sources),
               search_method_source_hashes=method_sources,source_model_sha256=research['model_code_sha256'])
@@ -328,13 +331,44 @@ def evaluate(root,registered,cohort,receipt,horizon,cal,months,index,calendar_er
     return report
 
 
-def run(root,now=None):
+def lean_current_screens(full,features,registered,asof):
+    p,=registered['spec']['parameters']
+    selected=select_portfolio(features,p,asof)
+    by_key={(f['market'],f['code']):f for f in features}
+    positions=[]
+    for position in selected['positions'] if selected['parameter_inputs_ready'] else []:
+        f=by_key[(position['market'],position['code'])]
+        require(not f['lean_exclusions'],'LEAN_SCREEN_EXCLUDED_ISSUER')
+        positions.append(dict(position,name=f['name'],reference_close=f['lean_facts']['reference_close'],
+            price_date=full['asof_price_date'],financial_period=full['financial_last_quarter'],
+            lean_facts=f['lean_facts'],features=f['features'],adv20_ntd=f['adv20_ntd'],
+            formal_Aplus=False,expected_net_return=None,calibrated_win_probability=None))
+    screen=dict(family=p['family'],parameter=p,eligible_issuer_count=selected['eligible_issuer_count'],
+        inputs_ready=selected['parameter_inputs_ready'],positions=positions,cash_weight=selected['cash_weight'],
+        exclusions=selected['exclusions'],status=selected['status'])
+    return dict(schema='CURRENT_REGISTERED_RESEARCH_SCREENS_V1',model=full['model'],
+        estimate_vintage=full['estimate_vintage'],asof_price_date=full['asof_price_date'],
+        features_checked_at=asof,experiment_id=registered['experiment_id'],screens=[screen],
+        display_rule='FIXED_OBSERVED_EARNINGS_YIELD_WITH_CASH_AND_GROWTH_GATES',
+        selection_uses_realized_returns=False,performance_winner_selected=False,
+        current_screen_is_not_a_frozen_cohort=True,formal_Aplus_created=0,trade_orders_created=0)
+
+
+def run(root,now=None,*,legacy=False):
     root=Path(root).resolve();now=now or dt.datetime.now(dt.timezone.utc).isoformat();ensure_current(root,now)
     research=read(root/'rankings/latest_research.json');require(not full_result_reasons(root,research),'RETURN_SEARCH_MODEL_RESULTS_INVALID')
     require(timestamp(research['estimate_vintage'])<=timestamp(now),'RETURN_SEARCH_MODEL_FROM_FUTURE')
-    full=json.loads(gzip.decompress((root/'rankings/v880_full_results.json.gz').read_bytes()));policy=read(root/CONFIG);reg=registration(root,policy,research,now)
-    features,references,errors=feature_rows(root,full,dt.datetime.now(dt.timezone.utc).isoformat());prepared=dt.datetime.now(dt.timezone.utc).isoformat()
-    repair_queue=input_repair_queue(features)
+    full=json.loads(gzip.decompress((root/'rankings/v880_full_results.json.gz').read_bytes()));policy=read(root/(LEGACY_CONFIG if legacy else CONFIG));reg=registration(root,policy,research,now)
+    checked=dt.datetime.now(dt.timezone.utc).isoformat()
+    lean_meta=None
+    if legacy:
+        features,references,errors=feature_rows(root,full,checked)
+        repair_queue=input_repair_queue(features)
+    else:
+        features,references,lean_meta=lean_inputs(root,full,checked)
+        errors=[];repair_queue=[]
+        references['rankings/v880_full_results.json.gz']=research['full_results']['sha256']
+    prepared=dt.datetime.now(dt.timezone.utc).isoformat()
     repair_counts=dict(sorted(Counter(gap for item in repair_queue for gap in item['missing_evidence']).items()))
     cal,months,cal_errors=calendar(root,prepared);index=load_index(root,prepared);reports=[];cache={};queue={}
     for horizon in policy['grid']['holding_sessions']:
@@ -347,22 +381,47 @@ def run(root,now=None):
     result=dict(schema='RETURN_MODEL_SEARCH_STATUS_V1',observed_at=dt.datetime.now(dt.timezone.utc).isoformat(),model=research['model'],estimate_vintage=research['estimate_vintage'],
         asof_price_date=research['asof_price_date'],experiment_id=reg['experiment_id'],registered_at=reg['registered_at'],policy_sha256=canonical_hash(policy),
         parameter_count=len(reg['spec']['parameters']),parameters=reg['spec']['parameters'],family_count=len(policy['families']),source_universe_count=len(features),
-        feature_coverage={f:sum(finite(r['features'][f]) for r in features) for f in FEATURES},adv20_coverage=sum(finite(r['adv20_ntd'],positive=True) for r in features),
+        feature_coverage={f:sum(finite(r['features'].get(f)) for r in features) for f in (tuple(f for f in FEATURES if f!=LEAN_FEATURE) if legacy else (LEAN_FEATURE,))},adv20_coverage=sum(finite(r['adv20_ntd'],positive=True) for r in features),
         input_coverage_by_market={market:dict(source_universe_count=sum(r['market']==market for r in features),
             adv20_coverage=sum(r['market']==market and finite(r['adv20_ntd'],positive=True) for r in features))
             for market in sorted({r['market'] for r in features})},
         horizon_reports=reports,feature_source_errors=errors,calendar_errors=cal_errors,regime_source_errors=index['errors'],collection_queue=list(queue.values()),
         input_repair_queue=repair_queue,input_repair_counts=repair_counts,
         input_repair_queue_is_not_certified_source_data=True,all_registered_search_trials=registered_trial_count(root),
-        current_research_screens=current_research_screens(full,features,reg,prepared),
+        current_research_screens=(current_research_screens if legacy else lean_current_screens)(full,features,reg,prepared),
         selected_live_model=None,status='PARAMETER_HYPOTHESES_REGISTERED_AWAITING_VERIFIED_RETURNS' if not any(h['walk_forward_test_periods'] for h in reports) else 'RETURN_MODELS_EVALUATED_REVIEW_REQUIRED',
         formal_Aplus_created=0,trade_orders_created=0,automatic_deployment=False,
         limitations=['Starting weights are hypotheses, not optimal estimates or probabilities.','Current research universe is not certified historical PIT.',
                      'No retrospective August 1 list is created.','Matched nonoverlapping cohort results are not continuous buy-and-hold CAGR.','Engineering tests are not investment performance.'])
-    atomic_json(root/'rankings/latest_return_model_search.json',result);(root/'rankings/latest_return_model_search.md').write_text(render(result));return result
+    if not legacy:
+        result.update(lean_screen_meta=lean_meta,lean_screen_audit=features,feature_source_hashes=references)
+    stem='latest_legacy_return_model_search' if legacy else 'latest_return_model_search'
+    atomic_json(root/'rankings'/(stem+'.json'),result);(root/'rankings'/(stem+'.md')).write_text(render(result));return result
+
+
+def render_lean(r):
+    m=r['lean_screen_meta'];screen=r['current_research_screens']['screens'][0]
+    h=r['horizon_reports'][0]
+    lines=['# 固定價值與品質研究','',
+        f"價格日 {m['price_date']}；財報 {m['financial_period']}；有價格公司 {m['priced_issuers']}；初篩通過 {m['eligible_issuers']}。",
+        '**研究候選，並非正式A+、預期報酬或買進訊號。**','',
+        '近四季本益比不高於15倍、同期累計營收／營益／EPS皆不下降、營業現金流至少為淨利80%、近20筆日成交額中位數至少1,200萬；排除已知治理、非經常收益及資本結構風險。',
+        '金融股及未辨識產業另行研究。依已公布獲利殖利率排序，不使用推估目標價、分析師EPS或多因子任意權重。',
+        '15檔等權，單一產業最多3檔；剩餘現金不強行補滿。252交易日為固定前瞻測試期間。','',
+        f"固定策略 {r['parameter_count']} 組；已驗證報酬期數 {h['verified_return_periods']}；樣本外期間 {h['walk_forward_test_periods']}。",'',
+        '|股票|近四季EPS（推計）|PE|累計營收年增%|累計營益年增%|OCF／淨利|成交額中位數（萬元）|',
+        '|---|---:|---:|---:|---:|---:|---:|']
+    for row in screen['positions']:
+        f=row['lean_facts']
+        lines.append(f"|{row['code']} {row['name'] or ''}|{f['eps_ttm_indicative']:.2f}|{f['pe_ttm_indicative']:.2f}|{f['revenue_ytd_yoy_pct']:.2f}|{f['operating_profit_ytd_yoy_pct']:.2f}|{f['ocf_to_net_income']:.2f}|{f['adv20_ntd']/10000:.0f}|")
+    lines += ['',f"現金權重 {screen['cash_weight']:.0%}。",'',
+        '沿用既有官方來源資料、成本及前瞻封存驗證架構。EPS由累計基本EPS推計，未獨立還原股本變動或稀釋；20筆行情不是已認證完整交易日曆。',
+        '歷史PIT、下市股票、公司行動及實際成交仍未補齊。未證明勝率或超額報酬；不降低正式A+門檻，不自動交易。完整排除原因及來源雜湊見JSON。','']
+    return '\n'.join(lines)
 
 
 def render(r):
+    if r.get('lean_screen_meta') is not None:return render_lean(r)
     names=dict(valuation='估值',growth='成長',momentum='動能',quality='品質',balanced='綜合')
     labels=dict(forward_upside_pct='預估Base價差',revenue_acceleration_pp='營收加速',gross_margin_delta_pp='毛利率年變動',ocf_to_sales='營業現金流／同期間營收',momentum_63_21_pct='前63日至前21日含息動能')
     lines=['# 以投資報酬選模型：參數競賽','',f"模型 {r['model']}；價格日 {r['asof_price_date']}；候選參數 {r['parameter_count']} 組。",
@@ -414,7 +473,7 @@ def render(r):
 
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--data-root',default=str(ROOT/'tw-market-data'));args=parser.parse_args();r=run(args.data_root)
+    parser=argparse.ArgumentParser();parser.add_argument('--data-root',default=str(ROOT/'tw-market-data'));parser.add_argument('--legacy',action='store_true');args=parser.parse_args();r=run(args.data_root,legacy=args.legacy)
     print(json.dumps(dict(parameters=r['parameter_count'],adv20_coverage=r['adv20_coverage'],
         input_coverage_by_market=r['input_coverage_by_market'],
         research_screens={s['family']:dict(inputs_ready=s['inputs_ready'],selected=len(s['positions']),
