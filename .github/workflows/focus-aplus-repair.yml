@@ -43,10 +43,21 @@ jobs:
           assert y['originals_sha256_checked']>=2
           assert all(z['status']=='PENDING' and not z['review_completed']
                      for z in y['gate_review_starter'].values())
-          h=x['second_focus']['operating_hurdle']
-          assert h['required_2027_gm_pct_for_30pct']>h['base_gross_margin_pct']
           assert x['review_pack_not_written']
           assert not Path('tw-market-data/evidence/v880/review_packs/6206.json').exists()
-          print('SOURCE_REHASHED',y['originals_sha256_checked'],
-                '9802_2027_GM_HURDLE',h['required_2027_gm_pct_for_30pct'])
+          if x.get('status')=='PENDING_HISTORICAL_SCENARIO_ROLLOVER':
+              # The old Q3 scenario was superseded by the main official model.
+              # Verify the explicit safe pending state instead of asserting
+              # that an expired forecast is still available.
+              assert '9802_QUARTER_ALREADY_IN_MAIN_MODEL' in x['reasons']
+              assert x['first_review_candidate'] is None
+              assert x['second_focus'] is None
+              assert x['strategy_gate']=='PENDING_PIT_WALK_FORWARD_AND_TRANSACTION_COSTS'
+              print('SOURCE_REHASHED',y['originals_sha256_checked'],
+                    '9802_HURDLE_PENDING_ROLLOVER')
+          else:
+              h=x['second_focus']['operating_hurdle']
+              assert h['required_2027_gm_pct_for_30pct']>h['base_gross_margin_pct']
+              print('SOURCE_REHASHED',y['originals_sha256_checked'],
+                    '9802_2027_GM_HURDLE',h['required_2027_gm_pct_for_30pct'])
           PY
