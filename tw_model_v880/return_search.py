@@ -14,7 +14,7 @@ from .portfolio import finite
 from .execution import COST_FIELDS
 
 FOLDER='experiments/return_model_search_v1'
-FEATURES=('forward_upside_pct','revenue_acceleration_pp','gross_margin_delta_pp','ocf_to_sales','momentum_63_21_pct')
+FEATURES=('forward_upside_pct','revenue_acceleration_pp','gross_margin_delta_pp','ocf_to_sales','momentum_63_21_pct','reported_earnings_yield_pct')
 
 
 def require(ok,reason):
@@ -133,6 +133,21 @@ def walk_forward(records,candidates,policy,asof):
             for key in ('model_max_drawdown','benchmark_max_drawdown'):
                 require(finite(item.get(key)) and 0<=item[key]<=1,'RETURN_SEARCH_DRAWDOWN_INVALID')
     tests=[];blocked=[]
+    # A single, predeclared strategy has no parameter to fit. Evaluate its
+    # first verified nonoverlapping prospective outcome without inventing a
+    # training period. The formal promotion threshold remains unchanged.
+    if len(candidates)==1 and candidates[0]['family']=='lean_value':
+        identity=candidates[0]['parameter_id']
+        for current in ordered:
+            if identity not in current['outcomes']:
+                blocked.append(dict(signal_at=current['signal_at'],reason='FIXED_PARAMETER_INPUTS_NOT_READY_AT_TEST_SIGNAL'))
+                continue
+            tests.append(dict(signal_at=current['signal_at'],exit_at=current['exit_at'],selected_parameter_id=identity,
+                              training_periods=0,last_training_verified_at=None,**current['outcomes'][identity]))
+        return dict(latest_training_pick=dict(status='FIXED_HYPOTHESIS_NO_TRAINING',selected_parameter_id=None,training_periods=0),
+                    walk_forward_tests=tests,rejected_test_periods=blocked,walk_forward_test_periods=len(tests),
+                    selection_uses_test_outcomes=False,evidence_supports_0050_edge=False,automatic_deployment=False,
+                    formal_Aplus_created=0,trade_orders_created=0)
     def training(cut):
         return [r for r in ordered if timestamp(r['exit_at'])<cut and timestamp(r['first_verified_at'])<cut]
     for current in ordered:

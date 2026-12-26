@@ -57,6 +57,8 @@ on:
       - 'scripts/prospective_drawdown_challenge.py'
       - 'tests/test_prospective_drawdown_challenge.py'
       - 'scripts/return_model_search.py'
+      - 'scripts/lean_value_inputs.py'
+      - 'tests/test_lean_value_inputs.py'
       - 'scripts/expected_returns.py'
       - 'README_EXPECTED_RETURNS.md'
       - 'scripts/footwear_review.py'
@@ -66,6 +68,7 @@ on:
       - 'tw-market-data/evidence/v880/earnings_version_reviews/**'
       - 'tw-market-data/evidence/v880/working_capital_watch/**'
       - 'tw-market-data/config/return_model_search_v1.json'
+      - 'tw-market-data/config/return_model_search_lean_v2.json'
       - 'scripts/research_work_queue.py'
       - 'scripts/institutional_shadow.py'
       - 'requirements-model.txt'
@@ -167,6 +170,8 @@ on:
       - 'scripts/prospective_drawdown_challenge.py'
       - 'tests/test_prospective_drawdown_challenge.py'
       - 'scripts/return_model_search.py'
+      - 'scripts/lean_value_inputs.py'
+      - 'tests/test_lean_value_inputs.py'
       - 'scripts/expected_returns.py'
       - 'README_EXPECTED_RETURNS.md'
       - 'scripts/footwear_review.py'
@@ -176,6 +181,7 @@ on:
       - 'tw-market-data/evidence/v880/earnings_version_reviews/**'
       - 'tw-market-data/evidence/v880/working_capital_watch/**'
       - 'tw-market-data/config/return_model_search_v1.json'
+      - 'tw-market-data/config/return_model_search_lean_v2.json'
       - 'scripts/research_work_queue.py'
       - 'scripts/institutional_shadow.py'
       - 'requirements-model.txt'
@@ -310,7 +316,7 @@ jobs:
           python -m unittest -v tests.test_expected_returns tests.test_expected_return_readiness
           python -m unittest -v tests.test_prospective_drawdown_challenge
           python -m unittest -v tests.test_v8b8_buy_decision_shadow
-          python -m unittest -v tests.test_current_research_screens tests.test_tpex_research_liquidity tests.test_return_model_search
+          python -m unittest -v tests.test_current_research_screens tests.test_tpex_research_liquidity tests.test_return_model_search tests.test_lean_value_inputs
           python -m unittest -v tests.test_historical_pit_admission tests.test_historical_pit_readiness
           python -m unittest -v tests.test_sec_pit_intake tests.test_sec_api_intake tests.test_issuer_earnings_intake tests.test_issuer_pdf_originals
           python -m unittest -v tests.test_v8a8_forward_top30_0050
