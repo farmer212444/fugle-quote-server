@@ -126,11 +126,11 @@ def collect(items,limits,deadline):
             if path.exists():
                 check(kind,key,read(path,key))
             else:
-                if time.monotonic()>deadline or s['requests']>=limits or s['streak']>=2:
+                if time.monotonic()>deadline or s['requests']>=limits or s['streak']>=(5 if kind=='events_TPEX' else 2):
                     continue
                 s['requests']+=1
                 time.sleep(1.5)
-                raw=fetch(url,payload,timeout=16)
+                raw=fetch(url,payload,timeout=60 if kind=='events_TPEX' else 16)
                 if len(raw)>6000000:
                     raise ValueError('OVERSIZE')
                 summary=check(kind,key,raw)
