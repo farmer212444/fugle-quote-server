@@ -13,6 +13,8 @@ from pathlib import Path
 
 PACKAGE_ROOT=Path(__file__).resolve().parents[1]
 if str(PACKAGE_ROOT) not in sys.path:sys.path.insert(0,str(PACKAGE_ROOT))
+from scripts.annual_validation_review import HISTORY
+START = f'{HISTORY[0]}-01-01'
 from scripts.history_archive import verify_original,canonical,digest
 from scripts.tw_history_backfill import parse as parse_twse
 from scripts.v893_tpex_daily_backfill import parse_daily as parse_tpex
@@ -48,7 +50,7 @@ def issuer_original_pilot(root):
             historical_financial_pit_admitted=0,return_backtest_observations=0)
 
 
-def build(root,start_date='2025-01-01'):
+def build(root,start_date=START):
     root=Path(root)
     dt.date.fromisoformat(start_date)
     manifest=json.loads((root/'prices/latest_manifest.json').read_text())
@@ -190,7 +192,7 @@ def render(report):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--data-root',default='tw-market-data')
-    parser.add_argument('--start-date',default='2025-01-01')
+    parser.add_argument('--start-date',default=START)
     args=parser.parse_args();root=Path(args.data_root)
     result=build(root,args.start_date)
     destination=root/'rankings';destination.mkdir(parents=True,exist_ok=True)
