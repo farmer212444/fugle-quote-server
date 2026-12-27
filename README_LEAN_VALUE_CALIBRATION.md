@@ -85,3 +85,7 @@ Current basic-EPS bridge is indicative and may be distorted by changes in
 shares outstanding. The 20 observed archived days are not an independently
 certified exchange calendar. These limitations, plus unverified earnings
 normalization, mean candidates must be reviewed before trading.
+
+## Annual review route (2026-12-27)
+
+See [LEAN_ANNUAL_REVIEW_V1](README_ANNUAL_APLUS_REVIEW.md) for the separately agreed, fixed 12-window retrospective diagnostic plus first genuine forward-year review. Neither replaces the existing formal inference or issuer certification automatically.
