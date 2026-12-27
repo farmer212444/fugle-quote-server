@@ -6,6 +6,7 @@ a provider-generated 12-window historical summary for diagnostic review only.
 External source authenticity and licensed coverage require independent review.
 """
 import argparse
+import gzip
 import datetime as dt
 import json
 import math
@@ -194,10 +195,70 @@ def build(report, provider_summary=None):
     return result
 
 
+def research_lane(report, review, full):
+    """Intersect only same-vintage fixed selections with valuation evidence."""
+    result = dict(status="WAITING_FOR_FIXED_SCREEN", candidates=[], exclusions={},
+                  formal_Aplus_created=0, trade_orders_created=0,
+                  minimum_scenario_upside_pct=30, certified=False)
+    if review["strategy_review_status"] == "AWAITING_FIXED_STRATEGY_REPORT":
+        return result
+    if review["source_errors"]:
+        return dict(result, status="SOURCE_REVIEW_REQUIRED")
+    current = report.get("current_research_screens") or {}
+    screens = current.get("screens", [])
+    if (not report.get("experiment_id") or current.get("experiment_id") != report["experiment_id"]
+            or len(screens) != 1 or screens[0].get("inputs_ready") is not True
+            or screens[0].get("parameter") != report["parameters"][0]):
+        return dict(result, status="SCREEN_NOT_READY")
+    for k in ("estimate_vintage", "model", "asof_price_date"):
+        if not report.get(k) or any(d.get(k) != report[k] for d in (full, current)):
+            return dict(result, status="MISSING_OR_MISMATCHED_VINTAGE")
+    rows = full.get("all_model_rows", [])
+    index = {(r["market"], r["code"]): r for r in rows}
+    positions = screens[0]["positions"]
+    keys = [(p["market"], p["code"]) for p in positions]
+    if (len(index) != len(rows) or len(set(keys)) != len(keys)
+            or len(keys) > EXPECTED["stock_count"] or not set(keys) <= index.keys()):
+        return dict(result, status="ISSUER_JOIN_REVIEW_REQUIRED")
+    for p, key in zip(positions, keys):
+        r = index[key]
+        v = r.get("scenario_upside_pct")
+        cert = r.get("certification") or {}
+        price = p.get("reference_close")
+        if (not price or price != r.get("reference_close") or
+                p.get("price_date") != report["asof_price_date"] or
+                r.get("price_date") != p["price_date"]):
+            reason = "PRICE_MISMATCH"
+        elif (r.get("rankable") is not True or r.get("recommendation_blocked") is not False
+              or r.get("exclusion_reasons") or cert.get("gates_failed")):
+            reason = "RISK_OR_ELIGIBILITY"
+        elif type(v) not in (float, int) or not math.isfinite(v) or v < 30:
+            reason = "MISSING_OR_BELOW_30_PERCENT"
+        else:
+            result["candidates"].append(dict(market=key[0], code=key[1], name=p.get("name"),
+                reference_close=price, scenario_upside_pct=v,
+                bear_upside_pct=(r.get("bear") or {}).get("price_upside_pct"),
+                pending_gates=cert.get("gates_pending"), warnings=r.get("warning_flags"),
+                formal_Aplus=False))
+            continue
+        result["exclusions"][":".join(key)] = reason
+    return dict(result, status="RESEARCH_ONLY", experiment_id=report["experiment_id"],
+                screened_count=len(keys))
+
+
 def run(root):
     root = Path(root)
     source = root / "rankings/latest_return_model_search.json"
-    report = build(json.loads(source.read_text()) if source.exists() else {})
+    data = json.loads(source.read_text()) if source.exists() else {}
+    report = build(data)
+    report["input_parameter_count"] = data.get("parameter_count")
+    report["input_horizons"] = [h.get("holding_sessions") for h in data.get("horizon_reports", [])]
+    model = source.with_name("v880_full_results.json.gz")
+    full = {}
+    if model.exists() and data.get("parameter_count") == 1:
+        with gzip.open(model, "rt", encoding="utf-8") as stream:
+            full = json.load(stream)
+    report["research_only"] = research_lane(data, report, full)
     target = root / "rankings/annual_validation_review_latest.json"
     target.parent.mkdir(parents=True, exist_ok=True)
     temporary = target.with_suffix(".tmp")
