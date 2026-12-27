@@ -13,6 +13,18 @@ from tw_model_v880.model import estimate
 
 
 class HistoricalFinancialBackfill(unittest.TestCase):
+    def test_annual_inputs(self):
+        with tempfile.TemporaryDirectory() as t, patch.object(collector,'FIN',Path(t)):
+            date=dt.date(2025,1,2)
+            with self.assertRaises(ValueError):
+                collector.scan(date,offline=True,annual_inputs=True)
+            r=collector.scan(date,offline=True,archive_only=True,annual_inputs=True)
+            self.assertEqual(r["missing_batches"],44)
+            self.assertEqual(r["required_periods"][0],"2019-Q3")
+            self.assertEqual(r["required_periods"][-1],"2024-Q3")
+            self.assertFalse((Path(t)/"latest_scan.json").exists())
+            self.assertEqual(r["formal_Aplus_count"],0)
+
     def test_historical_scan_retains_current_manifest_and_an_extra_training_quarter(self):
         with tempfile.TemporaryDirectory() as t:
             root=Path(t);fin=root/'fundamentals';fin.mkdir();manifest=fin/'latest_scan.json'

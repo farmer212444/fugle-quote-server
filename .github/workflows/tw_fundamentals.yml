@@ -50,6 +50,9 @@ jobs:
           # Refresh both reports from the same final cache, without HTTP calls.
           python scripts/tw_fundamentals.py --asof 2024-12-31 --archive-only --extra-training-quarters 1 --offline --max-fetches 0
           python scripts/tw_fundamentals.py --asof 2025-12-31 --archive-only --extra-training-quarters 1 --offline --max-fetches 0
+      - name: Backfill only missing annual review batches, preserving live scan
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: python scripts/tw_fundamentals.py --asof 2025-01-02 --archive-only --annual-inputs --max-fetches 24
       - name: Archive source HTML for audit
         if: always()
         uses: actions/upload-artifact@v4
