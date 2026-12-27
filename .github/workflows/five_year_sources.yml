@@ -1,0 +1,36 @@
+name: Five-year source inventory
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/five_year_sources.py'
+      - 'tests/test_five_year_sources.py'
+      - '.github/workflows/five_year_sources.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/five_year_sources.py'
+      - '.github/workflows/five_year_sources.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            tests
+            tw_model_v880
+            tw-market-data/fundamentals
+      - run: python -m unittest tests.test_five_year_sources tests.test_annual_validation_review
+      - run: python -m scripts.five_year_sources
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-year-sources
+          path: annual-source-audit/
+          if-no-files-found: error
+          retention-days: 90
