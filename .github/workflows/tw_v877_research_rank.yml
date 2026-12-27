@@ -58,6 +58,8 @@ on:
       - 'tests/test_prospective_drawdown_challenge.py'
       - 'scripts/return_model_search.py'
       - 'scripts/lean_value_inputs.py'
+      - 'scripts/annual_validation_review.py'
+      - 'tests/test_annual_validation_review.py'
       - 'tests/test_lean_value_inputs.py'
       - 'scripts/expected_returns.py'
       - 'README_EXPECTED_RETURNS.md'
@@ -171,6 +173,8 @@ on:
       - 'tests/test_prospective_drawdown_challenge.py'
       - 'scripts/return_model_search.py'
       - 'scripts/lean_value_inputs.py'
+      - 'scripts/annual_validation_review.py'
+      - 'tests/test_annual_validation_review.py'
       - 'tests/test_lean_value_inputs.py'
       - 'scripts/expected_returns.py'
       - 'README_EXPECTED_RETURNS.md'
@@ -316,7 +320,7 @@ jobs:
           python -m unittest -v tests.test_expected_returns tests.test_expected_return_readiness
           python -m unittest -v tests.test_prospective_drawdown_challenge
           python -m unittest -v tests.test_v8b8_buy_decision_shadow
-          python -m unittest -v tests.test_current_research_screens tests.test_tpex_research_liquidity tests.test_return_model_search tests.test_lean_value_inputs
+          python -m unittest -v tests.test_current_research_screens tests.test_tpex_research_liquidity tests.test_return_model_search tests.test_lean_value_inputs tests.test_annual_validation_review
           python -m unittest -v tests.test_historical_pit_admission tests.test_historical_pit_readiness
           python -m unittest -v tests.test_sec_pit_intake tests.test_sec_api_intake tests.test_issuer_earnings_intake tests.test_issuer_pdf_originals
           python -m unittest -v tests.test_v8a8_forward_top30_0050
@@ -385,7 +389,9 @@ jobs:
           python scripts/v8b7_0056_financial_hurdle_sensitivity.py --root tw-market-data --out tw-market-data/rankings/0056_financial_pb_sensitivity_latest.json
       - name: Validate observation reports without publishing a PR vintage
         if: github.event_name == 'pull_request'
-        run: python scripts/run_research_pipeline.py --phase observation
+        run: |
+          python scripts/run_research_pipeline.py --phase observation
+          python scripts/annual_validation_review.py --data-root tw-market-data
       - name: Verify forward challenge readiness on PR
         if: github.event_name == 'pull_request'
         run: python scripts/v8a8_forward_top30_0050.py
@@ -420,6 +426,7 @@ jobs:
             fi
             python scripts/v897_freeze_model_vintage.py --git-source-sha "$(git rev-parse HEAD)" --register-benchmark
             python scripts/run_research_pipeline.py --phase observation
+            python scripts/annual_validation_review.py --data-root tw-market-data
             python scripts/prospective_drawdown_challenge.py --source-git-sha "$(git rev-parse HEAD)" issue
             python scripts/v8a8_forward_top30_0050.py
             python scripts/v8b5_0056_stress_audit.py --root tw-market-data --out tw-market-data/rankings/0056_2027_stress_latest.json
