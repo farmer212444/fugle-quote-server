@@ -40,18 +40,45 @@ class AnnualReview(unittest.TestCase):
         self.assertFalse(r["automatic_deployment"])
         self.assertEqual(r["formal_Aplus_created"], 0)
 
+    def historical_fixture(self):
+        import datetime as dt
+        rows = windows(5)
+        for year, row in enumerate(rows, 2021):
+            days = [dt.date(year, 1, 1) + dt.timedelta(days=i) for i in range(365)]
+            dates = [d.isoformat() for d in days if d.weekday() < 5]
+            row.update(signal_at=dates[0]+"T16:00:00+08:00", exit_at=dates[-1]+"T13:30:00+08:00",
+                       trading_dates=dates, holding_sessions=len(dates)-1)
+        return dict(schema="LEAN_ANNUAL_PROVIDER_SUMMARY_V2",provider="synthetic",
+                    strategy=dict(EXPECTED,holding_sessions="CALENDAR_YEAR"),windows=rows)
+
+    def test_five_year_boundary(self):
+        h=self.historical_fixture()
+        h["windows"][0]["net_return"]=.09
+        self.assertTrue(historical_diagnostic(h)["descriptive_hurdles_met"])
+        h["windows"][1]["net_return"]=.09
+        self.assertFalse(historical_diagnostic(h)["descriptive_hurdles_met"])
+        h["windows"][0]["holding_sessions"]-=1
+        with self.assertRaisesRegex(ValueError,"COUNT_MISMATCH"):
+            historical_diagnostic(h)
+        h=self.historical_fixture()
+        h["windows"].reverse()
+        with self.assertRaisesRegex(ValueError,"YEAR_MISMATCH"):
+            historical_diagnostic(h)
+        h["schema"]="LEAN_ANNUAL_PROVIDER_SUMMARY_V1"
+        with self.assertRaisesRegex(ValueError,"UNSUPPORTED"):
+            historical_diagnostic(h)
+
     def test_one_forward_window_plus_provider_report_is_review_only(self):
-        h=dict(schema="LEAN_ANNUAL_PROVIDER_SUMMARY_V1",provider="synthetic",
-               strategy=EXPECTED,windows=[dict(r,holding_sessions=252) for r in windows()])
+        h=self.historical_fixture()
         r=build(source(windows(1)),h)
         self.assertEqual(r["strategy_review_status"], "BOTH_DIAGNOSTIC_HURDLES_MET_MANUAL_REVIEW_ONLY")
         self.assertFalse(r["historical_diagnostic"]["provider_source_authenticity_verified"])
         self.assertEqual(r["formal_Aplus_created"],0)
         h["windows"]=h["windows"][1:]
         self.assertEqual(build(source(windows(1)),h)["external_historical_replay_status"],"INVALID_PROVIDER_SUMMARY")
-        h["windows"]=[dict(r,holding_sessions=252) for r in windows()]
+        h=self.historical_fixture()
         h["windows"][0]["signal_at"]="2012-01-02T16:00:00+08:00"
-        with self.assertRaisesRegex(ValueError,"ANCHOR_CHANGED"):
+        with self.assertRaisesRegex(ValueError,"YEAR_MISMATCH"):
             historical_diagnostic(h)
 
     def test_overlap_and_future_and_missing_periods_block(self):

@@ -2,7 +2,7 @@
 """Finite annual review scorecard, not a return backtester or an A+ certifier.
 
 Summarizes the existing pipeline's verified prospective outcomes and, optionally,
-a provider-generated 12-window historical summary for diagnostic review only.
+a provider-generated five-calendar-year historical summary for diagnostic review only.
 External source authenticity and licensed coverage require independent review.
 """
 import argparse
@@ -12,8 +12,11 @@ import json
 import math
 from pathlib import Path
 
-PROTOCOL = "LEAN_ANNUAL_REVIEW_V1"
-MIN_WINDOWS = 12
+PROTOCOL = "LEAN_ANNUAL_REVIEW_V2"
+MIN_WINDOWS = 12  # prospective scorecard only
+# Freeze the last five complete years at protocol adoption. Never roll on rerun.
+HISTORY = (2021, 2022, 2023, 2024, 2025)
+TAIPEI = dt.timezone(dt.timedelta(hours=8))
 MIN_WIN_RATE = 0.80
 EXPECTED = dict(family="lean_value", weights={"reported_earnings_yield_pct": 1},
                 stock_count=15, holding_sessions=252, minimum_adv20_ntd=12_000_000,
@@ -32,7 +35,7 @@ def number(value):
     return type(value) in (int, float) and math.isfinite(value)
 
 
-def annual_scorecard(windows):
+def annual_scorecard(windows, *, historical=False):
     """Evaluate predetermined, nonoverlapping windows from a reviewed source.
 
     This is a conservative descriptive hurdle, not a statistical p-value,
@@ -74,14 +77,18 @@ def annual_scorecard(windows):
     n = len(rows)
     def robust(values):
         return len(values) >= 2 and sum(values) > 0 and sum(values) - max(values) > 0
+    required = len(HISTORY) if historical else MIN_WINDOWS
     hurdles = dict(
-        at_least_12_nonoverlapping_windows=n >= MIN_WINDOWS,
-        beats_0050_in_at_least_80pct=n >= MIN_WINDOWS and wins / n >= MIN_WIN_RATE,
+        beats_0050_in_at_least_80pct=n >= required and wins / n >= MIN_WIN_RATE,
         up_and_down_entry_regimes={"UP", "DOWN"} <= regimes,
         positive_excess_including_cost_stress=not total_loss and robust(base) and robust(stress),
         drawdown_never_worse_than_matched_0050=n > 0 and drawdowns_ok,
         no_total_loss=not total_loss,
     )
+    if historical:
+        hurdles["exactly_five_calendar_years"] = n == required
+    else:
+        hurdles["at_least_12_nonoverlapping_windows"] = n >= required
     return dict(windows=n, winning_windows=wins, win_fraction=wins/n if n else None,
                 entry_regimes=sorted(regimes), sum_log_excess=sum(base) if n and not total_loss else None,
                 stress_sum_log_excess=sum(stress) if n and not total_loss else None,
@@ -91,20 +98,31 @@ def annual_scorecard(windows):
 
 def historical_diagnostic(summary):
     """A provider aggregate is never accepted as authenticated PIT evidence."""
-    if summary.get("schema") != "LEAN_ANNUAL_PROVIDER_SUMMARY_V1":
+    if summary.get("schema") != "LEAN_ANNUAL_PROVIDER_SUMMARY_V2":
         raise ValueError("UNSUPPORTED_PROVIDER_SUMMARY")
     if not isinstance(summary.get("provider"), str) or not summary["provider"].strip():
         raise ValueError("PROVIDER_REQUIRED")
-    if summary.get("strategy") != EXPECTED:
+    if summary.get("strategy") != dict(EXPECTED, holding_sessions="CALENDAR_YEAR"):
         raise ValueError("PROVIDER_STRATEGY_MISMATCH")
     rows = summary["windows"]
-    if len(rows) != MIN_WINDOWS or any(r.get("holding_sessions") != 252 for r in rows):
-        raise ValueError("PROVIDER_REQUIRES_EXACTLY_12_FIXED_252_SESSION_WINDOWS")
-    if aware(rows[0]["signal_at"]).astimezone(dt.timezone(dt.timedelta(hours=8))).date().isoformat() != "2013-01-02":
-        raise ValueError("PROVIDER_ANCHOR_CHANGED")
-    if any(aware(a["signal_at"]) >= aware(b["signal_at"]) for a,b in zip(rows, rows[1:])):
-        raise ValueError("PROVIDER_WINDOWS_NOT_CHRONOLOGICAL")
-    report = annual_scorecard(rows)
+    if len(rows) != len(HISTORY):
+        raise ValueError("PROVIDER_REQUIRES_FIVE_COMPLETE_YEARS")
+    for year, row in zip(HISTORY, rows):
+        start = aware(row["signal_at"]).astimezone(TAIPEI)
+        end = aware(row["exit_at"]).astimezone(TAIPEI)
+        # Check calendar structure and internal consistency.
+        # Calendar authenticity still requires independent verification.
+        days = [dt.date.fromisoformat(d) for d in row["trading_dates"]]
+        if (len(days) < 220 or len(days) > 262 or days != sorted(set(days)) or
+                days[0].year != year or days[-1].year != year or
+                days[0] > dt.date(year, 1, 7) or days[-1] < dt.date(year, 12, 25) or
+                days[0] != start.date() or days[-1] != end.date() or
+                start.time() < dt.time(13, 30) or end.time() != dt.time(13, 30)):
+            raise ValueError("PROVIDER_CALENDAR_OR_YEAR_MISMATCH")
+        if (type(row.get("holding_sessions")) is not int or
+                row["holding_sessions"] != len(days) - 1 or len(days) < 2):
+            raise ValueError("PROVIDER_SESSION_COUNT_MISMATCH")
+    report = annual_scorecard(rows, historical=True)
     report.update(provider=summary["provider"], provider_source_authenticity_verified=False,
                   pit_revisions_universe_and_execution_verified=False,
                   completeness_and_calendar_independently_verified=False,
@@ -133,8 +151,8 @@ def build(report, provider_summary=None):
                   historical_replay_is_true_prospective_oos=False,
                   issuer_13_gates_unchanged=True, formal_Aplus_created=0,
                   automatic_deployment=False, trade_orders_created=0,
-                  reference_historical_anchor="2013-01-02",
-                  historical_required_windows=MIN_WINDOWS,
+                  historical_calendar_years=list(HISTORY),
+                  historical_required_windows=len(HISTORY),
                   prospective_scorecard=None, first_prospective_window=None,
                   historical_diagnostic=None, source_errors=[],
                   strategy_review_status="AWAITING_FIXED_STRATEGY_REPORT")
