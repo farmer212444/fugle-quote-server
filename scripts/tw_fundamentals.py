@@ -328,9 +328,15 @@ def archive_response(body,year,quarter,market,kind,captured_at):
     return receipt
 
 
-def scan(asof, max_fetches=12, offline=False, *, archive_only=False, extra_training_quarters=0):
+def scan(asof, max_fetches=12, offline=False, *, archive_only=False, extra_training_quarters=0, annual_inputs=False):
     end = allowed_end(asof)
     want = periods(end,8+extra_training_quarters)
+    if annual_inputs:
+        if not archive_only or extra_training_quarters or end < (2024,3):
+            raise ValueError("ANNUAL_INPUTS_REQUIRE_ELIGIBLE_ARCHIVE_ONLY")
+        # Jan 2021..2025 screens use previous Q3 and prior Q4/Q3 for TTM.
+        want = sorted({(year-offset,q) for year in range(2021,2026)
+                       for offset,q in ((1,3),(2,4),(2,3))})
     tasks = [(y, q, market, kind) for y, q in want[::-1] for market in MARKETS for kind in KINDS]
     count, saved, errors = 0, 0, []
     for y, q, market, kind in tasks:
@@ -386,7 +392,11 @@ def scan(asof, max_fetches=12, offline=False, *, archive_only=False, extra_train
                      training_history_is_separate_from_eight_quarter_forecast_window=True,
                      current_latest_scan_not_replaced=True,admitted_historical_PIT_batches=0,
                      formal_Aplus_count=0,original_publication_and_revision_PIT_verified=False)
-        dump(FIN/'historical_readiness'/(asof.isoformat()+'.json'),summary)
+        if annual_inputs:
+            summary["window_years"] = list(range(2021,2026))
+            dump(FIN/'historical_readiness/annual_2021_2025.json',summary)
+        else:
+            dump(FIN/'historical_readiness'/(asof.isoformat()+'.json'),summary)
         return summary
     revenue = revenue_rows()
     results = []
@@ -447,6 +457,7 @@ def main():
     p.add_argument('--offline', action='store_true')
     p.add_argument('--asof', help='YYYY-MM-DD in Taipei')
     p.add_argument('--max-fetches', type=int, default=12)
+    p.add_argument('--annual-inputs', action='store_true')
     p.add_argument('--archive-only',action='store_true',help='Backfill without overwriting current scan or generating dated forecasts')
     p.add_argument('--extra-training-quarters',type=int,default=0)
     args = p.parse_args()
@@ -457,11 +468,13 @@ def main():
     if (asof > dt.datetime.now(TZ).date() or not 0 <= args.max_fetches <= 40
             or not 0<=args.extra_training_quarters<=8 or (args.extra_training_quarters and not args.archive_only)):
         p.error('No future asof; max-fetches must be 0..40')
+    if args.annual_inputs and not args.archive_only:
+        p.error('--annual-inputs requires --archive-only')
     if not args.archive_only:
         early_result = early_watch_9802(asof, args.offline)
         print('EARLY_9802_Q3_WATCH',json.dumps(early_result,ensure_ascii=False))
     result = scan(asof, args.max_fetches, args.offline,archive_only=args.archive_only,
-                  extra_training_quarters=args.extra_training_quarters)
+                  extra_training_quarters=args.extra_training_quarters,annual_inputs=args.annual_inputs)
     print(json.dumps({k: result[k] for k in ('status', 'verified_batches', 'missing_batches',
                                             'new_batches_this_run', 'formal_Aplus_count')},
                      ensure_ascii=False))
