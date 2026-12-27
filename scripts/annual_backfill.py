@@ -7,6 +7,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+from concurrent.futures import ThreadPoolExecutor
 import sys
 import time
 
@@ -84,7 +85,7 @@ def sources(months,days):
             yield 'revenue_'+market,m,f'https://mopsov.twse.com.tw/nas/t21/{route}/t21sc03_{year-1911}_{month}_0.html',None
     for year in HISTORY:
         yield 'events_TWSE',str(year),TW+f'exRight/TWT49U?response=json&startDate={year}0101&endDate={year}1231',None
-        yield 'events_TPEX',str(year),OTC+f'exRight/exDailyQ?response=json&startDate={year-1911}/01/01&endDate={year-1911}/12/31',None
+        yield 'events_TPEX',str(year),OTC+f'bulletin/exDailyQ?response=json&startDate={year}/01/01&endDate={year}/12/31',None
     for d in days:
         yield 'price_TWSE',d,TW+'afterTrading/MI_INDEX?response=json&type=ALLBUT0999&date='+d.replace('-',''),None
         yield 'price_TPEX',d,daily_url(d),None
@@ -153,8 +154,17 @@ if __name__=='__main__':
     months,days=calendar(json.loads(Path('research/annual_session_candidates.json').read_text()))
     small='--probe' in sys.argv
     start=time.monotonic()
-    report=collect(sources(months,days),5 if small else 30,start+(180 if small else 610))
-    report.update(collect(holders(months,small),5 if small else 75,start+(240 if small else 840)))
+    # Limit each provider to one request at a time, with independent time budgets.
+    batches={}
+    for item in sources(months,days):
+        batches.setdefault(item[2].split('/')[2],[]).append(item)
+    report={}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        tasks=[pool.submit(collect,items,5 if small else 60,start+(205 if small else 670))
+               for items in batches.values()]
+        for task in tasks:
+            report.update(task.result())
+    report.update(collect(holders(months,small),5 if small else 60,start+(295 if small else 960)))
     data=dict(years=HISTORY,counts=report,insider_denominator='only_available_monthly_masters',
               social_coverage={'PTT':'PENDING_COMPLETE_ARCHIVE','Dcard':'PENDING_COMPLETE_ARCHIVE'},
               formal_Aplus_created=0,verified_returns=None,calendar_verified=False,

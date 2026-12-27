@@ -1,6 +1,8 @@
 name: Five year historical source audit
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "23 19 * * *"
   pull_request:
     paths: &files
       - scripts/annual_backfill.py
@@ -28,7 +30,7 @@ jobs:
             research
             tests
             tw_model_v880
-      - run: python3 -m unittest discover -s tests -p test_annual_backfill.py
+      - run: python3 -m unittest discover -s tests -p "test_annual*.py" && python3 -m unittest discover -s tests -p test_historical_financial_backfill.py
       - uses: actions/cache/restore@v4
         if: github.ref == 'refs/heads/main'
         with:
