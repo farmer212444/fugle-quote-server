@@ -91,3 +91,27 @@ class AnnualReview(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class CandidateTests(unittest.TestCase):
+    def test_research_only_and_fail_closed(self):
+        from scripts.annual_validation_review import research_lane
+        data = source([])
+        meta = dict(model="test", estimate_vintage="freeze", experiment_id="unique",
+                    asof_price_date=data["asof_price_date"])
+        pos = dict(market="TWSE", code="0000", reference_close=100, price_date=meta["asof_price_date"])
+        screen = dict(inputs_ready=True, parameter=data["parameters"][0], positions=[pos])
+        data.update(meta, current_research_screens=dict(meta, screens=[screen]))
+        row = dict(pos, rankable=True, recommendation_blocked=False, scenario_upside_pct=30)
+        full = dict(meta, all_model_rows=[row])
+        def run():
+            return research_lane(data, build(data), full)
+        self.assertIs(run()["candidates"][0]["formal_Aplus"], False)
+        for key, val in (("recommendation_blocked",True),("scenario_upside_pct",29.9),
+                         ("reference_close",99),("certification",{"gates_failed":["cash"]})):
+            old = row.get(key)
+            row[key] = val
+            self.assertEqual(run()["candidates"], [])
+            row[key] = old
+        full["estimate_vintage"] = "different"
+        self.assertEqual(run()["status"], "MISSING_OR_MISMATCHED_VINTAGE")
+        self.assertEqual(research_lane({}, build({}), {})["candidates"], [])

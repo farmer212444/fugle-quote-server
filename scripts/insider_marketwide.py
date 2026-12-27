@@ -146,6 +146,9 @@ def parse_detail(raw):
         if not isinstance(x, list) or len(x) < 19:
             raise ValueError("MOPS_UNKNOWN_SCHEMA")
         role, name, kind = [str(x[k] or "").strip() for k in (0, 1, 2)]
+        # MOPS can use different whitespace for the same holder across roles.
+        # Preserve word boundaries and require an identical holdings bridge.
+        name = " ".join(name.split())
         # Verify all share-changing categories, including private placements.
         before, buy, other_in, private_in, sell, other_out, private_out, after = (
             number(x[k]) for k in (4, 8, 9, 10, 13, 14, 15, 18))

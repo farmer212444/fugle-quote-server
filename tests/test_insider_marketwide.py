@@ -494,3 +494,13 @@ class MarketwideInsiderTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class HolderSpacingTests(unittest.TestCase):
+    def test_9802_cross_role_spacing(self):
+        for buy in (129000, 428000, 771000):
+            a = row("董事長利用他人名義持有者", "Lasportiva INT'L  Co., LTD.", buy=buy, sell=0)
+            b = row("董事利用他人名義持有者", "Lasportiva INT'L Co., LTD.", buy=buy, sell=0)
+            self.assertEqual(parse_detail(body([a,b]))["buy_shares"], buy)
+            with self.assertRaisesRegex(ValueError, "COLLISION"):
+                parse_detail(body([a,row(name=b[1])]))
+            self.assertEqual(parse_detail(body([a,row(name="Other")]))["buy_shares"], buy+3000)

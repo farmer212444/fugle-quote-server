@@ -367,7 +367,16 @@ jobs:
         if: github.event_name == 'pull_request'
         run: python scripts/current_bulk_rollover_probe.py --disposable-checkout --stage-pr-income
       - name: Produce dated scenarios and evidence decisions
-        run: python scripts/run_research_pipeline.py --phase core
+        run: |
+          python scripts/run_research_pipeline.py --phase core
+          python scripts/annual_validation_review.py --data-root tw-market-data
+      - name: Preserve annual review before downstream publication checks
+        uses: actions/upload-artifact@v4
+        with:
+          name: annual-research-diagnostic
+          path: tw-market-data/rankings/annual_validation_review_latest.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Prepare SHA-verified 2317 eight-quarter auditor review locations without a PASS
         run: python scripts/honhai_original_review_packet.py
       - name: Recheck current Top10 issuers after ranking changes before publication
