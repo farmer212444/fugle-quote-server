@@ -351,11 +351,15 @@ def cash_review(report, review):
     return result
 
 
-def run(root):
+def run(root, provider_summary=None):
+    if __package__:
+        from .six_check_review import evaluate, markdown
+    else:
+        from six_check_review import evaluate, markdown
     root = Path(root)
     source = root / "rankings/latest_return_model_search.json"
     data = json.loads(source.read_text()) if source.exists() else {}
-    report = build(data)
+    report = build(data, provider_summary)
     report["input_parameter_count"] = data.get("parameter_count")
     report["input_horizons"] = [h.get("holding_sessions") for h in data.get("horizon_reports", [])]
     model = source.with_name("v880_full_results.json.gz")
@@ -369,11 +373,20 @@ def run(root):
     report["issuer_worklist"]["cash_review"] = cash_review(data, report)
     report["issuer_backtest_status"] = full.get("backtest", {}).get("status")
     report["issuer_estimate_vintage"] = full.get("estimate_vintage")
+    report["six_check_review"] = evaluate(data, full, report)
+    report["issuer_worklist"]["active_review_codes"] = [x["code"] for x in report["six_check_review"]["rows"]]
+    report["issuer_worklist"]["first20_reference_only"] = True
+    if provider_summary is not None:
+        return report  # Restricted provider aggregates remain local and unpublished.
     target = root / "rankings/annual_validation_review_latest.json"
     target.parent.mkdir(parents=True, exist_ok=True)
     temporary = target.with_suffix(".tmp")
     temporary.write_text(json.dumps(report, ensure_ascii=False, indent=2, allow_nan=False) + "\n")
     temporary.replace(target)
+    page = target.with_name("six_check_review_latest.md")
+    draft = page.with_suffix(".tmp")
+    draft.write_text(markdown(report["six_check_review"]),encoding="utf-8")
+    draft.replace(page)
     return report
 
 
@@ -386,8 +399,7 @@ if __name__ == "__main__":
     # been checked; do not automatically publish its derived aggregates.
     if args.historical_summary:
         source = Path(args.data_root) / "rankings/latest_return_model_search.json"
-        report = build(json.loads(source.read_text()) if source.exists() else {},
-                       json.loads(Path(args.historical_summary).read_text()))
+        report = run(args.data_root,json.loads(Path(args.historical_summary).read_text()))
     else:
         report = run(args.data_root)
     print(json.dumps({k:v for k,v in report.items() if k != "issuer_worklist"}, ensure_ascii=False, allow_nan=False))
