@@ -1,0 +1,64 @@
+{
+  "schema": "META_ALPHA_MATURE_ENGINE_0050_ADMISSION_DIAGNOSTIC_V1",
+  "status": "RESEARCH_QUOTE_CONSISTENCY_PASS_ENGINE_EXECUTION_BLOCKED",
+  "inputs": [
+    {
+      "path": "tw-market-data/benchmarks/0050/months/2026-11.json",
+      "git_blob_sha": "081d38ab45aa8703db28d96a8cb6cd072a96d2f6",
+      "original_response_sha256": "cb34d33f25757150ac9cd3317124995892b61f1c75fdcd18999d8199a6fd11b5",
+      "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=0050&response=json",
+      "captured_at": "2026-12-01T17:16:04.790009+00:00",
+      "corporate_actions_verified": false,
+      "fillability_verified": false
+    },
+    {
+      "path": "tw-market-data/benchmarks/0050/months/2026-12.json",
+      "git_blob_sha": "427d6c847ae3215ebcc86b64d6acb6d7525689e4",
+      "original_response_sha256": "b7802ffc25f99cb495a44c268bc8bac9726276684d731fb68a839f0cb12364d9",
+      "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=0050&response=json",
+      "captured_at": "2026-12-04T01:56:34.934506+00:00",
+      "corporate_actions_verified": false,
+      "fillability_verified": false
+    }
+  ],
+  "rows_checked": 24,
+  "date_range": [
+    "2026-11-02",
+    "2026-12-03"
+  ],
+  "tests": {
+    "identity": true,
+    "strictly_increasing_dates": true,
+    "valid_ohlc": true,
+    "volume_positive": true,
+    "no_broker_fill_certification": true
+  },
+  "one_price_sessions": [
+    {
+      "date": "2026-11-24",
+      "price": 95.7,
+      "volume": 55100953,
+      "prior_close": 87,
+      "change_pct": 10.000000000000009,
+      "official_limit_reference_verified": false,
+      "fillability_verified": false
+    }
+  ],
+  "finlab_contract": {
+    "source": "https://studio.finlab.finance/docs/reference/backtest",
+    "next_session_execution_documented": true,
+    "limit_up_down_ordinary_shares_only": true,
+    "etf_fillability_requires_separate_validation": true,
+    "adjusted_nav_not_exact_cash_dividend_ledger": true
+  },
+  "limitations": [
+    "No engine execution or FinLab credentials available in current session",
+    "Original response hashes read from archive receipts, not independently recomputed",
+    "Exchange-calendar completeness, corporate actions, official limit reference and opening-queue fillability not independently verified",
+    "One-price session is a candidate for an execution constraint, not proof of failed fill"
+  ],
+  "actual_net_total_return": null,
+  "actual_oos_performance": null,
+  "formal_policy_changed": false,
+  "orders_created": false
+}

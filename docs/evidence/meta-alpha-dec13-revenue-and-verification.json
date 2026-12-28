@@ -1,0 +1,65 @@
+{
+  "asof_taipei": "2026-12-13",
+  "registration": "84c913b1e817dd9fc1f302b98f769b19df28dc96",
+  "snapshot": "5cc849993f7e12cafcd88e13172fc9a94e1709d2",
+  "revenue_units": "NTD thousands",
+  "revenue_checks": [
+    {
+      "code": "3006",
+      "q3": 22150227,
+      "oct": 6545937,
+      "nov": 7171290,
+      "running_q4_monthly_vs_q3_pct": -7.107766886542521,
+      "nov_mom_pct": 9.553300008845177,
+      "dec_to_match_q3": 8433000,
+      "dec_growth_needed_pct": 17.593905698974655,
+      "q4_if_dec_at_nov": 20888517,
+      "flat_dec_qoq_pct": -5.696149299056841
+    },
+    {
+      "code": "5351",
+      "q3": 6791899,
+      "oct": 2419682,
+      "nov": 2360818,
+      "running_q4_monthly_vs_q3_pct": 5.5779834181868715,
+      "nov_mom_pct": -2.4327163652083206,
+      "dec_to_match_q3": 2011399,
+      "dec_growth_needed_pct": -14.800759736667546,
+      "q4_if_dec_at_nov": 7141318,
+      "flat_dec_qoq_pct": 5.144643640902191
+    },
+    {
+      "code": "4967",
+      "q3": 10139065,
+      "oct": 2858570,
+      "nov": 2049347,
+      "running_q4_monthly_vs_q3_pct": -27.390982304581335,
+      "nov_mom_pct": -28.308664821921447,
+      "dec_to_match_q3": 5231148,
+      "dec_growth_needed_pct": 155.25926063277717,
+      "q4_if_dec_at_nov": 6957264,
+      "flat_dec_qoq_pct": -31.381601755191436
+    }
+  ],
+  "issuer_sources": [
+    "https://www.esmt.com.tw/tw/press-room?category=investor-Info",
+    "https://etron.com/ir/monthly-revenue/",
+    "https://www.teamgroupinc.com/tw/investors/finance-month/",
+    "https://www.teamgroupinc.com/tw/news-detail/2026-12-10/"
+  ],
+  "note": "4967 November disclosure on December 10 is post-open information. Flat December is a sensitivity only. The frozen portfolios are not rescored.",
+  "quote_verification": {
+    "input_coverage": "Dec 10 and Dec 11, 1471 matched equity IDs plus 0050. Compared open, close, and daily share volume with official reports including nulls. Zero mismatches on either date. No verified opening volume.",
+    "urls": [
+      "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261210&type=ALLBUT0999&response=json",
+      "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261211&type=ALLBUT0999&response=json",
+      "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F10&id=&response=json",
+      "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F11&id=&response=json"
+    ],
+    "ex_event_checks": [
+      "TWSE 2236 and 6994, TPEX 6725 on Dec 11. No overlap with the two Top20 portfolios or 0050. 6994 is in the broader matched set, so its raw quote change includes the ex-dividend effect. Complete corporate actions remain pending."
+    ],
+    "auction_probe": "FinMind free historical tick queries for 0050 and 3006 returned HTTP 400 upgrade required. No full-day shares were treated as opening shares.",
+    "checks": "Seven existing allocation tests passed locally. For the 28 union names, 5 synthetic volume fractions each under the registered allocation adapter respected the cash floor. No verified net NAV."
+  }
+}

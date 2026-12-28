@@ -1,0 +1,156 @@
+{
+  "status": "registered_pending_entry",
+  "source_ranking_commit": "8a1b8a88e0700bac3814d3fecb7d3222ab3df98b",
+  "research_only": true,
+  "signal_local_date": "2026-12-09",
+  "entry": "First official exchange open strictly AFTER both the registration commit timestamp and the end of the signal date in Asia/Taipei. No Dec 9 open. Verify auction price, capacity, eligibility and tradability; known unfilled allocations held in cash for cohort life, unknown fills NAV pending.",
+  "portfolio_reference_ntd": 10000000,
+  "accounting": "Equal initial target weights with fractional-share research assumption; four independent buy-and-hold cohorts; commissions per leg per side 0.00035625 with base minimum NTD20 assumed, 0.001 slippage each side. Sensitivities 0.0005/0.002 and full 0.001425 commission; sell tax 0.003 stocks and 0.001 for 0050 under current rules, reverify on exit. Limit each fill to 1% verified opening-auction volume, residual cash; cash earns zero. Keep gross dividends in cash or as receivables; replay other actions and delisting settlements. Mark raw prices, avoid duplicate dividends; publish net liquidation NAV and excess against both benchmarks. Missing receipts are unknown; no substitution or survivor renormalization.",
+  "horizons": "Close of verified trading sessions 21/63 counting entry session as 1, and first trading close on or after 12 calendar months from entry. Each cohort tracked separately; exits at verified executable prices with cost and liquidity adjustments; residual/unverified exits flagged.",
+  "portfolios": {
+    "value_quality": [
+      "TPEX/1593",
+      "TPEX/6265",
+      "TPEX/8390",
+      "TPEX/8927",
+      "TWSE/2248",
+      "TPEX/8299",
+      "TWSE/2451",
+      "TWSE/3006",
+      "TWSE/4967",
+      "TWSE/8271",
+      "TWSE/1307",
+      "TWSE/3617",
+      "TPEX/3217",
+      "TPEX/5351",
+      "TWSE/6177",
+      "TWSE/9946",
+      "TWSE/6924",
+      "TPEX/3303",
+      "TPEX/4973",
+      "TPEX/6903"
+    ],
+    "value_quality_momentum": [
+      "TWSE/3006",
+      "TPEX/6265",
+      "TPEX/5351",
+      "TWSE/4967",
+      "TPEX/4973",
+      "TWSE/2408",
+      "TWSE/6924",
+      "TWSE/8271",
+      "TPEX/8299",
+      "TWSE/2451",
+      "TPEX/6903",
+      "TWSE/2344",
+      "TPEX/6716",
+      "TWSE/4949",
+      "TWSE/6902",
+      "TPEX/6419",
+      "TWSE/6505",
+      "TWSE/7750",
+      "TWSE/2248",
+      "TPEX/1593"
+    ],
+    "matched_equal_weight": {
+      "source": "docs/evidence/meta-alpha-dec08-paired-factor-inputs.csv",
+      "commit": "8a1b8a88e0700bac3814d3fecb7d3222ab3df98b",
+      "blob": "e0a63a8cb74a06e2759033d2f2f50d9677319ece",
+      "filter": "status == ok",
+      "count": 1471
+    },
+    "etf": [
+      "TWSE/0050"
+    ]
+  },
+  "eligible_overlap": 12,
+  "observed_return": null,
+  "financial_review": {
+    "source_commit": "9b49a3b98f2b95aae79b4735b5cdde6f95c426ba",
+    "monetary_unit": "NTD thousands",
+    "source_pattern": "tw-market-data/fundamentals/{period}/{TWSE_or_TPEX}_{income_or_cashflow}.json",
+    "financials": [
+      {
+        "code": "3006",
+        "2025-Q3": {
+          "rev": 9768470,
+          "op": -628977,
+          "profit": -789564,
+          "cfo": 600059,
+          "capex": null
+        },
+        "2026-Q2": {
+          "rev": 21213118,
+          "op": 9427597,
+          "profit": 7968955,
+          "cfo": 10585892,
+          "capex": null
+        },
+        "2026-Q3": {
+          "rev": 43363345,
+          "op": 22577424,
+          "profit": 18728073,
+          "cfo": 22399426,
+          "capex": null
+        },
+        "cfo_to_profit": 1.196034744204596,
+        "single_q3_cfo_k": 11813534,
+        "single_q3_profit_k": 10759118
+      },
+      {
+        "code": "5351",
+        "2025-Q3": {
+          "rev": 2441822,
+          "op": -643527,
+          "profit": -634493,
+          "cfo": -411729,
+          "capex": null
+        },
+        "2026-Q2": {
+          "rev": 7634098,
+          "op": 2341259,
+          "profit": 2153954,
+          "cfo": 2236426,
+          "capex": null
+        },
+        "2026-Q3": {
+          "rev": 14425997,
+          "op": 5122802,
+          "profit": 4628952,
+          "cfo": 4675560,
+          "capex": null
+        },
+        "cfo_to_profit": 1.0100688017503745,
+        "single_q3_cfo_k": 2439134,
+        "single_q3_profit_k": 2474998
+      },
+      {
+        "code": "4967",
+        "2025-Q3": {
+          "rev": 14079501,
+          "op": 372116,
+          "profit": 295060,
+          "cfo": -220239,
+          "capex": null
+        },
+        "2026-Q2": {
+          "rev": 16633210,
+          "op": 5978387,
+          "profit": 4706349,
+          "cfo": -4583853,
+          "capex": null
+        },
+        "2026-Q3": {
+          "rev": 26772275,
+          "op": 10489838,
+          "profit": 8323940,
+          "cfo": -1738061,
+          "capex": null
+        },
+        "cfo_to_profit": -0.20880268238358277,
+        "single_q3_cfo_k": 2845792,
+        "single_q3_profit_k": 3617591
+      }
+    ]
+  }
+}
