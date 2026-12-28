@@ -161897,14 +161897,114 @@
     }
   ],
   "footwear_supply_chain_category": "footwear_manufacturing_and_direct_materials",
-  "attempted_at_utc": "2026-12-28T03:29:12.725683+00:00",
+  "attempted_at_utc": "2026-12-28T08:55:36.914615+00:00",
   "collection": {
-    "requested": 0,
+    "requested": 20,
     "succeeded": 0,
-    "errors": [],
-    "deferred_identity_conflicts": 323,
-    "offline_reconciled_after_rebase": true,
-    "conflicting_receipt_policy": "UPSTREAM_POINTER_PREFERRED"
+    "errors": [
+      {
+        "code": "6869",
+        "month": "2026-11",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6869",
+        "month": "2026-10",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6869",
+        "month": "2026-09",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6869",
+        "month": "2026-08",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6869",
+        "month": "2026-07",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6869",
+        "month": "2026-05",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6869",
+        "month": "2026-04",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6869",
+        "month": "2026-03",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6869",
+        "month": "2026-02",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6869",
+        "month": "2026-01",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-11",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-10",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-09",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-08",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-07",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-06",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-05",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-04",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-03",
+        "reason": "The read operation timed out"
+      },
+      {
+        "code": "6890",
+        "month": "2026-02",
+        "reason": "The read operation timed out"
+      }
+    ],
+    "deferred_identity_conflicts": 1,
+    "stopped": "SOURCE_OUTAGE_NO_ZERO_FILL"
   },
   "monthly_master_failures": []
 }
