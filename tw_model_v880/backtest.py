@@ -39,6 +39,7 @@ def event_return(snapshot,bars,signal_at,exit_at,actions):
 
 def _reviewed_windows(row, root, asof):
     """Read reviewed outcomes directly from a certificate's archived source."""
+    import datetime as dt
     import hashlib, json
     from pathlib import Path
     from .evidence import certify, verify_certificate_archives
@@ -72,6 +73,10 @@ def _reviewed_windows(row, root, asof):
         start, end = timestamp(window['signal_at']), timestamp(window['exit_at'])
         if not start < end <= cutoff or (previous and start <= previous):
             raise ValueError('FUTURE_OR_OVERLAPPING_WINDOW')
+        # At most one exchange session per Taiwan calendar date.
+        taipei = dt.timezone(dt.timedelta(hours=8))
+        if (end.astimezone(taipei).date()-start.astimezone(taipei).date()).days < 252:
+            raise ValueError('INSUFFICIENT_ELAPSED_DATES_FOR_252_SESSIONS')
         previous = end
         pair = (window['net_return'], window['benchmark_net_return'])
         if any(type(x) not in (int,float) or not math.isfinite(x) or x < -1 for x in pair):

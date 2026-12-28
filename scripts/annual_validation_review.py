@@ -274,7 +274,9 @@ def issuer_worklist(full, progress):
     rows = [r for r in full["all_market_research"] if r.get("rankable") is True
             and number(r["base"]["price_upside_pct"]) and r["base"]["price_upside_pct"] >= threshold]
     lookup = {(d["market"],d["code"]):d for d in progress["issuer_diagnostics"]}
-    if len(lookup) != len(progress["issuer_diagnostics"]) or len(rows) != progress["high_upside_research_candidates"]:
+    if (len(lookup) != len(progress["issuer_diagnostics"])
+            or len({(r["market"],r["code"]) for r in rows}) != len(rows)
+            or len(rows) != progress["high_upside_research_candidates"]):
         return unavailable
     queue = []
     for r in rows:

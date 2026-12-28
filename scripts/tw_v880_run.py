@@ -134,7 +134,8 @@ def run(data_dir,asof,target_date,out_dir=None,variant='current-information'):
       f"僅符合A+價格門檻的研究情境：{diagnostics['price_only_Aplus_threshold_count']}檔。",
       f"認證流程尚未完成；已認證{len(formal)}檔，不能據此判定全市場符合條件的公司總數。"
       if diagnostics['blocking_reasons'] else '以上認證統計僅適用本次已追蹤母體。',
-      '共同及流程缺口：'+('、'.join(diagnostics['blocking_reasons']) or '無未決流程缺口')+'。','']
+      f"個股已覆核報酬期間涵蓋 {backtest['reviewed_issuers']}/{backtest['comparable_issuers']} 家可比較公司。個股結果不代表整體投資組合績效。",
+      '共同及流程缺口：' +('、'.join(diagnostics['blocking_reasons']) or '無未決流程缺口')+'。','']
     if price_freshness["equity_source_may_be_stale"]:
         report[3:3]=[
             "⚠️ **收盤參考價可能落後**：截至估計形成時間，尚有 "+

@@ -86,3 +86,18 @@ class Reviewed(unittest.TestCase):
         self.assertEqual(result['first20'][0],'1020')
         progress['estimate_vintage']='stale'
         self.assertEqual(issuer_worklist(full,progress)['queue'],[])
+
+    def test_review_pack_carries_source_role(self):
+        from scripts.v891_gate_certification import validate_review_pack
+        from tw_model_v880.evidence import timestamp, certify
+        gates=self.row['gates']
+        for g in gates.values():
+            g.update(method='Check all synthetic windows',review_completed=True,
+                     reviewer_id='fixture',review_note='Synthetic source contract check',
+                     source_identity_reviewed=True)
+        pack=dict(code='1234',financial_period='2026-Q3',gates=gates)
+        verified=validate_review_pack(pack,Path('1234.json'),self.root,timestamp(ASOF),'2026-Q3')
+        self.row['gates']=verified['gates']
+        self.row['certification']=certify('1234',50,None,verified['gates'],ASOF,'2026-Q3')
+        self.assertEqual(self.status()['reviewed_issuers'],1)
+        self.assertFalse(self.row['certification']['formal_Aplus'])

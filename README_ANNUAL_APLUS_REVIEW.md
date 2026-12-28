@@ -41,3 +41,18 @@ python scripts/annual_validation_review.py --data-root tw-market-data --historic
 該模式只輸出本地診斷，不能自動認證來源或發布衍生資料。合法資料商專案、原始報告、證據清單、日曆、每期完整持倉與交割資料須獨立受審；摘要數字本身不代表認證。需保留原始規則和每期回測選股／報酬證據，不因缺窗或供應商限制修改勝率分母。若新策略不通過，不重新用相同歷史結果挑參來湊 A+。
 
 日常機器結果僅為研究審查進度；舊 60 窗推論與個股正式認證仍獨立。預先鎖定規則的唯一目標是以成熟現成歷史資料完成可實際審核的證據，不是承諾 2027 年獲利。
+
+## 個股回測結果與前 20 家覆核清單
+
+主流程在估值後讀取本期有效的個股認證。只有公告時點和樣本外驗證兩項都經覆核通過時，才讀取該公司已簽認的報酬檔。認證資料仍走既有的 `evidence/v880/review_packs` 審查、檔案雜湊與來源查驗流程。單獨放入下載檔、供應商摘要或年度成績不能通過這兩項判定。沒有調整 13 項門檻及價格條件。
+
+在 `out_of_sample_validation.sources` 內，將唯一一份經人工審核的逐期淨報酬 JSON 標記為 `role=reviewed_net_windows`。檔案採以下欄位。
+
+- `schema=REVIEWED_PIT_WINDOWS_V1`、`issuer`、`financial_period` 和本期估值的 `forecast_method_sha256`。
+- `benchmark=0050`、`holding_sessions=252`。人工須查核實際交易日及可成交紀錄。程式檢查最短日曆跨度，不能單靠日曆跨度證明交易日完整。
+- 審查人確認後提供 `frozen_before_signal`、`historical_universe_verified`、`fees_tax_slippage_included`、`corporate_actions_verified`、`complete_outcomes_including_losses`。任一項未確認就不納入統計。
+- `windows` 依序列出所有不重疊期間。每期提供含時區的 `signal_at` 和 `exit_at`，以及小數形式的 `net_return` 與 `benchmark_net_return`。最後退出時間不得晚於該檔案可得日。核對原件、完整性和費用仍需人工審核。
+
+在 `rankings/v880_validation.json` 的 `backtest` 檢查逐檔結果及拒收原因。未全數涵蓋可比較公司時，`performance` 保持空值。即使全部涵蓋也只列個股算術平均和相對 0050 勝出期數，不推算投資組合勝率。個股正式分級另按有效證書決定，新增欄位只影響統計報告。
+
+執行 `python scripts/annual_validation_review.py --data-root tw-market-data` 後，在 `rankings/annual_validation_review_latest.json` 的 `issuer_worklist` 查看全部價格達標公司及前 20 家逐關缺件。依既有阻擋項目、內部人警示、通過數、已收集來源數、預估價差與代號排序。已阻擋或無待審項目者不進前 20 家。跨版本或清單不一致時不發出工作清單。這個順序只分配查核工作。
