@@ -60,6 +60,8 @@ on:
       - 'scripts/lean_value_inputs.py'
       - 'scripts/annual_validation_review.py'
       - 'tests/test_annual_validation_review.py'
+      - 'scripts/six_check_review.py'
+      - 'tests/test_six_check_review.py'
       - 'tests/test_pit_connection.py'
       - 'tests/test_lean_value_inputs.py'
       - 'scripts/expected_returns.py'
@@ -176,6 +178,8 @@ on:
       - 'scripts/lean_value_inputs.py'
       - 'scripts/annual_validation_review.py'
       - 'tests/test_annual_validation_review.py'
+      - 'scripts/six_check_review.py'
+      - 'tests/test_six_check_review.py'
       - 'tests/test_pit_connection.py'
       - 'tests/test_lean_value_inputs.py'
       - 'scripts/expected_returns.py'
@@ -322,7 +326,7 @@ jobs:
           python -m unittest -v tests.test_expected_returns tests.test_expected_return_readiness
           python -m unittest -v tests.test_prospective_drawdown_challenge
           python -m unittest -v tests.test_v8b8_buy_decision_shadow
-          python -m unittest -v tests.test_current_research_screens tests.test_tpex_research_liquidity tests.test_return_model_search tests.test_lean_value_inputs tests.test_annual_validation_review tests.test_pit_connection
+          python -m unittest -v tests.test_current_research_screens tests.test_tpex_research_liquidity tests.test_return_model_search tests.test_lean_value_inputs tests.test_annual_validation_review tests.test_pit_connection tests.test_six_check_review
           python -m unittest -v tests.test_historical_pit_admission tests.test_historical_pit_readiness
           python -m unittest -v tests.test_sec_pit_intake tests.test_sec_api_intake tests.test_issuer_earnings_intake tests.test_issuer_pdf_originals
           python -m unittest -v tests.test_v8a8_forward_top30_0050
@@ -376,7 +380,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: annual-research-diagnostic
-          path: tw-market-data/rankings/annual_validation_review_latest.json
+          path: |
+            tw-market-data/rankings/annual_validation_review_latest.json
+            tw-market-data/rankings/six_check_review_latest.md
           if-no-files-found: error
           retention-days: 30
       - name: Prepare SHA-verified 2317 eight-quarter auditor review locations without a PASS
