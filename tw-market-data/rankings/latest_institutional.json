@@ -1,8 +1,8 @@
 {
   "schema": "V810_INSTITUTIONAL_RESEARCH_CONTROLS",
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-29T04:30:23.737094+08:00",
-  "report_observed_at": "2026-12-28T20:32:17.544141+00:00",
+  "estimate_vintage": "2026-12-29T05:01:54.361784+08:00",
+  "report_observed_at": "2026-12-28T21:03:18.776744+00:00",
   "asof_price_date": "2026-12-28",
   "source_model_sha256": "2b215d426502b63cacf5d42b7e954992ca364501c430826630bd0d88807d6d47",
   "policy_sha256": "3f378fb673213f6178983a4698ed80c7e5a8c5b62e82192a85eea1c6a3b0b493",
@@ -1980,11 +1980,14 @@
         }
       },
       "liquidity": {
-        "status": "MULTI_SESSION_TURNOVER_SOURCE_MISSING",
-        "median20_turnover_ntd": null,
+        "status": "TWENTY_SESSION_TURNOVER_PROXY_NOT_EXECUTION_REVIEW",
+        "sessions": 20,
+        "first_date": "2026-11-30",
+        "last_date": "2026-12-28",
+        "median20_turnover_ntd": 2853313314.5,
         "spread_and_exit_verified": false
       },
-      "capacity_weight_at_reference_capital": null,
+      "capacity_weight_at_reference_capital": 1.0,
       "formal_Aplus": false,
       "risk_profile": {
         "status": "REVIEWED_COMMON_RISK_AND_STRESS_PROFILE_MISSING"
@@ -2000,8 +2003,11 @@
       "common_risk_tags": null,
       "reviewed_stress_loss_fraction": null,
       "execution_review": {
-        "status": "MULTI_SESSION_TURNOVER_SOURCE_MISSING",
-        "median20_turnover_ntd": null,
+        "status": "TWENTY_SESSION_TURNOVER_PROXY_NOT_EXECUTION_REVIEW",
+        "sessions": 20,
+        "first_date": "2026-11-30",
+        "last_date": "2026-12-28",
+        "median20_turnover_ntd": 2853313314.5,
         "spread_and_exit_verified": false
       }
     },
@@ -4944,7 +4950,6 @@
         "reasons": [
           "FORMAL_QUALITY_NOT_COMPLETE",
           "EXECUTION_REVIEW_MISSING",
-          "MEDIAN20_TURNOVER_MISSING",
           "COMMON_RISK_EXPOSURES_UNREVIEWED",
           "POSITIVE_REVIEWED_STRESS_LOSS_REQUIRED"
         ]
@@ -8437,7 +8442,7 @@
   },
   "benchmark_validation": {
     "schema": "TOP30_VS_TAIEX_TR_V1",
-    "observed_at": "2026-12-28T20:32:17.544141+00:00",
+    "observed_at": "2026-12-28T21:03:18.776744+00:00",
     "benchmark_id": "TAIEX_TR",
     "trials": [
       {
