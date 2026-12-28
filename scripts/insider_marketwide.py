@@ -580,6 +580,65 @@ def build_ranking(base, months, master):
             "footwear_supply_chain_watchlist": footwear_watchlist,
             "footwear_supply_chain_category": "footwear_manufacturing_and_direct_materials"}
 
+def rolling_signal(months, trades, shares):
+    """Missing months do not add zeroes. Percent thresholds use exact shares."""
+    missing = [m for m in months if m not in trades]
+    if len(months) != 12 or missing or not shares or shares <= 0:
+        return dict(grade=None, net_pct=None, missing=missing)
+    buy = sum(trades[m][0] for m in months)
+    sell = sum(trades[m][1] for m in months)
+    net = [trades[m][0] - trades[m][1] for m in months]
+    total = buy - sell
+    grade = next((g for bp, g in [(300, "S+"), (200, "S"), (100, "A+"),
+                                  (50, "A"), (10, "B")]
+                  if total * 10000 >= shares * bp),
+                 "C" if total > 0 else "D" if total < 0 else "NEUTRAL")
+    streak = longest = 0
+    for value in net:
+        streak = streak + 1 if value > 0 else 0
+        longest = max(longest, streak)
+    return dict(grade=grade, net_pct=100 * total / shares,
+                buy_shares=buy, sell_shares=sell, issued_shares=shares,
+                net_3m_pct=100 * sum(net[-3:]) / shares,
+                accelerating=sum(net[-3:]) > max(0, sum(net[-6:-3])),
+                positive_months=sum(v > 0 for v in net),
+                longest_streak=longest, current_streak=streak)
+
+
+def rolling_report(base, months, master):
+    rows = {}
+    for code, info in master.items():
+        trades = {}
+        for m in months:
+            row = get_json(base / "detail" / m / (code + ".json"))
+            if verified_detail_receipt(base, m, code, row):
+                trades[m] = row["buy_shares"], row["sell_shares"]
+        rows[code] = rolling_signal(months, trades, info.get("issued_shares"))
+    ranked = sorted((c for c in rows if rows[c]["grade"] and rows[c]["net_pct"] > 0),
+                    key=lambda c: (-rows[c]["net_pct"], -rows[c]["net_3m_pct"], c))
+    return dict(months=months, rows=rows, ranked=ranked,
+                eligible=sum(r["grade"] is not None for r in rows.values()),
+                research_only=True, formal_weight=0,
+                identity_and_cost="UNVERIFIED", backtest="PENDING_MATURE_PIT_COHORTS")
+
+
+def rolling_markdown(report):
+    rows = report["rows"]
+    lines = ["", "## 近12個月內部人淨買進（研究用）", "",
+             f'{report["months"][0]} 至 {report["months"][-1]}，完整 {report["eligible"]}/{len(rows)} 家。',
+             "依淨買進占期末股本排序，同率先看近3個月。訊號分級與正式A+無關。未核實個人身分、成本及資金來源。",
+             "", "|股票|訊號|淨買張數|占股本|近3月|淨買月數|最長連買|",
+             "|---|---|---:|---:|---:|---:|---:|"]
+    for code in dict.fromkeys(report["ranked"][:30] + ["8390", "8341", "9802", "6206", "2376", "2330"]):
+        r = rows.get(code)
+        if not r or r["grade"] is None:
+            lines.append(f"|{code}|待補資料|—|—|—|—|—|")
+            continue
+        lines.append(f'|{code}|{r["grade"]}|{(r["buy_shares"]-r["sell_shares"])/1000:g}|'
+                     f'{r["net_pct"]:.4f}%|{r["net_3m_pct"]:.4f}%|{r["positive_months"]}|{r["longest_streak"]}|')
+    return lines
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--base", default=str(BASE))
@@ -638,6 +697,14 @@ def main():
                   "positive_buy_observed_sample_top100": [], "positive_buy_complete_sample_top100": [],
                   "observed_selling_issuer_count": 0, "positive_sell_observed_sample_top100": [],
                   "positive_sell_complete_sample_top100": [], "all_observed_selling": []}
+    if args.months is None and months and today == dt.datetime.now(TW).date():
+        window = months_ending(today, 12)
+        extra = [m for m in window if m not in months]
+        spare = args.max_details - state["requested"]
+        if extra and master and spare > 0 and not state.get("stopped") and not args.rebuild_only:
+            state["rolling_backfill"] = capture_details(
+                base, extra, master, spare, args.gap, deadline=deadline)
+        result["rolling_net_12m"] = rolling_report(base, window, master)
     result["attempted_at_utc"] = dt.datetime.now(dt.timezone.utc).isoformat()
     result["collection"] = state
     result["monthly_master_failures"] = failures
@@ -677,6 +744,8 @@ def main():
     for rec in result.get("footwear_supply_chain_watchlist", []):
         md.append(f"|{rec['code']}|{rec['observed_month_count']}/{rec['expected_ytd_month_count']}|"
                   f"{rec['buy_lots']:,.3f}|{rec['sell_lots']:,.3f}|{rec['status']}|")
+    if "rolling_net_12m" in result:
+        md.extend(rolling_markdown(result["rolling_net_12m"]))
     atomic(ROOT / "tw-market-data" / "rankings" / "insider_marketwide_latest.md",
            ("\n".join(md) + "\n").encode("utf-8"))
     print(json.dumps({"status": result["status"], "issuers": len(master),
@@ -687,3 +756,4 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
