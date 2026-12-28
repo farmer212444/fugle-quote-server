@@ -492,6 +492,55 @@ class MarketwideInsiderTests(unittest.TestCase):
             self.assertEqual(pending_peer["status"], "PARTIAL_SCOPE_NO_BUY_OBSERVED_NOT_ZERO")
 
 
+class RollingTests(unittest.TestCase):
+    def test_thresholds_missing_and_net(self):
+        from scripts.insider_marketwide import rolling_signal
+        months = months_ending(dt.date(2026, 12, 29), 12)
+        self.assertEqual(months[0], "2025-12")
+        trades = dict.fromkeys(months, (0, 0))
+        for n, grade in [(300,"S+"),(200,"S"),(100,"A+"),(50,"A"),(10,"B"),
+                         (1,"C"),(0,"NEUTRAL"),(-1,"D")]:
+            trades[months[-1]] = (301+n, 301)
+            self.assertEqual(rolling_signal(months, trades, 10000)["grade"], grade)
+        del trades[months[0]]
+        self.assertIsNone(rolling_signal(months, trades, 10000)["net_pct"])
+
+    def test_archive_and_streak(self):
+        from scripts.insider_marketwide import rolling_report
+        months = months_ending(dt.date(2026, 12, 29), 12)
+        master = {"9802": {"issued_shares": 1000000}, "8390": {"issued_shares": 10000}}
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            for m in months:
+                path = base / "detail" / m / "9802.json"
+                raw = body([row(buy=1000 if m == months[5] else 3000, other_in=9000)])
+                rec = save_original(path, raw, "test", m)
+                put_json(path, dict(rec, **parse_detail(raw), code="9802", month=m))
+            report = rolling_report(base, months, master)
+            self.assertEqual(report["ranked"], ["9802"])
+            r = report["rows"]["9802"]
+            self.assertEqual((r["buy_shares"], r["longest_streak"], r["positive_months"]),
+                             (34000, 6, 11))
+            (path.parent / rec["raw_archive"]).write_bytes(b"broken")
+            self.assertEqual(rolling_report(base, months, master)["eligible"], 0)
+
+    def test_only_post_snapshot_entry_and_complete_prices(self):
+        from scripts.insider_net_study import study
+        day = dt.date(2026,12,29)
+        rows = {c: dict(grade=g, net_pct=v, net_3m_pct=v, longest_streak=0)
+                for c,g,v in [("a","S",2),("b","D",-1)]}
+        snap = dict(attempted_at_utc="2026-12-28T18:00:00+00:00",
+                    rolling_net_12m=dict(eligible=2, months=months_ending(day,12), rows=rows))
+        prices = {day: {}, day+dt.timedelta(days=1): {"a":100,"b":100},
+                  dt.date(2027,3,30): {"a":120,"b":100}}
+        self.assertAlmostEqual(study([snap,snap],prices)[0]["excess"],0.1)
+        stamp = dt.datetime.fromisoformat(snap["attempted_at_utc"])
+        scores = {stamp: {"a": 1, "b": 2}}
+        self.assertIn("blend20", [x["group"] for x in study([snap],prices,scores)])
+        del prices[dt.date(2027,3,30)]["b"]
+        self.assertEqual(study([snap],prices)[0]["status"],"INCOMPLETE_PRICES")
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -504,3 +553,4 @@ class HolderSpacingTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "COLLISION"):
                 parse_detail(body([a,row(name=b[1])]))
             self.assertEqual(parse_detail(body([a,row(name="Other")]))["buy_shares"], buy+3000)
+
