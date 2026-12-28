@@ -16,7 +16,9 @@ from scripts.run_research_pipeline import atomic_json
 
 FILING_GATES=frozenset(('original_eight_quarter_statements','cash_and_working_capital',
                        'nonoperating_components','auditor_scope','point_in_time'))
-WATCHLIST=frozenset(('2330','2317','6206','9802'))
+FOCUS_ORDER=('2317','6206','2330','2376','9802')
+WATCHLIST=frozenset(FOCUS_ORDER)
+FOCUS_PRIORITY={code:i for i,code in enumerate(FOCUS_ORDER)}
 # Prioritize work that can actually advance with already archived issuer originals.
 # A review-pending label or share/turnover mirror does not establish a
 # complete issuer original, let alone permission to issue a formal PASS.
@@ -169,7 +171,8 @@ def build_queue(progress,research,sec_archive=None):
                          formal_Aplus=row['formal_Aplus']))
     # Existing focus first, then no known FAIL and the most completed evidence.
     # Upside breaks ties; it never overrides the source or quality requirements.
-    jobs.sort(key=lambda row:(not row['watchlist_focus'],bool(row['failed_gates']),
+    jobs.sort(key=lambda row:(not row['watchlist_focus'],FOCUS_PRIORITY.get(row['code'],len(FOCUS_ORDER)),
+                              bool(row['failed_gates']),
                               -row['passed_gate_count'],
                               -(row['research_upside_pct'] if row['research_upside_pct'] is not None else -float('inf')),
                               row['market'],row['code']))
