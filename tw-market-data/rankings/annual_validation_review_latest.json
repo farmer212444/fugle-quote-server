@@ -1,7 +1,7 @@
 {
   "schema": "LEAN_ANNUAL_REVIEW_V2",
   "asof_price_date": "2026-12-28",
-  "source_observed_at": "2026-12-28T21:56:45.555988+00:00",
+  "source_observed_at": "2026-12-28T22:47:31.541868+00:00",
   "previous_60_window_inference_policy_overridden": false,
   "external_historical_replay_status": "AWAITING_AUTHORIZED_PIT_PROVIDER_AND_REVIEW",
   "historical_replay_is_true_prospective_oos": false,
@@ -208,7 +208,7 @@
   },
   "issuer_worklist": {
     "status": "REVIEW_QUEUE_ONLY",
-    "estimate_vintage": "2026-12-29T05:55:37.399390+08:00",
+    "estimate_vintage": "2026-12-29T06:46:25.759547+08:00",
     "asof_price_date": "2026-12-28",
     "price_threshold_pct": 30.0,
     "candidate_count": 213,
@@ -10755,8 +10755,220 @@
         "BELOW": 12,
         "UNKNOWN": 0
       }
-    }
+    },
+    "active_review_codes": [
+      "2605",
+      "1904",
+      "2027",
+      "1736",
+      "8473"
+    ],
+    "first20_reference_only": true
   },
   "issuer_backtest_status": "BLOCKED_MISSING_PIT_HISTORY",
-  "issuer_estimate_vintage": "2026-12-29T05:55:37.399390+08:00"
+  "issuer_estimate_vintage": "2026-12-29T06:46:25.759547+08:00",
+  "six_check_review": {
+    "schema": "SIX_CHECK_REVIEW_V1",
+    "asof_price_date": "2026-12-28",
+    "estimate_vintage": "2026-12-29T06:46:25.759547+08:00",
+    "strategy_status": "AWAITING_FIRST_PROSPECTIVE_OUTCOME",
+    "status": "REVIEW_ONLY",
+    "rows": [
+      {
+        "outstanding": [
+          "核對原始財報、附註及會計師核閱範圍",
+          "拆出匯兌、處分與減損，重算經常性獲利",
+          "核對短債、營運資金、可轉債及稀釋股數",
+          "檢查買賣價差、部位參與率及退出天數"
+        ],
+        "code": "2605",
+        "market": "TWSE",
+        "name": "新興",
+        "checks": {
+          "財報可信度": "PENDING",
+          "獲利品質": "PENDING",
+          "現金流": "PASS",
+          "財務安全": "PENDING",
+          "估值價差": "PASS",
+          "流動性": "PENDING"
+        },
+        "passed": 2,
+        "candidate": false,
+        "exceptions": [],
+        "warnings": [
+          "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+          "CYCLICAL_OR_PROJECT_DELIVERY_REQUIRES_COMPANY_BRIDGE",
+          "MANAGEMENT_DELIVERY_UNVERIFIED",
+          "INSIDER_IDENTITY_OR_COVERAGE_UNVERIFIED",
+          "VALUATION_ASSUMPTIONS_REQUIRE_REVIEW"
+        ],
+        "ocf_to_net_income": 1.1995242102537544,
+        "price_upside_pct": 62.4891394475175,
+        "adv20_ntd": 62300020.5,
+        "volume_check": "PASS",
+        "exit_check": "PENDING",
+        "bear_upside_pct": -26.630332220212438,
+        "dividend_in_price_upside": false,
+        "legacy_formal_Aplus": false
+      },
+      {
+        "outstanding": [
+          "核對原始財報、附註及會計師核閱範圍",
+          "拆出匯兌、處分與減損，重算經常性獲利",
+          "核對短債、營運資金、可轉債及稀釋股數",
+          "檢查買賣價差、部位參與率及退出天數"
+        ],
+        "code": "1904",
+        "market": "TWSE",
+        "name": "正隆",
+        "checks": {
+          "財報可信度": "PENDING",
+          "獲利品質": "PENDING",
+          "現金流": "PASS",
+          "財務安全": "PENDING",
+          "估值價差": "PASS",
+          "流動性": "PENDING"
+        },
+        "passed": 2,
+        "candidate": false,
+        "exceptions": [],
+        "warnings": [
+          "BELOW_12M_SINGLE_DAY_TURNOVER_RESEARCH_ONLY_REQUIRES_EXIT_CAPACITY_REVIEW",
+          "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+          "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST",
+          "MANAGEMENT_DELIVERY_UNVERIFIED",
+          "INSIDER_IDENTITY_OR_COVERAGE_UNVERIFIED",
+          "VALUATION_ASSUMPTIONS_REQUIRE_REVIEW"
+        ],
+        "ocf_to_net_income": 1.8466820754317108,
+        "price_upside_pct": 58.733046759577846,
+        "adv20_ntd": 19067602.0,
+        "volume_check": "PASS",
+        "exit_check": "PENDING",
+        "bear_upside_pct": -22.619544409705593,
+        "dividend_in_price_upside": false,
+        "legacy_formal_Aplus": false
+      },
+      {
+        "outstanding": [
+          "核對原始財報、附註及會計師核閱範圍",
+          "拆出匯兌、處分與減損，重算經常性獲利",
+          "核對短債、營運資金、可轉債及稀釋股數",
+          "檢查買賣價差、部位參與率及退出天數"
+        ],
+        "code": "2027",
+        "market": "TWSE",
+        "name": "大成鋼",
+        "checks": {
+          "財報可信度": "PENDING",
+          "獲利品質": "PENDING",
+          "現金流": "PASS",
+          "財務安全": "PENDING",
+          "估值價差": "PASS",
+          "流動性": "PENDING"
+        },
+        "passed": 2,
+        "candidate": false,
+        "exceptions": [],
+        "warnings": [
+          "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+          "CYCLICAL_OR_PROJECT_DELIVERY_REQUIRES_COMPANY_BRIDGE",
+          "MANAGEMENT_DELIVERY_UNVERIFIED",
+          "INSIDER_IDENTITY_OR_COVERAGE_UNVERIFIED",
+          "VALUATION_ASSUMPTIONS_REQUIRE_REVIEW"
+        ],
+        "ocf_to_net_income": 0.99976871778586,
+        "price_upside_pct": 47.29654150676117,
+        "adv20_ntd": 368510627.0,
+        "volume_check": "PASS",
+        "exit_check": "PENDING",
+        "bear_upside_pct": -1.0936162503585423,
+        "dividend_in_price_upside": false,
+        "legacy_formal_Aplus": false
+      },
+      {
+        "outstanding": [
+          "核對原始財報、附註及會計師核閱範圍",
+          "拆出匯兌、處分與減損，重算經常性獲利",
+          "核對短債、營運資金、可轉債及稀釋股數",
+          "檢查買賣價差、部位參與率及退出天數"
+        ],
+        "code": "1736",
+        "market": "TWSE",
+        "name": "喬山",
+        "checks": {
+          "財報可信度": "PENDING",
+          "獲利品質": "PENDING",
+          "現金流": "PASS",
+          "財務安全": "PENDING",
+          "估值價差": "PASS",
+          "流動性": "PENDING"
+        },
+        "passed": 2,
+        "candidate": false,
+        "exceptions": [],
+        "warnings": [
+          "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+          "CYCLICAL_SECTOR_RESEARCH_ONLY_PE_UNCHANGED_PENDING_BACKTEST",
+          "MANAGEMENT_DELIVERY_UNVERIFIED",
+          "INSIDER_IDENTITY_OR_COVERAGE_UNVERIFIED",
+          "VALUATION_ASSUMPTIONS_REQUIRE_REVIEW"
+        ],
+        "ocf_to_net_income": 1.3154993911077293,
+        "price_upside_pct": 65.49056474558839,
+        "adv20_ntd": 28480660.0,
+        "volume_check": "PASS",
+        "exit_check": "PENDING",
+        "bear_upside_pct": -4.130874229453729,
+        "dividend_in_price_upside": false,
+        "legacy_formal_Aplus": false
+      },
+      {
+        "outstanding": [
+          "核對原始財報、附註及會計師核閱範圍",
+          "拆出匯兌、處分與減損，重算經常性獲利",
+          "核對短債、營運資金、可轉債及稀釋股數",
+          "檢查買賣價差、部位參與率及退出天數"
+        ],
+        "code": "8473",
+        "market": "TWSE",
+        "name": "山林水",
+        "checks": {
+          "財報可信度": "PENDING",
+          "獲利品質": "PENDING",
+          "現金流": "PASS",
+          "財務安全": "PENDING",
+          "估值價差": "PASS",
+          "流動性": "PENDING"
+        },
+        "passed": 2,
+        "candidate": false,
+        "exceptions": [],
+        "warnings": [
+          "CURRENT_DETAIL_IS_OFFICIAL_BATCH_SUMMARY_NOT_ORIGINAL_ISSUER_NOTES",
+          "MANAGEMENT_DELIVERY_UNVERIFIED",
+          "INSIDER_IDENTITY_OR_COVERAGE_UNVERIFIED",
+          "VALUATION_ASSUMPTIONS_REQUIRE_REVIEW"
+        ],
+        "ocf_to_net_income": 1.5479465976114213,
+        "price_upside_pct": 100.22171260034409,
+        "adv20_ntd": 12045175.5,
+        "volume_check": "PASS",
+        "exit_check": "PENDING",
+        "bear_upside_pct": -19.34940266684165,
+        "dividend_in_price_upside": false,
+        "legacy_formal_Aplus": false
+      }
+    ],
+    "candidates": [],
+    "ready_for_formal_review": [],
+    "formal_Aplus_created": 0,
+    "automatic_deployment": false,
+    "deferred": 0,
+    "checks": {
+      "PASS": 10,
+      "PENDING": 20,
+      "FAIL": 0
+    }
+  }
 }
