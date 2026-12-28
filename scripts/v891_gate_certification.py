@@ -144,6 +144,8 @@ def validate_review_pack(pack, path, data_root, cutoff, financial_period):
                 raise ValueError("REVIEW_SOURCE_NOT_PUBLISHED_AT_SIGNOFF")
             cert_sources.append(dict(url=url,sha256=sha,origin_authenticated=True,
                                      archive_path=file_path,available_at=src["available_at"]))
+            if name=="out_of_sample_validation" and src.get("role")=="reviewed_net_windows":
+                cert_sources[-1]["role"]="reviewed_net_windows"
         assembled[name]=dict(
             issuer=code,financial_period=financial_period,status=status,
             reason=item["review_note"].strip(),method=item["method"].strip(),

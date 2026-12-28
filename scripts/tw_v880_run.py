@@ -87,7 +87,7 @@ def run(data_dir,asof,target_date,out_dir=None,variant='current-information'):
     primary=[r for r in broad if r.get('original_current_issuer_numeric_checked')]
     evidence_priority=build_research_priority(broad,cal)
     formal=sorted([r for r in rows if r.get('formal_Aplus')],key=lambda r:r['base']['price_upside_pct'],reverse=True)
-    aq=[r for r in formal if r['formal_Aplusplus']];backtest=live_backtest_status(data.evidence)
+    aq=[r for r in formal if r['formal_Aplusplus']];backtest=live_backtest_status(rows,root=data_dir,asof=asof)
     pending=[dict(code=r['code'],name=r.get('name'),status=r['status'],pending_gates=r.get('certification',{}).get('gates_pending',[])) for r in rows if not r.get('formal_Aplus')]
     dependencies=runtime_dependencies()
     result=dict(model=VERSION,model_code_sha256=code_fingerprint(),runtime_dependencies=dependencies,strategy_variant=variant,
