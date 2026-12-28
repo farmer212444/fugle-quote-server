@@ -264,6 +264,58 @@ def research_lane(report, review, full):
                 screened_count=len(keys))
 
 
+def issuer_worklist(full, progress):
+    """Prioritize source review. No eligibility or valuation edits."""
+    unavailable = dict(status="WAITING_FOR_MATCHED_GATE_REPORT", first20=[], queue=[])
+    if (not full.get("estimate_vintage") or not full.get("asof_price_date")
+            or any(full.get(k) != progress.get(k) for k in ("model","estimate_vintage","asof_price_date"))):
+        return unavailable
+    threshold = full["policy"]["Aplus_price_upside_pct"]
+    rows = [r for r in full["all_market_research"] if r.get("rankable") is True
+            and number(r["base"]["price_upside_pct"]) and r["base"]["price_upside_pct"] >= threshold]
+    lookup = {(d["market"],d["code"]):d for d in progress["issuer_diagnostics"]}
+    if (len(lookup) != len(progress["issuer_diagnostics"])
+            or len({(r["market"],r["code"]) for r in rows}) != len(rows)
+            or len(rows) != progress["high_upside_research_candidates"]):
+        return unavailable
+    queue = []
+    for r in rows:
+        diag = lookup.get((r["market"], r["code"]))
+        if not diag or diag["financial_period"] != r["financial_period"]:
+            return unavailable
+        cert = r["certification"]
+        pending = cert["gates_pending"]
+        if (set(pending) != set(diag["still_pending_gates"])
+                or set(cert["gates_passed"]) != set(diag["formally_passed_gates"])
+                or set(cert["gates_failed"]) != set(diag["formally_failed_gates"])):
+            return unavailable
+        stages = diag["gate_stage"]
+        if set(pending) - stages.keys():
+            return unavailable
+        priority = ["original_eight_quarter_statements","cash_and_working_capital",
+                    "fully_diluted_shares","forecast_bridge","tradability"]
+        needs = sorted(pending, key=lambda k:priority.index(k) if k in priority else len(priority))
+        blocked = bool(r.get("recommendation_blocked") or cert["gates_failed"])
+        sell = bool((r.get("insider_sell_overlay") or {}).get("needs_manual_review"))
+        queue.append(dict(code=r["code"], name=r["name"], market=r["market"],
+                          blocked=blocked, insider_review=sell, pending=needs,
+                          failed=cert["gates_failed"], passed_count=len(cert["gates_passed"]),
+                          sources_captured=sum(stages[k]["stage"]=="SOURCE_CAPTURED" for k in needs),
+                          upside_pct=r["base"]["price_upside_pct"],
+                          next_gate=needs[0] if needs else None,
+                          next_action=stages[needs[0]]["reason"] if needs else None))
+    queue.sort(key=lambda x:(x["blocked"], x["insider_review"], -x["passed_count"],
+                             -x["sources_captured"], -x["upside_pct"], x["code"]))
+    eligible = [x for x in queue if not x["blocked"] and x["pending"]]
+    return dict(status="REVIEW_QUEUE_ONLY", estimate_vintage=full["estimate_vintage"],
+                asof_price_date=full["asof_price_date"], price_threshold_pct=threshold,
+                candidate_count=len(queue), queue=queue, first20=[x["code"] for x in eligible[:20]],
+                first20_checks=[dict(code=x["code"],checks=[
+                    dict(gate=k,stage=v["stage"],reason=v["reason"],required=v["required_evidence"])
+                    for k,v in lookup[(x["market"],x["code"])]["gate_stage"].items()
+                    if k in x["pending"]]) for x in eligible[:20]])
+
+
 def run(root):
     root = Path(root)
     source = root / "rankings/latest_return_model_search.json"
@@ -273,10 +325,14 @@ def run(root):
     report["input_horizons"] = [h.get("holding_sessions") for h in data.get("horizon_reports", [])]
     model = source.with_name("v880_full_results.json.gz")
     full = {}
-    if model.exists() and data.get("parameter_count") == 1:
+    if model.exists():
         with gzip.open(model, "rt", encoding="utf-8") as stream:
             full = json.load(stream)
     report["research_only"] = research_lane(data, report, full)
+    progress = source.with_name("v891_gate_progress.json")
+    report["issuer_worklist"] = issuer_worklist(full, json.loads(progress.read_text()) if progress.exists() else {})
+    report["issuer_backtest_status"] = full.get("backtest", {}).get("status")
+    report["issuer_estimate_vintage"] = full.get("estimate_vintage")
     target = root / "rankings/annual_validation_review_latest.json"
     target.parent.mkdir(parents=True, exist_ok=True)
     temporary = target.with_suffix(".tmp")
@@ -298,4 +354,4 @@ if __name__ == "__main__":
                        json.loads(Path(args.historical_summary).read_text()))
     else:
         report = run(args.data_root)
-    print(json.dumps(report, ensure_ascii=False, allow_nan=False))
+    print(json.dumps({k:v for k,v in report.items() if k != "issuer_worklist"}, ensure_ascii=False, allow_nan=False))
