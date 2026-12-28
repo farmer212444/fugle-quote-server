@@ -316,6 +316,41 @@ def issuer_worklist(full, progress):
                     if k in x["pending"]]) for x in eligible[:20]])
 
 
+def cash_review(report, review):
+    """Reuse the exact fixed screen, without changing review order or certification."""
+    work = review["issuer_worklist"]
+    result = dict(status="WAITING_FOR_MATCHED_SCREEN", rows=[], formal_gates_added=0)
+    if (review["research_only"].get("status") != "RESEARCH_ONLY"
+            or work.get("status") != "REVIEW_QUEUE_ONLY"
+            or any(not work.get(k) or report.get(k) != work[k]
+                   for k in ("estimate_vintage", "asof_price_date"))):
+        return result
+    audit = report.get("lean_screen_audit") or []
+    index = {(r["market"],r["code"]):r for r in audit}
+    if not index or len(index)!=len(audit):
+        return result
+    if __package__:
+        from .lean_value_inputs import MIN_CASH_CONVERSION
+    else:
+        from lean_value_inputs import MIN_CASH_CONVERSION
+    for row in work["queue"]:
+        source = index.get((row["market"],row["code"])) or {}
+        facts = source.get("lean_facts") or {}
+        ocf, net, ratio = (facts.get(k) for k in ("ocf_ttm_k","net_income_ttm_k","ocf_to_net_income"))
+        valid = (number(net) and net>0 and number(ocf) and number(ratio)
+                 and math.isclose(ocf/net,ratio,rel_tol=1e-9,abs_tol=1e-12))
+        state = ("MEETS" if ratio>=MIN_CASH_CONVERSION else "BELOW") if valid else "UNKNOWN"
+        result["rows"].append(dict(code=row["code"],market=row["market"],name=row["name"],
+            first20=row["code"] in work["first20"],state=state,
+            ocf_ttm_k=ocf if number(ocf) else None,net_income_ttm_k=net if number(net) else None,
+            ocf_to_net_income=ratio if valid else None,screen_exclusions=source.get("lean_exclusions")))
+    result.update(status="CURRENT_AGGREGATES_ONLY",minimum_ratio=MIN_CASH_CONVERSION)
+    for label, subset in (("all_candidates",result["rows"]),
+                          ("first20",[r for r in result["rows"] if r["first20"]])):
+        result[label]={s:sum(x["state"]==s for x in subset) for s in ("MEETS","BELOW","UNKNOWN")}
+    return result
+
+
 def run(root):
     root = Path(root)
     source = root / "rankings/latest_return_model_search.json"
@@ -331,6 +366,7 @@ def run(root):
     report["research_only"] = research_lane(data, report, full)
     progress = source.with_name("v891_gate_progress.json")
     report["issuer_worklist"] = issuer_worklist(full, json.loads(progress.read_text()) if progress.exists() else {})
+    report["issuer_worklist"]["cash_review"] = cash_review(data, report)
     report["issuer_backtest_status"] = full.get("backtest", {}).get("status")
     report["issuer_estimate_vintage"] = full.get("estimate_vintage")
     target = root / "rankings/annual_validation_review_latest.json"

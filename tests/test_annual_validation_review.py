@@ -142,3 +142,20 @@ class CandidateTests(unittest.TestCase):
         full["estimate_vintage"] = "different"
         self.assertEqual(run()["status"], "MISSING_OR_MISMATCHED_VINTAGE")
         self.assertEqual(research_lane({}, build({}), {})["candidates"], [])
+
+class CashReviewTests(unittest.TestCase):
+    def test_join_never_promotes_and_preserves_missing(self):
+        from scripts.annual_validation_review import cash_review
+        meta=dict(estimate_vintage="2026-12-28T16:00:00+08:00",asof_price_date="2026-12-28")
+        queue=[dict(code=str(i),market="TWSE",name="sample") for i in range(4)]
+        work=dict(meta,status="REVIEW_QUEUE_ONLY",first20=["0","1"],queue=queue)
+        review=dict(issuer_worklist=work,research_only=dict(status="RESEARCH_ONLY"))
+        audit=[dict(q,lean_facts=dict(net_income_ttm_k=10,ocf_ttm_k=n,ocf_to_net_income=r))
+               for q,(n,r) in zip(queue,[(8,.8),(-2,-.2),(3,.9)])]
+        data=dict(meta,lean_screen_audit=audit)
+        r=cash_review(data,review)
+        self.assertEqual(r["all_candidates"],dict(MEETS=1,BELOW=1,UNKNOWN=2))
+        self.assertEqual(r["first20"]["UNKNOWN"],0)
+        self.assertEqual(r["formal_gates_added"],0)
+        self.assertFalse(cash_review(dict(data,estimate_vintage="old"),review)["rows"])
+        self.assertFalse(cash_review(dict(data,lean_screen_audit=audit+audit),review)["rows"])
