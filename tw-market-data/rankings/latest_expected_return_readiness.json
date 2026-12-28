@@ -2,36 +2,26 @@
   "schema": "EXPECTED_RETURN_READINESS_V1",
   "status": "NOT_ESTIMABLE_WITH_CURRENT_EVIDENCE",
   "source_model": "V8.10.8",
-  "source_estimate_vintage": "2026-12-25T13:56:21.235093+08:00",
-  "research_price_date": "2026-12-24",
-  "latest_archived_official_price_date": "2026-12-24",
+  "source_estimate_vintage": "2026-12-28T16:12:29.486838+08:00",
+  "research_price_date": "2026-12-28",
+  "latest_archived_official_price_date": "2026-12-28",
   "horizon_evidence": [
     {
-      "holding_sessions": 21,
-      "verified_return_periods": 0,
-      "walk_forward_test_periods": 0
-    },
-    {
-      "holding_sessions": 63,
-      "verified_return_periods": 0,
-      "walk_forward_test_periods": 0
-    },
-    {
-      "holding_sessions": 126,
+      "holding_sessions": 252,
       "verified_return_periods": 0,
       "walk_forward_test_periods": 0
     }
   ],
   "annual_calibration_feasibility": {
     "status": "HISTORICAL_REPLAY_PROTOCOL_REQUIRED",
-    "holding_calendar_days": 372,
+    "holding_calendar_days": 368,
     "minimum_train_cohorts": 12,
     "minimum_oos_cohorts": 12,
     "minimum_total_nonoverlapping_cohorts": 24,
     "maximum_nonoverlapping_cohorts_with_same_terminal_date": 1,
     "fixed_target_only_can_satisfy_policy": false,
-    "minimum_history_span_days_ignoring_embargo": 8928,
-    "minimum_history_span_years_ignoring_embargo": 24.44,
+    "minimum_history_span_days_ignoring_embargo": 8832,
+    "minimum_history_span_years_ignoring_embargo": 24.18,
     "waiting_until_target_date_alone_resolves_calibration": false,
     "exact_horizon_industry_method_matches_still_required": true,
     "historical_replay_is_a_separate_protocol_not_backdated_prospective_forecasts": true
@@ -49,10 +39,10 @@
   "trading_orders_created": false,
   "annual_engine_context_matches": true,
   "annual_engine_status": "BLOCKED_ANNUAL_CALIBRATION_DESIGN_REQUIRES_HISTORICAL_REPLAY",
-  "annual_engine_report_sha256": "23c433a763ced8f2c58f0acadee88622b84352529400758f3fbb105766d444a8",
+  "annual_engine_report_sha256": "69416c1d6e7d14a0f669838ed16c2f2474e7181de54e945f9c8aefac609df2e1",
   "source_sha256": {
-    "research": "b159d0e2e9ffbf9db7aa79d1ca5f1bd62a6eddfb853214f0d4a669b6d53dd286",
-    "return_search": "97f272c57100f121f32b99f558563676f9aee67e11d34a5c5aa6aab72c6cc08a",
-    "prices": "898771616df32c6dd6c799b4a2860fd7a9b759580762c3c31698360d61b0bb28"
+    "research": "544efaa8d80cbc4b859794dd8478af4e206622e5204027722814a35fe274dfd2",
+    "return_search": "3c21399a8741e6a52983b0a4a8e9046621c962307b82dc6abfab7f9a871508cd",
+    "prices": "202cda81b7758c7e483f449e3c93d4e193132d0d0355d118bafa6242865bc444"
   }
 }

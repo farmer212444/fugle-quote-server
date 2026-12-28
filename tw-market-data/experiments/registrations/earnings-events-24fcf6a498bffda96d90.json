@@ -1,0 +1,28 @@
+{
+  "schema": "V810_PROSPECTIVE_TRIAL_REGISTRATION",
+  "registered_at": "2026-12-28T08:13:34.848150+00:00",
+  "spec_sha256": "f10a8b09bd438d422edc0c2bc88da3a7d6872124b9c56204738ff033127a3b3a",
+  "spec": {
+    "hypothesis": "Reconciled issuer earnings events improve forecasts and research selections versus the same model without those events",
+    "champion_model_sha256": "52ce2d40859978459acd182c5d1536653c0ef55cf11863822f671c3ebefa6893",
+    "challenger_model_sha256": "6e82ba3575123e93340f0bd1734dfea3d41332c3ab6f3b0e02bb2dbab4b7ba24",
+    "selection_rule": "RESEARCH_TOP10_EQUAL_WEIGHT_NEXT_OPEN",
+    "holding_sessions": 21,
+    "model_target_date": "2027-12-31",
+    "cost_policy": {
+      "buy_fee_rate": 0.001425,
+      "sell_fee_rate": 0.001425,
+      "sell_tax_rate": 0.003,
+      "buy_slippage_rate": 0.001,
+      "sell_slippage_rate": 0.001,
+      "half_spread_rate": 0.0005,
+      "minimum_fee_ntd": 20
+    },
+    "reference_notional_ntd": 10000000,
+    "max_daily_participation": 0.05,
+    "minimum_nonoverlapping_oos_periods": 60,
+    "no_investment_edge_claim_before_matured_outcomes": true,
+    "trial_id": "earnings-events-24fcf6a498bffda96d90"
+  },
+  "registry_is_prospective_not_a_historical_PIT_certificate": true
+}

@@ -1,6 +1,6 @@
 {
   "schema": "TOP30_VS_TAIEX_TR_V1",
-  "observed_at": "2026-12-25T05:57:54.109195+00:00",
+  "observed_at": "2026-12-28T08:13:36.339109+00:00",
   "benchmark_id": "TAIEX_TR",
   "trials": [
     {
@@ -1087,6 +1087,60 @@
       ],
       "rejected_outcomes": [],
       "matured_unusable_periods": 1,
+      "status": "NO_VERIFIED_OUTCOMES",
+      "verified_nonoverlapping_periods": 0,
+      "model_total_return": null,
+      "benchmark_total_return": null,
+      "excess_return_pp": null,
+      "evidence_supports_benchmark_edge": false,
+      "formal_out_of_sample_pass": false
+    },
+    {
+      "trial_id": "taiex-tr-7a4e6be48cccc1e1d26d7a3e",
+      "registered_at": "2026-12-28T08:13:31.179086+00:00",
+      "spec": {
+        "protocol": "TOP30_VS_TAIEX_TR_V1",
+        "strategy_variant_sha256": "6e82ba3575123e93340f0bd1734dfea3d41332c3ab6f3b0e02bb2dbab4b7ba24",
+        "model_code_sha256": "2b215d426502b63cacf5d42b7e954992ca364501c430826630bd0d88807d6d47",
+        "model_target_date": "2027-12-31",
+        "cost_policy": {
+          "buy_fee_rate": 0.001425,
+          "sell_fee_rate": 0.001425,
+          "sell_tax_rate": 0.003,
+          "buy_slippage_rate": 0.001,
+          "sell_slippage_rate": 0.001,
+          "half_spread_rate": 0.0005,
+          "minimum_fee_ntd": 20
+        },
+        "benchmark_policy": {
+          "benchmark_id": "TAIEX_TR",
+          "selection_rule": "RESEARCH_TOP30_EQUAL_WEIGHT_NEXT_SESSION_CLOSE",
+          "selection_source": "top30_provisional",
+          "holding_intervals": 21,
+          "number_of_stocks": 30,
+          "dividend_policy": "GROSS_DIVIDENDS_RETAINED_AS_CASH_OR_RECEIVABLE_NO_REINVESTMENT",
+          "benchmark_cost_policy": "COSTLESS_OFFICIAL_GROSS_TOTAL_RETURN_INDEX",
+          "fractional_shares_are_research_assumption": true,
+          "minimum_nonoverlapping_oos_periods": 60,
+          "minimum_market_regimes": 2,
+          "bootstrap_draws": 10000,
+          "bootstrap_block_size": 21,
+          "stress_cost_multiplier_excluding_tax": 2,
+          "regime_lookback_sessions": 63,
+          "regime_return_threshold": 0.03,
+          "automatic_deployment": false
+        },
+        "reference_capital_ntd": 10000000,
+        "max_daily_participation": 0.05
+      },
+      "outcomes": [
+        {
+          "status": "AWAITING_FUTURE_HOLDING_SESSIONS",
+          "cohort_id": "32472db80f281c8cb22d4646"
+        }
+      ],
+      "rejected_outcomes": [],
+      "matured_unusable_periods": 0,
       "status": "NO_VERIFIED_OUTCOMES",
       "verified_nonoverlapping_periods": 0,
       "model_total_return": null,
@@ -2816,10 +2870,10 @@
       "formal_out_of_sample_pass": false
     }
   ],
-  "registered_benchmark_trials": 36,
-  "all_registered_designs": 8963,
+  "registered_benchmark_trials": 37,
+  "all_registered_designs": 8966,
   "verified_outcomes": 0,
-  "benchmark_sessions": 182,
+  "benchmark_sessions": 183,
   "benchmark_months": [
     "2026-04",
     "2026-05",
@@ -2893,6 +2947,7 @@
         "8919af1b595081570e32ca4a",
         "d13ce349bfc4212222f821be",
         "6af0eae1205e988236d460eb",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "7624ef50da168e9063458d6f",
         "1a48ac8cf8d5b1194705517c",
@@ -2978,6 +3033,7 @@
         "8919af1b595081570e32ca4a",
         "d13ce349bfc4212222f821be",
         "6af0eae1205e988236d460eb",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "7624ef50da168e9063458d6f",
         "1a48ac8cf8d5b1194705517c",
@@ -3063,6 +3119,7 @@
         "8919af1b595081570e32ca4a",
         "d13ce349bfc4212222f821be",
         "6af0eae1205e988236d460eb",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "7624ef50da168e9063458d6f",
         "1a48ac8cf8d5b1194705517c",
@@ -3287,6 +3344,7 @@
         "cb22c98080b615e2c2d79dad",
         "8919af1b595081570e32ca4a",
         "6af0eae1205e988236d460eb",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "95dd27c5938979d4762464fa",
         "d3c36ce10b0faa5d1ed1cff1",
@@ -3324,6 +3382,7 @@
         "cb22c98080b615e2c2d79dad",
         "8919af1b595081570e32ca4a",
         "6af0eae1205e988236d460eb",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "95dd27c5938979d4762464fa",
         "d3c36ce10b0faa5d1ed1cff1",
@@ -3379,6 +3438,7 @@
         "cb22c98080b615e2c2d79dad",
         "8919af1b595081570e32ca4a",
         "6af0eae1205e988236d460eb",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "95dd27c5938979d4762464fa",
         "d3c36ce10b0faa5d1ed1cff1",
@@ -3399,6 +3459,7 @@
         "cb22c98080b615e2c2d79dad",
         "8919af1b595081570e32ca4a",
         "6af0eae1205e988236d460eb",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "95dd27c5938979d4762464fa",
         "d3c36ce10b0faa5d1ed1cff1",
@@ -3582,6 +3643,7 @@
         "cb22c98080b615e2c2d79dad",
         "8919af1b595081570e32ca4a",
         "6af0eae1205e988236d460eb",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "95dd27c5938979d4762464fa",
         "d3c36ce10b0faa5d1ed1cff1",
@@ -3675,6 +3737,7 @@
       "code": "2382",
       "cohort_ids": [
         "1c5f15914c7efbdebf038c1e",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "2e0ca83df3a16443f935e5f7",
         "85a74b393bb9dfb1492b99b1"
@@ -3692,6 +3755,7 @@
         "f362ae5d0b0a5fdbd80f0aba",
         "5322e6c0535a6eaa6d0ac606",
         "d13ce349bfc4212222f821be",
+        "32472db80f281c8cb22d4646",
         "7624ef50da168e9063458d6f",
         "1a48ac8cf8d5b1194705517c",
         "3d655b7249fc0a433dcbb0f2",
@@ -3965,6 +4029,7 @@
         "f362ae5d0b0a5fdbd80f0aba",
         "5322e6c0535a6eaa6d0ac606",
         "d13ce349bfc4212222f821be",
+        "32472db80f281c8cb22d4646",
         "51183eb3af3026942064b32c",
         "7624ef50da168e9063458d6f",
         "1a48ac8cf8d5b1194705517c",
@@ -3997,6 +4062,7 @@
         "f362ae5d0b0a5fdbd80f0aba",
         "5322e6c0535a6eaa6d0ac606",
         "d13ce349bfc4212222f821be",
+        "32472db80f281c8cb22d4646",
         "7624ef50da168e9063458d6f",
         "1a48ac8cf8d5b1194705517c",
         "3d655b7249fc0a433dcbb0f2",
@@ -4216,6 +4282,141 @@
     },
     {
       "market": "TWSE",
+      "code": "6924",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "2368",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646",
+        "2e0ca83df3a16443f935e5f7"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "3167",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "6139",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "6531",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646",
+        "2e0ca83df3a16443f935e5f7"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "1795",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646",
+        "2e0ca83df3a16443f935e5f7"
+      ]
+    },
+    {
+      "market": "TPEX",
+      "code": "8043",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646",
+        "2e0ca83df3a16443f935e5f7"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "6449",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646",
+        "2e0ca83df3a16443f935e5f7"
+      ]
+    },
+    {
+      "market": "TPEX",
+      "code": "7712",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646"
+      ]
+    },
+    {
+      "market": "TPEX",
+      "code": "6642",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646",
+        "2e0ca83df3a16443f935e5f7"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "6196",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646",
+        "2e0ca83df3a16443f935e5f7"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "6933",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "1709",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "5285",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646"
+      ]
+    },
+    {
+      "market": "TWSE",
+      "code": "2476",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646",
+        "2e0ca83df3a16443f935e5f7"
+      ]
+    },
+    {
+      "market": "TPEX",
+      "code": "6739",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646",
+        "2e0ca83df3a16443f935e5f7"
+      ]
+    },
+    {
+      "market": "TPEX",
+      "code": "6532",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646"
+      ]
+    },
+    {
+      "market": "TPEX",
+      "code": "3324",
+      "cohort_ids": [
+        "32472db80f281c8cb22d4646"
+      ]
+    },
+    {
+      "market": "TWSE",
       "code": "2739",
       "cohort_ids": [
         "51183eb3af3026942064b32c",
@@ -4230,57 +4431,8 @@
       ]
     },
     {
-      "market": "TWSE",
-      "code": "1795",
-      "cohort_ids": [
-        "2e0ca83df3a16443f935e5f7"
-      ]
-    },
-    {
-      "market": "TPEX",
-      "code": "6642",
-      "cohort_ids": [
-        "2e0ca83df3a16443f935e5f7"
-      ]
-    },
-    {
-      "market": "TWSE",
-      "code": "6449",
-      "cohort_ids": [
-        "2e0ca83df3a16443f935e5f7"
-      ]
-    },
-    {
-      "market": "TPEX",
-      "code": "8043",
-      "cohort_ids": [
-        "2e0ca83df3a16443f935e5f7"
-      ]
-    },
-    {
       "market": "TPEX",
       "code": "6259",
-      "cohort_ids": [
-        "2e0ca83df3a16443f935e5f7"
-      ]
-    },
-    {
-      "market": "TWSE",
-      "code": "2368",
-      "cohort_ids": [
-        "2e0ca83df3a16443f935e5f7"
-      ]
-    },
-    {
-      "market": "TWSE",
-      "code": "6196",
-      "cohort_ids": [
-        "2e0ca83df3a16443f935e5f7"
-      ]
-    },
-    {
-      "market": "TPEX",
-      "code": "6739",
       "cohort_ids": [
         "2e0ca83df3a16443f935e5f7"
       ]
@@ -4295,20 +4447,6 @@
     {
       "market": "TWSE",
       "code": "8210",
-      "cohort_ids": [
-        "2e0ca83df3a16443f935e5f7"
-      ]
-    },
-    {
-      "market": "TWSE",
-      "code": "6531",
-      "cohort_ids": [
-        "2e0ca83df3a16443f935e5f7"
-      ]
-    },
-    {
-      "market": "TWSE",
-      "code": "2476",
       "cohort_ids": [
         "2e0ca83df3a16443f935e5f7"
       ]

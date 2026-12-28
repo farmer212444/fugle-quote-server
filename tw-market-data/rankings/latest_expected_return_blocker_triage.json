@@ -1,29 +1,29 @@
 {
   "schema": "EXPECTED_RETURN_BLOCKER_TRIAGE_V1",
   "model": "V8.10.8",
-  "asof_price_date": "2026-12-24",
+  "asof_price_date": "2026-12-28",
   "source_sha256": {
-    "research": "b159d0e2e9ffbf9db7aa79d1ca5f1bd62a6eddfb853214f0d4a669b6d53dd286",
-    "returns": "23c433a763ced8f2c58f0acadee88622b84352529400758f3fbb105766d444a8",
-    "history": "a4534173ef71b4487fb9313fac92907bd5266391859f42f12a95746ebd8f3fc6",
-    "full_results_gzip": "824ec9a12f654685de8c79cdf7a57e75c876b356a1ff6007659ac3fe1a8b91ae"
+    "research": "544efaa8d80cbc4b859794dd8478af4e206622e5204027722814a35fe274dfd2",
+    "returns": "69416c1d6e7d14a0f669838ed16c2f2474e7181de54e945f9c8aefac609df2e1",
+    "history": "2b6e0fd11f92e02bca405a318ce4026fc9adda36350cffdf32532400ea354b75",
+    "full_results_gzip": "af8ea44729d69415ea78549d0550eb59f792c0d4e91833471b37ae2a1193ef3b"
   },
   "issuer_count": 2015,
   "issuer_status_counts": {
-    "NO_COMPARABLE_FORECAST": 1335,
-    "EXPECTED_RETURN_SCENARIOS_INVALID": 28,
-    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 652
+    "NO_COMPARABLE_FORECAST": 1337,
+    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 652,
+    "EXPECTED_RETURN_SCENARIOS_INVALID": 26
   },
-  "invalid_scenario_count": 28,
+  "invalid_scenario_count": 26,
   "invalid_scenario_issuers": [
     {
       "market": "TPEX",
-      "code": "1259",
-      "name": "安心",
+      "code": "1336",
+      "name": "台翰",
       "target_prices": {
         "bear": null,
-        "base": 31.22150400185355,
-        "bull": 91.6905565894228
+        "base": 8.981757189266412,
+        "bull": 41.66007886352035
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -116,6 +116,20 @@
     },
     {
       "market": "TPEX",
+      "code": "6859",
+      "name": "伯特光",
+      "target_prices": {
+        "bear": null,
+        "base": 6.124428927752208,
+        "bull": 55.81772573296828
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TPEX",
       "code": "6997",
       "name": "博弘",
       "target_prices": {
@@ -136,34 +150,6 @@
         "bear": null,
         "base": 1.0010437356374196,
         "bull": 7.121127894882677
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TWSE",
-      "code": "1109",
-      "name": "信大",
-      "target_prices": {
-        "bear": null,
-        "base": 3.1970216425826625,
-        "bull": 17.43265409664388
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TWSE",
-      "code": "1339",
-      "name": "昭輝",
-      "target_prices": {
-        "bear": null,
-        "base": 11.202210713354052,
-        "bull": 52.35284940952264
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -354,20 +340,6 @@
     },
     {
       "market": "TWSE",
-      "code": "6591",
-      "name": "動力-KY",
-      "target_prices": {
-        "bear": null,
-        "base": 0.4752291807760109,
-        "bull": 47.62837110963067
-      },
-      "reasons": [
-        "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TWSE",
       "code": "6962",
       "name": "奕力-KY",
       "target_prices": {
@@ -409,9 +381,201 @@
       "status": "REVIEW_ONLY_NO_ESTIMATE"
     }
   ],
-  "existing_historical_original_receipts": 2119,
+  "existing_historical_original_receipts": 2193,
   "admitted_historical_pit_batches": 0,
   "unadmitted_financial_mirrors": [
+    {
+      "market": "TPEX",
+      "period": "2019-Q3",
+      "kind": "cashflow",
+      "path": "fundamentals/2019-Q3/TPEX_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2019-Q3",
+      "kind": "income",
+      "path": "fundamentals/2019-Q3/TPEX_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2019-Q3",
+      "kind": "cashflow",
+      "path": "fundamentals/2019-Q3/TWSE_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2019-Q3",
+      "kind": "income",
+      "path": "fundamentals/2019-Q3/TWSE_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2019-Q4",
+      "kind": "cashflow",
+      "path": "fundamentals/2019-Q4/TPEX_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2019-Q4",
+      "kind": "income",
+      "path": "fundamentals/2019-Q4/TPEX_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2019-Q4",
+      "kind": "cashflow",
+      "path": "fundamentals/2019-Q4/TWSE_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2019-Q4",
+      "kind": "income",
+      "path": "fundamentals/2019-Q4/TWSE_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2020-Q3",
+      "kind": "cashflow",
+      "path": "fundamentals/2020-Q3/TPEX_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2020-Q3",
+      "kind": "income",
+      "path": "fundamentals/2020-Q3/TPEX_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2020-Q3",
+      "kind": "cashflow",
+      "path": "fundamentals/2020-Q3/TWSE_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2020-Q3",
+      "kind": "income",
+      "path": "fundamentals/2020-Q3/TWSE_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2020-Q4",
+      "kind": "cashflow",
+      "path": "fundamentals/2020-Q4/TPEX_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2020-Q4",
+      "kind": "income",
+      "path": "fundamentals/2020-Q4/TPEX_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2020-Q4",
+      "kind": "cashflow",
+      "path": "fundamentals/2020-Q4/TWSE_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2020-Q4",
+      "kind": "income",
+      "path": "fundamentals/2020-Q4/TWSE_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2021-Q3",
+      "kind": "cashflow",
+      "path": "fundamentals/2021-Q3/TPEX_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2021-Q3",
+      "kind": "income",
+      "path": "fundamentals/2021-Q3/TPEX_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2021-Q3",
+      "kind": "cashflow",
+      "path": "fundamentals/2021-Q3/TWSE_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2021-Q3",
+      "kind": "income",
+      "path": "fundamentals/2021-Q3/TWSE_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2021-Q4",
+      "kind": "cashflow",
+      "path": "fundamentals/2021-Q4/TPEX_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TPEX",
+      "period": "2021-Q4",
+      "kind": "income",
+      "path": "fundamentals/2021-Q4/TPEX_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2021-Q4",
+      "kind": "cashflow",
+      "path": "fundamentals/2021-Q4/TWSE_cashflow.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
+    {
+      "market": "TWSE",
+      "period": "2021-Q4",
+      "kind": "income",
+      "path": "fundamentals/2021-Q4/TWSE_income.json",
+      "required_evidence": "OFFICIAL_PUBLICATION_AND_REVISION_VERSION_WITH_NAMED_REVIEW",
+      "verified_pit": false
+    },
     {
       "market": "TPEX",
       "period": "2022-Q3",

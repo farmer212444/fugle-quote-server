@@ -1442,13 +1442,16 @@
   },
   "backtest": {
     "status": "BLOCKED_MISSING_PIT_HISTORY",
+    "comparable_issuers": 678,
+    "reviewed_issuers": 0,
+    "failed_issuer_codes": [],
+    "rejected_archives": [],
+    "scope": "ISSUER_WINDOWS_ONLY_NOT_PORTFOLIO",
+    "reviewed_windows": [],
     "performance": null,
     "estimated_hit_rate": null,
     "missing": [
-      "Issuer disclosure and revision timestamps",
-      "Contemporaneous listing and delisting universe",
-      "Historical frozen forecast vintages",
-      "Execution prices and explicit fees/tax/slippage policy"
+      "Current PIT and out-of-sample decisions with reviewed net windows"
     ],
     "accounting_holdout_is_stock_return_backtest": false
   }
