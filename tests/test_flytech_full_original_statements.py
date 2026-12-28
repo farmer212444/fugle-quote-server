@@ -234,3 +234,22 @@ class FlytechOriginalsTest(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+
+class RollWindowTest(unittest.TestCase):
+    def test_roll_preserves_old_receipt_and_rejects_reversal(self):
+        with tempfile.TemporaryDirectory() as tmp, patch(
+                "scripts.flytech_full_original_statements.identity",side_effect=ident):
+            root=Path(tmp)
+            def first(url,cap):
+                if url.endswith("&year=2024"):
+                    return table("三","1234567890123456788")
+                return fake_fetch(url,cap)
+            collect(root,fetcher=first,twse_fetcher=unavailable_twse)
+            r=collect(root,last="2026-Q3",fetcher=fake_fetch,twse_fetcher=unavailable_twse)
+            self.assertIn("2026-Q3",r["original_quarters_missing"])
+            self.assertNotIn("2024-Q3",r["archived_quarters"])
+            m=json.loads((root/"evidence/v880/originals/6206/full_statements/manifest.json").read_text())
+            self.assertEqual(m["prior_documents"][0]["period"],"2024-Q3")
+            self.assertTrue((root/m["prior_documents"][0]["archive_path"]).exists())
+            with self.assertRaisesRegex(ValueError,"QUARTER_REGRESSION"):
+                collect(root,last="2026-Q2",fetcher=fake_fetch,twse_fetcher=unavailable_twse)

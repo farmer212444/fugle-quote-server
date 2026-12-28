@@ -99,3 +99,16 @@ class OriginalQuarterLocator(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+
+class MovingIndexTest(unittest.TestCase):
+    def test_partial_roll_does_not_claim_eight(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            docs,manifest=fixture(root)
+            d=json.loads(manifest.read_text())
+            d.update(target_financial_period="2026-Q3",documents=docs[1:])
+            manifest.write_text(json.dumps(d))
+            r=inspect(root,read_pdf=page_text,allow_partial=True)
+            self.assertFalse(r["eight_full_originals_sha_checked"])
+            self.assertEqual(r["missing_quarters"],["2026-Q3"])
+            self.assertIn("7/8",markdown(r))

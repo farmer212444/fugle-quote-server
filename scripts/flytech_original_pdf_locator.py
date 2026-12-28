@@ -17,6 +17,7 @@ import sys
 if str(ROOT) not in sys.path:
     sys.path.insert(0,str(ROOT))
 from scripts.run_research_pipeline import atomic_json
+from scripts.flytech_full_original_statements import quarter_window
 
 SCHEMA="V8108_FLYTECH_FULL_ORIGINAL_PAGE_LOCATOR_V1"
 MANIFEST="evidence/v880/originals/6206/full_statements/manifest.json"
@@ -59,7 +60,7 @@ def document_pages(raw):
         require(20<=len(pdf)<=400,"DOCUMENT_LENGTH_INVALID")
         return [page.get_text("text") for page in pdf]
 
-def inspect(root, read_pdf=document_pages):
+def inspect(root, read_pdf=document_pages, *, allow_partial=False):
     root=Path(root).resolve()
     mf=root/MANIFEST
     raw_manifest=mf.read_bytes()
@@ -67,9 +68,10 @@ def inspect(root, read_pdf=document_pages):
     require(doc.get("schema")=="V8108_6206_QUARTERLY_FULL_ORIGINALS_V1" and
             doc.get("issuer")=="6206","MANIFEST_WRONG_COMPANY")
     files=doc.get("documents")
-    require(isinstance(files,list) and len(files)==8,"EIGHT_DOCUMENTS_REQUIRED")
+    window=quarter_window(doc.get("target_financial_period",PERIODS[-1]))
+    require(isinstance(files,list) and (len(files)==8 or allow_partial),"EIGHT_DOCUMENTS_REQUIRED")
     periods=[x.get("period") for x in files]
-    require(sorted(periods)==sorted(PERIODS),"QUARTERS_MISSING_OR_DUPLICATE")
+    require(len(set(periods))==len(periods) and set(periods)<=set(window),"QUARTERS_MISSING_OR_DUPLICATE")
     records=[]
     for rec in sorted(files,key=lambda o:o["period"]):
         period=rec["period"]
@@ -110,8 +112,9 @@ def inspect(root, read_pdf=document_pages):
             first_publication_PIT_verified=False,
             gate_PASS_added=0,
             unreadable_or_unindexed_pages_require_manual_visual_review=readable<pagecount))
-    return dict(schema=SCHEMA,issuer="6206",asof_financial_period="2026-Q2",
-         target_quarters=PERIODS,eight_full_originals_sha_checked=True,
+    return dict(schema=SCHEMA,issuer="6206",asof_financial_period=window[-1],
+         target_quarters=window,eight_full_originals_sha_checked=len(records)==8,
+         missing_quarters=[q for q in window if q not in periods],
          manifest_sha256=hashlib.sha256(raw_manifest).hexdigest(),
          original_document_count=len(records),documents=records,
          statement_and_auditor_page_leads_only=True,
@@ -124,7 +127,7 @@ def inspect(root, read_pdf=document_pages):
 
 def markdown(obj):
     lines=["# 6206 飛捷｜八季原始財報逐頁查核索引（非正式品質PASS）",
-       "", "**八季原始檔 SHA256 已逐份重驗：8/8。** 會計師意見、現金流與存貨金額仍未核閱。",
+       "", f"**八季原始檔 SHA256 已逐份重驗：{len(obj['documents'])}/8。** 會計師意見、現金流與存貨金額仍未核閱。",
        "此表僅是 PDF 原件第1頁起算的關鍵字定位，非印刷頁碼；文字抽取不到不代表資料不存在。",
        "", "|季度|PDF總頁數|可搜尋文字頁|會計師報告|現金流量表|存貨|應收帳款|應付帳款|",
        "|---|---:|---:|---|---|---|---|---|"]
@@ -140,7 +143,7 @@ def markdown(obj):
     lines.extend(["","## 審查界線",
         "- 此表**不確認會計師是否保留、強調事項、核閱範圍或現金流與損益勾稽**。",
         "- 存貨、營業現金流、應收／應付帳款及CAPEX須逐頁取得原始數值、單位和期間才可核定。",
-        "- 2024Q3～2026Q2 取得的PDF只能證明現在可重驗；不能倒填歷史PIT公告時點。",
+        f"- {obj['target_quarters'][0]}～{obj['target_quarters'][-1]} 取得的PDF只能證明現在可重驗；不能倒填歷史PIT公告時點。",
         "- 沒有具名核閱或第13項獨立OOS，正式A+仍不可放行。",
         "","**新增正式PASS：0；新增A+：0；未產生交易指令。**",""])
     return "\n".join(lines)
@@ -150,7 +153,7 @@ def main():
     parser.add_argument("--data-root",default="tw-market-data")
     args=parser.parse_args()
     root=Path(args.data_root)
-    report=inspect(root)
+    report=inspect(root,allow_partial=True)
     rank=root/"rankings"
     rank.mkdir(parents=True,exist_ok=True)
     atomic_json(rank/"6206_original_pdf_page_locator_latest.json",report)

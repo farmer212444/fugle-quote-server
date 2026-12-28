@@ -332,6 +332,14 @@ def collect(root,last="2026-Q2",now=None,max_new=3,fetcher=fetch,ajaxer=fetch_se
     now=now or dt.datetime.now(dt.timezone.utc)
     require(now.tzinfo is not None,"NAIVE_TIME")
     manifest=prior_manifest(root)
+    # Validate the old window before retiring anything. No PDF is deleted.
+    old_last=manifest.get("target_financial_period","2026-Q2")
+    if (root/MANIFEST).exists():
+        require(last>=old_last,"QUARTER_REGRESSION")
+        old=verify_archive(root,manifest,quarter_window(old_last))
+        manifest.setdefault("prior_documents",[]).extend(v for k,v in old.items() if k not in window)
+        manifest["documents"]=[v for k,v in old.items() if k in window]
+    manifest["target_financial_period"]=last
     verified=verify_archive(root,manifest,window)
     urls={}
     errors=[]
@@ -506,6 +514,14 @@ def main():
     ap.add_argument("--max-new",type=int,default=3)
     ap.add_argument("--max-twse-probes",type=int,default=3)
     args=ap.parse_args()
+    if args.last=="current":
+        root=Path(args.data_root)
+        progress=json.loads((root/"rankings/v891_gate_progress.json").read_text())
+        periods=[d["financial_period"] for d in progress["issuer_diagnostics"]
+                 if d.get("code")=="6206" and d.get("market")=="TWSE" and d.get("model_evaluated")]
+        previous=prior_manifest(root).get("target_financial_period","2026-Q2")
+        # Keep the last period if the issuer leaves the priority list.
+        args.last=max(previous,periods[0]) if len(periods)==1 and periods[0] else previous
     result=collect(args.data_root,last=args.last,max_new=args.max_new,
                    twse_max_probes=args.max_twse_probes)
     print(json.dumps(dict(original_pdf_quarters=result["original_full_statements_archived"],
