@@ -161897,7 +161897,7 @@
     }
   ],
   "footwear_supply_chain_category": "footwear_manufacturing_and_direct_materials",
-  "attempted_at_utc": "2026-12-28T08:55:36.914615+00:00",
+  "attempted_at_utc": "2026-12-28T08:55:51.616123+00:00",
   "collection": {
     "requested": 20,
     "succeeded": 0,
@@ -162004,7 +162004,9 @@
       }
     ],
     "deferred_identity_conflicts": 1,
-    "stopped": "SOURCE_OUTAGE_NO_ZERO_FILL"
+    "stopped": "SOURCE_OUTAGE_NO_ZERO_FILL",
+    "offline_reconciled_after_rebase": true,
+    "conflicting_receipt_policy": "UPSTREAM_POINTER_PREFERRED"
   },
   "monthly_master_failures": []
 }
