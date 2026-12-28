@@ -48,6 +48,24 @@ class RevenueLeadTests(unittest.TestCase):
         self.assertEqual(result["formal_Aplus_count_unchanged"],0)
         self.assertFalse(result["ranking"][0]["formal_grade_changed"])
 
+    def test_full_universe_valuation_credit_not_limited_to_shortlists(self):
+        r=research()
+        r["all_model_row_summary"]=[
+            dict(code="2330",rankable=True,scenario_upside_pct=45),
+            dict(code="2331",rankable=False,scenario_upside_pct=99),
+            dict(code="2332",rankable=True,scenario_upside_pct=None),
+        ]
+        # An incomplete shortlist entry must not erase the complete summary.
+        r["early_recovery_watch"]=[dict(code="2330",rankable=False)]
+        rows={x["code"]:x for x in build(r,[rev(code="2330"),rev(code="2331"),rev(code="2332")])["ranking"]}
+        self.assertEqual(rows["2330"]["valuation_unreflected_points"],18.0)
+        self.assertNotIn("VALUATION_NOT_COMPARABLE",rows["2330"]["risk_flags"])
+        self.assertEqual(rows["2331"]["valuation_unreflected_points"],0.0)
+        self.assertEqual(rows["2332"]["valuation_unreflected_points"],0.0)
+        self.assertIn("VALUATION_NOT_COMPARABLE",rows["2331"]["risk_flags"])
+        self.assertIn("VALUATION_NOT_COMPARABLE",rows["2332"]["risk_flags"])
+        self.assertFalse(rows["2330"]["formal_grade_changed"])
+
     def test_duplicate_or_invalid_code_is_rejected(self):
         with self.assertRaisesRegex(ValueError,"DUPLICATE"):
             build(research(),[rev(),rev()])
