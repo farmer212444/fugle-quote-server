@@ -1,8 +1,8 @@
 {
   "schema": "V810_INSTITUTIONAL_RESEARCH_CONTROLS",
   "model": "V8.10.8",
-  "estimate_vintage": "2026-12-29T23:15:07.839987+08:00",
-  "report_observed_at": "2026-12-29T15:17:04.950951+00:00",
+  "estimate_vintage": "2026-12-30T02:12:11.479958+08:00",
+  "report_observed_at": "2026-12-29T18:13:55.607230+00:00",
   "asof_price_date": "2026-12-29",
   "source_model_sha256": "2b215d426502b63cacf5d42b7e954992ca364501c430826630bd0d88807d6d47",
   "policy_sha256": "3f378fb673213f6178983a4698ed80c7e5a8c5b62e82192a85eea1c6a3b0b493",
@@ -12,7 +12,7 @@
     "model_rows": 2018,
     "tracked_issuer_universe": 2018,
     "original_latest_issuer_numeric_coverage": 66,
-    "official_current_bulk_issuers": 1955,
+    "official_current_bulk_issuers": 1956,
     "primary_research_rankable": 0,
     "market_research_rankable": 701,
     "not_rankable": 1317,
@@ -5084,8 +5084,8 @@
   },
   "forward_observations": {
     "status": "PROSPECTIVE_OBSERVATION_NOT_CERTIFIED_INVESTMENT_PERFORMANCE",
-    "distinct_signal_days": 24,
-    "strategy_date_cohorts": 130,
+    "distinct_signal_days": 25,
+    "strategy_date_cohorts": 132,
     "cohorts": [
       {
         "model": "V8.8.2",
@@ -7942,6 +7942,46 @@
           "Dividends/splits/rights/delistings coverage for full holding period",
           "Matched benchmark total returns and predeclared evaluation horizon"
         ]
+      },
+      {
+        "model": "V8.10.8",
+        "model_code_sha256": "2b215d426502b63cacf5d42b7e954992ca364501c430826630bd0d88807d6d47",
+        "strategy_variant_sha256": "6e82ba3575123e93340f0bd1734dfea3d41332c3ab6f3b0e02bb2dbab4b7ba24",
+        "strategy_variant": "current-information",
+        "estimate_vintage": "2026-12-30T02:12:11.479958+08:00",
+        "archived_at_utc": "2026-12-29T18:13:28.287251+00:00",
+        "prospective_signal_at": "2026-12-29T18:13:28.287251+00:00",
+        "prospective_signal_clock": "LATER_OF_ESTIMATE_AND_REAL_ARCHIVE",
+        "reference_price_date": "2026-12-29",
+        "receipt_path": "pit_vintages/2026-12-30/898eeb916e37085e3a36/receipt.json",
+        "status": "AWAITING_SUBSEQUENT_SESSION",
+        "formal_out_of_sample_pass": false,
+        "missing_for_certified_return": [
+          "Verified next-session open and fillability",
+          "Explicit spread/slippage/fees/tax policy fixed before outcome",
+          "Dividends/splits/rights/delistings coverage for full holding period",
+          "Matched benchmark total returns and predeclared evaluation horizon"
+        ]
+      },
+      {
+        "model": "V8.10.8",
+        "model_code_sha256": "2b215d426502b63cacf5d42b7e954992ca364501c430826630bd0d88807d6d47",
+        "strategy_variant_sha256": "52ce2d40859978459acd182c5d1536653c0ef55cf11863822f671c3ebefa6893",
+        "strategy_variant": "without-earnings-events",
+        "estimate_vintage": "2026-12-30T02:12:11.479958+08:00",
+        "archived_at_utc": "2026-12-29T18:13:33.761482+00:00",
+        "prospective_signal_at": "2026-12-29T18:13:33.761482+00:00",
+        "prospective_signal_clock": "LATER_OF_ESTIMATE_AND_REAL_ARCHIVE",
+        "reference_price_date": "2026-12-29",
+        "receipt_path": "pit_vintages/2026-12-30/ababf806780f59e06cc5/receipt.json",
+        "status": "AWAITING_SUBSEQUENT_SESSION",
+        "formal_out_of_sample_pass": false,
+        "missing_for_certified_return": [
+          "Verified next-session open and fillability",
+          "Explicit spread/slippage/fees/tax policy fixed before outcome",
+          "Dividends/splits/rights/delistings coverage for full holding period",
+          "Matched benchmark total returns and predeclared evaluation horizon"
+        ]
       }
     ],
     "archive_errors": [],
@@ -8446,7 +8486,7 @@
   },
   "benchmark_validation": {
     "schema": "TOP30_VS_TAIEX_TR_V1",
-    "observed_at": "2026-12-29T15:17:04.950951+00:00",
+    "observed_at": "2026-12-29T18:13:55.607230+00:00",
     "benchmark_id": "TAIEX_TR",
     "trials": [
       {
