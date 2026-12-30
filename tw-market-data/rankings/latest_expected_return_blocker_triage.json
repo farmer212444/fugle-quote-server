@@ -1,20 +1,20 @@
 {
   "schema": "EXPECTED_RETURN_BLOCKER_TRIAGE_V1",
   "model": "V8.10.8",
-  "asof_price_date": "2026-12-29",
+  "asof_price_date": "2026-12-30",
   "source_sha256": {
-    "research": "2f35474413fa064aa75cabd119283d0b4d032f58e918844e915aac6ab5411435",
-    "returns": "c61ccf1383e9c52cd06872bb426cb62d75cb8d85e271d9b3553656b3277313ad",
-    "history": "fdf60e68978351bfe8263473b91cb43c241c0d64f29e1d5b280894d632244ea9",
-    "full_results_gzip": "ccac92212acebe0a598b952551f9b27b8ac1271c45d8f0d5ec90d4d8630c9a15"
+    "research": "e45ea95cbd881443072b164e4bf82e4b233e5a59353ec43285b615807c9d0892",
+    "returns": "6b24a0e15cdb841473d9a8dbbded2e06475be309ae74dc841ab376a90f00139b",
+    "history": "f3c9b8c819c469a977047ade54a62845a22ccc21308df525b923fb21b62d1f9a",
+    "full_results_gzip": "4699791d8f1f732a56f219fcea1df9a57a7497f2be9095d4365fc1df4a291819"
   },
   "issuer_count": 2018,
   "issuer_status_counts": {
-    "NO_COMPARABLE_FORECAST": 1317,
-    "EXPECTED_RETURN_SCENARIOS_INVALID": 24,
-    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 677
+    "NO_COMPARABLE_FORECAST": 1329,
+    "EXPECTED_RETURN_SCENARIOS_INVALID": 26,
+    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 663
   },
-  "invalid_scenario_count": 24,
+  "invalid_scenario_count": 26,
   "invalid_scenario_issuers": [
     {
       "market": "TPEX",
@@ -122,6 +122,20 @@
         "bear": null,
         "base": 6.2630518687121155,
         "bull": 56.243831016395085
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TPEX",
+      "code": "6859",
+      "name": "伯特光",
+      "target_prices": {
+        "bear": null,
+        "base": 6.124428927752208,
+        "bull": 55.81772573296828
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -312,6 +326,20 @@
     },
     {
       "market": "TWSE",
+      "code": "4133",
+      "name": "亞諾法",
+      "target_prices": {
+        "bear": null,
+        "base": 1.1990085436549842,
+        "bull": 7.748447145475414
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TWSE",
       "code": "5388",
       "name": "中磊",
       "target_prices": {
@@ -353,7 +381,7 @@
       "status": "REVIEW_ONLY_NO_ESTIMATE"
     }
   ],
-  "existing_historical_original_receipts": 2266,
+  "existing_historical_original_receipts": 2288,
   "admitted_historical_pit_batches": 0,
   "unadmitted_financial_mirrors": [
     {
