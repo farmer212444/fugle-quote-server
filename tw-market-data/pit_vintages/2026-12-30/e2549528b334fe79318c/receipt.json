@@ -1,0 +1,53 @@
+{
+  "schema": "V897_PROSPECTIVE_SNAPSHOT_NOT_PIT_CERTIFIED",
+  "archived_at_utc": "2026-12-30T08:19:12.678889+00:00",
+  "issuer_market_reference_date": "2026-12-30",
+  "estimate_vintage": "2026-12-30T16:18:23.697704+08:00",
+  "financial_last_quarter": "2026-Q3",
+  "revenue_month": "2026-11",
+  "model": "V8.10.8",
+  "model_code_sha256": "2b215d426502b63cacf5d42b7e954992ca364501c430826630bd0d88807d6d47",
+  "strategy_variant": "current-information",
+  "strategy_variant_sha256": "6e82ba3575123e93340f0bd1734dfea3d41332c3ab6f3b0e02bb2dbab4b7ba24",
+  "model_repo_commit_before_generated_files": "7d6c7942db874e07da3072c33a054aaabb0e1ce0",
+  "model_issuer_universe_count": 2018,
+  "source_manifest_digests": {
+    "prices/latest_manifest.json": "3d1d45417958c7a025483228c879ed890054596bf99e3588f863546586b9699a",
+    "fundamentals/latest_scan.json": "732a847554432f45bf2dc25efcda0ee5ae2c839ba79ad120e6b15a78b8839ee6",
+    "latest_manifest.json": "200d2e68e0ab636a811da8ee007c6366eaa64c8b946f46ac1892e1d0d4bd1db2",
+    "evidence/v880/manifest.json": "98c2eb303b92b6fac7bd9e36d8c63bf9ec51e3d8bb1e2bce826c2082fba81ba5"
+  },
+  "referenced_price_archive_path": "prices/2026-12-30.json",
+  "reference_quote_is_unadjusted": true,
+  "files": {
+    "research": {
+      "file": "latest_research.json",
+      "sha256": "0485ba4f664815bc294cbae106331df78ca2e26104686eade8e9e84eee51bc21",
+      "bytes": 4055085
+    },
+    "full": {
+      "file": "full_results.json.gz",
+      "sha256": "75bf0fb43630e2fe877ed0e1830ae178f2952affc620d8cc5476556fb42e7cba",
+      "bytes": 2900850
+    },
+    "reference_price": {
+      "file": "reference_prices.json",
+      "sha256": "45072fde2f5cd2ca4b3c4ab7ff94ac303aba3d2591c4386595dd858e98ead746",
+      "bytes": 600643
+    }
+  },
+  "full_results_are_current_runtime_only": true,
+  "historical_original_filing_PIT_verified": false,
+  "historic_issuer_universe_PIT_verified": false,
+  "future_return_total_share_actions_verified": false,
+  "out_of_sample_trading_backtest_verified": false,
+  "formal_point_in_time_gate_pass": false,
+  "formal_out_of_sample_gate_pass": false,
+  "formal_Aplus_count_unmodified": 0,
+  "limitations": [
+    "The record freezes this model run; it does NOT retroactively certify prior models.",
+    "Time first seen by the model is not proof of historic issuer announcement time.",
+    "Unadjusted closes omit dividends, splits, delistings, fees, spreads and actual execution.",
+    "Future out-of-sample investment returns require subsequent dated prices and a formal PIT audit."
+  ]
+}
