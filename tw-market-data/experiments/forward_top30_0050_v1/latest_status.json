@@ -1,13 +1,17 @@
 {
   "schema": "V8A8_FORWARD_TOP30_V1_NOT_YET_RETURN_VALIDATED",
-  "status": "WAITING_FOR_FIRST_NEW_VERIFIED_ARCHIVE",
+  "status": "BLOCKED_FIRST_ARCHIVE_COHORT_INELIGIBLE",
   "policy_sha256": "c27a1e7b1bf86b49d6de62732e9284f9ef813aae6af99ab4f2a8d9a339d17d4f",
   "activation_at": "2026-10-23T00:00:00+08:00",
   "local_month": "2027-01",
   "reference_capital_ntd": 10000000,
   "selection_path": null,
   "selection_sha256": null,
-  "selection_blocker": null,
+  "selection_blocker": {
+    "reason": "TOP30_PRIMARY_LIST_NOT_COMPLETE",
+    "frozen_source_receipt": "pit_vintages/2027-01-01/8f63e6cb123c9cf296b9/receipt.json",
+    "frozen_source_receipt_sha256": "62b34836bc91e2dd1f6a8477cce0a767f992ac2d7fe146f8639a9eba858b30d7"
+  },
   "research_top30_count": 0,
   "formal_Aplus_strategy_currently_in_cash": true,
   "verified_trading_results": 0,
