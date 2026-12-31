@@ -1,20 +1,20 @@
 {
   "schema": "EXPECTED_RETURN_BLOCKER_TRIAGE_V1",
   "model": "V8.10.8",
-  "asof_price_date": "2026-12-30",
+  "asof_price_date": "2026-12-31",
   "source_sha256": {
-    "research": "5c04c0a9355bda769d32e92ab2fd8e83372ddb50de951451282e20e40ec6e131",
-    "returns": "35611305e1c76cc0fd4f88f510640ea0cde8a67fae5ced67d6e07a0110ced49d",
-    "history": "41c47fd48062f0b8affcf1fa5948d5fbef5b8c8455bd43b3858b08a7b111ebef",
-    "full_results_gzip": "3104dcc1304ac9022ca0bec50a764ebb161560ac388272fd271e22bfb82d2469"
+    "research": "285745b7e1ed7fcff2be97c306e9f0670fab63aacae875392a62b0e921b4b426",
+    "returns": "1b7def577fa909636892c66290a3db50d822e9c0afa583a8a50d35db502a95ff",
+    "history": "e515fb5ae65ae995ac6a838a400307c54577b528157b22450bfd5e28a5ccfbb5",
+    "full_results_gzip": "ed1a02e1f2de5143b8c6ad03217bd77f0dc929854e00ca9f6240f7f269443c44"
   },
   "issuer_count": 2018,
   "issuer_status_counts": {
-    "NO_COMPARABLE_FORECAST": 1329,
-    "EXPECTED_RETURN_SCENARIOS_INVALID": 26,
-    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 663
+    "NO_COMPARABLE_FORECAST": 1312,
+    "EXPECTED_RETURN_SCENARIOS_INVALID": 28,
+    "AWAITING_MATCHED_MATURE_OOS_COHORTS": 678
   },
-  "invalid_scenario_count": 26,
+  "invalid_scenario_count": 28,
   "invalid_scenario_issuers": [
     {
       "market": "TPEX",
@@ -41,20 +41,6 @@
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
-      ],
-      "status": "REVIEW_ONLY_NO_ESTIMATE"
-    },
-    {
-      "market": "TPEX",
-      "code": "5310",
-      "name": "天剛",
-      "target_prices": {
-        "bear": 18.44045938312123,
-        "base": 18.582294943320036,
-        "bull": 15.53642563806779
-      },
-      "reasons": [
-        "BEAR_BASE_BULL_NOT_STRICTLY_ASCENDING"
       ],
       "status": "REVIEW_ONLY_NO_ESTIMATE"
     },
@@ -164,6 +150,20 @@
         "bear": null,
         "base": 1.0010437356374196,
         "bull": 7.121127894882677
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TWSE",
+      "code": "1339",
+      "name": "昭輝",
+      "target_prices": {
+        "bear": null,
+        "base": 11.202210713354052,
+        "bull": 52.35284940952264
       },
       "reasons": [
         "MISSING_OR_NONFINITE_BEAR_TARGET"
@@ -354,6 +354,20 @@
     },
     {
       "market": "TWSE",
+      "code": "6591",
+      "name": "動力-KY",
+      "target_prices": {
+        "bear": null,
+        "base": 0.4752291807760109,
+        "bull": 47.62837110963067
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TWSE",
       "code": "6962",
       "name": "奕力-KY",
       "target_prices": {
@@ -379,9 +393,23 @@
         "MISSING_OR_NONFINITE_BEAR_TARGET"
       ],
       "status": "REVIEW_ONLY_NO_ESTIMATE"
+    },
+    {
+      "market": "TWSE",
+      "code": "8404",
+      "name": "百和興業-KY",
+      "target_prices": {
+        "bear": null,
+        "base": 8.801213780534077,
+        "bull": 43.09690445797361
+      },
+      "reasons": [
+        "MISSING_OR_NONFINITE_BEAR_TARGET"
+      ],
+      "status": "REVIEW_ONLY_NO_ESTIMATE"
     }
   ],
-  "existing_historical_original_receipts": 2315,
+  "existing_historical_original_receipts": 2341,
   "admitted_historical_pit_batches": 0,
   "unadmitted_financial_mirrors": [
     {

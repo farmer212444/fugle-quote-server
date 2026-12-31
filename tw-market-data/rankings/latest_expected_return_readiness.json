@@ -2,9 +2,9 @@
   "schema": "EXPECTED_RETURN_READINESS_V1",
   "status": "NOT_ESTIMABLE_WITH_CURRENT_EVIDENCE",
   "source_model": "V8.10.8",
-  "source_estimate_vintage": "2026-12-31T14:14:48.126151+08:00",
-  "research_price_date": "2026-12-30",
-  "latest_archived_official_price_date": "2026-12-30",
+  "source_estimate_vintage": "2026-12-31T16:07:50.742879+08:00",
+  "research_price_date": "2026-12-31",
+  "latest_archived_official_price_date": "2026-12-31",
   "horizon_evidence": [
     {
       "holding_sessions": 252,
@@ -14,14 +14,14 @@
   ],
   "annual_calibration_feasibility": {
     "status": "HISTORICAL_REPLAY_PROTOCOL_REQUIRED",
-    "holding_calendar_days": 366,
+    "holding_calendar_days": 365,
     "minimum_train_cohorts": 12,
     "minimum_oos_cohorts": 12,
     "minimum_total_nonoverlapping_cohorts": 24,
     "maximum_nonoverlapping_cohorts_with_same_terminal_date": 1,
     "fixed_target_only_can_satisfy_policy": false,
-    "minimum_history_span_days_ignoring_embargo": 8784,
-    "minimum_history_span_years_ignoring_embargo": 24.05,
+    "minimum_history_span_days_ignoring_embargo": 8760,
+    "minimum_history_span_years_ignoring_embargo": 23.98,
     "waiting_until_target_date_alone_resolves_calibration": false,
     "exact_horizon_industry_method_matches_still_required": true,
     "historical_replay_is_a_separate_protocol_not_backdated_prospective_forecasts": true
@@ -39,10 +39,10 @@
   "trading_orders_created": false,
   "annual_engine_context_matches": true,
   "annual_engine_status": "BLOCKED_ANNUAL_CALIBRATION_DESIGN_REQUIRES_HISTORICAL_REPLAY",
-  "annual_engine_report_sha256": "35611305e1c76cc0fd4f88f510640ea0cde8a67fae5ced67d6e07a0110ced49d",
+  "annual_engine_report_sha256": "1b7def577fa909636892c66290a3db50d822e9c0afa583a8a50d35db502a95ff",
   "source_sha256": {
-    "research": "5c04c0a9355bda769d32e92ab2fd8e83372ddb50de951451282e20e40ec6e131",
-    "return_search": "7673ab76f3d61136c5c9119b07732707323cdc77f65fd1a93e14db0fc6315b28",
-    "prices": "03ca78b555d7cb82c0d8799fef9eaff4ee5e3850554c563bacb74528f53633af"
+    "research": "285745b7e1ed7fcff2be97c306e9f0670fab63aacae875392a62b0e921b4b426",
+    "return_search": "9947462fe04057153f4062ef785d659528c8914e31eac345f1b32be522b5251c",
+    "prices": "3a4abe129e2383b67824fd0ba06626c0937776e34cb049aa4a0d52bb30f83fcd"
   }
 }
