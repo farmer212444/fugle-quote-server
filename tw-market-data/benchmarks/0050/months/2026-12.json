@@ -3,21 +3,21 @@
   "benchmark_id": "0050",
   "market": "TWSE",
   "month": "2026-12",
-  "last_source_checked_at_utc": "2026-12-30T17:35:59.561695+00:00",
+  "last_source_checked_at_utc": "2026-12-31T17:51:00.284523+00:00",
   "original_archive": {
     "schema": "HISTORICAL_EXCHANGE_ORIGINAL_V1",
     "market": "TWSE",
     "identity": "0050-2026-12",
     "source_url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=0050&response=json",
-    "captured_at_utc": "2026-12-30T17:35:59.561508+00:00",
-    "archive_path": "prices/originals/history/TWSE/0050-2026-12/90f3a217531ebd73f8dd2a1d175a97d736fff68b2e4d09337f53a6836b9f33b7.json.gz",
-    "original_response_sha256": "90f3a217531ebd73f8dd2a1d175a97d736fff68b2e4d09337f53a6836b9f33b7",
-    "parsed_rows_sha256": "dd56240364743356f7c83c091dd2e5febac26198cc9b526e848eb630f4be7825",
-    "bytes": 2906,
+    "captured_at_utc": "2026-12-31T17:51:00.284302+00:00",
+    "archive_path": "prices/originals/history/TWSE/0050-2026-12/3090b10ec70d2c4112b03ec54d5288e188cafcc86b052f3647cb81e6bfdd7707.json.gz",
+    "original_response_sha256": "3090b10ec70d2c4112b03ec54d5288e188cafcc86b052f3647cb81e6bfdd7707",
+    "parsed_rows_sha256": "6293d816a6c6c27c7199319cdb11967822b16b21dcf40ff349850b37b6efcda1",
+    "bytes": 3001,
     "issuer_publication_pit_verified": false,
     "contemporaneous_universe_verified": false,
     "fillability_verified": false,
-    "receipt_path": "prices/originals/history/TWSE/0050-2026-12/f2272f3d829aa2bec8fc7db5657046efcbccde77966ed9fd30f5cc76edc56599.json"
+    "receipt_path": "prices/originals/history/TWSE/0050-2026-12/59c4407d174084b1615e083772b529d6108ea9577667c72fd15eb981d3873c87.json"
   },
   "rows": [
     {
@@ -332,6 +332,21 @@
       "open": 90.5,
       "open_at": "2026-12-30T09:00:00+08:00",
       "close_at": "2026-12-30T13:30:00+08:00",
+      "fillability_verified": false,
+      "session_times_are_scheduled_not_broker_fills": true
+    },
+    {
+      "date": "2026-12-31",
+      "code": "0050",
+      "market": "TWSE",
+      "volume_shares": 55569696,
+      "turnover_ntd": 5057821835,
+      "close": 90.9,
+      "high": 91.35,
+      "low": 89.95,
+      "open": 90.3,
+      "open_at": "2026-12-31T09:00:00+08:00",
+      "close_at": "2026-12-31T13:30:00+08:00",
       "fillability_verified": false,
       "session_times_are_scheduled_not_broker_fills": true
     }
