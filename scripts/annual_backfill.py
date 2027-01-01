@@ -22,7 +22,7 @@ OTC='https://www.tpex.org.tw/www/zh-tw/'
 
 def calendar(data):
     months=[f'{y}-{m:02d}' for y in HISTORY for m in range(1,13)]
-    if set(data)!=set(months):
+    if not set(months).issubset(data):
         raise ValueError('MISSING_MONTH')
     days=[]
     for m in months:

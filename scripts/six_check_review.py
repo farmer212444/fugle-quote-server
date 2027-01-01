@@ -95,12 +95,19 @@ def check_issuer(row, audit, threshold):
                 dividend_in_price_upside=False,legacy_formal_Aplus=row.get("formal_Aplus") is True)
 
 
+def initial_screen(item):
+    """Triage only. Turnover is not a verified liquidation plan."""
+    checks = item["checks"]
+    return (not item["exceptions"] and "FAIL" not in checks.values()
+            and checks.get("現金流") == checks.get("估值價差") == item["volume_check"] == "PASS")
+
+
 def evaluate(report, full, review):
     lane = review.get("research_only") or {}
     strategy = review.get("strategy_review_status")
     result = dict(schema="SIX_CHECK_REVIEW_V1",asof_price_date=report.get("asof_price_date"),
                   estimate_vintage=report.get("estimate_vintage"),strategy_status=strategy,
-                  status="WAITING_FOR_MATCHED_SCREEN", rows=[],candidates=[],ready_for_formal_review=[],
+                  status="WAITING_FOR_MATCHED_SCREEN", rows=[],initial_screen_codes=[],candidates=[],ready_for_formal_review=[],
                   formal_Aplus_created=0,automatic_deployment=False)
     if (lane.get("status")!="RESEARCH_ONLY" or review.get("source_errors")
             or any(not report.get(k) or report[k]!=full.get(k)
@@ -124,6 +131,7 @@ def evaluate(report, full, review):
     qualified = [x["code"] for x in items if x["candidate"]]
     ready = strategy=="BOTH_DIAGNOSTIC_HURDLES_MET_MANUAL_REVIEW_ONLY"
     return dict(result,status="REVIEW_ONLY",rows=items,candidates=qualified,
+                initial_screen_codes=[x["code"] for x in items if initial_screen(x)],
                 deferred=max(0,len(lane["candidates"])-LIMIT),
                 checks={s:sum(list(x["checks"].values()).count(s) for x in items) for s in LABEL},
                 ready_for_formal_review=qualified if ready else [])
@@ -131,6 +139,8 @@ def evaluate(report, full, review):
 
 def markdown(data):
     lines=["# A+ 六項優先覆核","",f"收盤日 {data['asof_price_date']}　｜　策略狀態 {data['strategy_status']}",
+           "", "三項初篩（現金流、估值價差、成交額）通過且無已知攔截項目的研究名單",
+           "、".join(data["initial_screen_codes"]) or ("無" if data["rows"] else "待核"),
            "", "固定策略順序，至多五家。六項通過才列候選，正式認證另需策略驗證及獨立覆核。","",
            "|公司|"+"|".join(NAMES)+"|候選|","|---|"+"---|"*7]
     for r in data["rows"]:
