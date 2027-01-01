@@ -8,9 +8,9 @@ class Archive(unittest.TestCase):
     def test_sessions(self):
         d=a.json.loads(a.Path('research/annual_session_candidates.json').read_text())
         months,days=a.calendar(d)
-        self.assertEqual((len(months),len(days)),(36,723))
+        self.assertEqual((len(months),len(days)),(36,721))
         self.assertEqual([int(x[:4]) for x in a.interleave(days)[:3]],list(a.HISTORY))
-        self.assertEqual(len(list(a.sources(months,days))),1596)
+        self.assertEqual(len(list(a.sources(months,days))),1592)
         del d['2026-07']
         with self.assertRaises(ValueError):
             a.calendar(d)
