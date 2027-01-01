@@ -1,4 +1,4 @@
-name: Five year historical source audit
+name: Three year historical source audit
 on:
   workflow_dispatch:
   schedule:
@@ -40,7 +40,7 @@ jobs:
       - run: python3 -m scripts.annual_backfill ${{ github.event_name == 'pull_request' && '--probe' || '' }}
       - uses: actions/upload-artifact@v4
         with:
-          name: five-year-coverage
+          name: three-year-coverage
           path: annual-coverage.json
           if-no-files-found: error
       - uses: actions/cache/save@v4

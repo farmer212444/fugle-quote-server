@@ -50,10 +50,14 @@ class Six(unittest.TestCase):
         self.assertEqual(x["volume_check"],"PASS")
         self.assertEqual(x["checks"]["流動性"],"PENDING")
         self.assertFalse(x["candidate"])
+        self.assertIn("1000",self.run_review()["initial_screen_codes"])
+        self.a["lean_facts"]["adv20_ntd"]=self.a["adv20_ntd"]=11999999
+        self.assertNotIn("1000",self.run_review()["initial_screen_codes"])
 
     def test_severe_risk_veto(self):
         self.r["insider_sell_overlay"]=dict(tier="HIGH_REVIEW")
         self.assertNotIn("1000",self.run_review()["candidates"])
+        self.assertNotIn("1000",self.run_review()["initial_screen_codes"])
         self.r["insider_sell_overlay"]={}
         self.r["recommendation_blocked"]=True
         self.assertNotIn("1000",self.run_review()["candidates"])

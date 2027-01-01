@@ -42,8 +42,8 @@ class AnnualReview(unittest.TestCase):
 
     def historical_fixture(self):
         import datetime as dt
-        rows = windows(5)
-        for year, row in enumerate(rows, 2021):
+        rows = windows(3)
+        for year, row in enumerate(rows, 2024):
             days = [dt.date(year, 1, 1) + dt.timedelta(days=i) for i in range(365)]
             dates = [d.isoformat() for d in days if d.weekday() < 5]
             row.update(signal_at=dates[0]+"T16:00:00+08:00", exit_at=dates[-1]+"T13:30:00+08:00",
@@ -51,9 +51,11 @@ class AnnualReview(unittest.TestCase):
         return dict(schema="LEAN_ANNUAL_PROVIDER_SUMMARY_V2",provider="synthetic",
                     strategy=dict(EXPECTED,holding_sessions="CALENDAR_YEAR"),windows=rows)
 
-    def test_five_year_boundary(self):
+    def test_three_year_boundary(self):
         h=self.historical_fixture()
-        h["windows"][0]["net_return"]=.09
+        self.assertEqual(build(source([]))["historical_calendar_years"],[2024,2025,2026])
+        with self.assertRaisesRegex(ValueError,"THREE_COMPLETE"):
+            historical_diagnostic(dict(h,windows=h["windows"]+h["windows"][:2]))
         self.assertTrue(historical_diagnostic(h)["descriptive_hurdles_met"])
         h["windows"][1]["net_return"]=.09
         self.assertFalse(historical_diagnostic(h)["descriptive_hurdles_met"])

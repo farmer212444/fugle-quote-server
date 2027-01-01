@@ -25,11 +25,11 @@ jobs:
       - name: Verify inputs without publishing or replacing live observations
         run: |
           python scripts/tw_fundamentals.py --self-test
-          python scripts/tw_fundamentals.py --asof 2025-01-02 --archive-only --annual-inputs --max-fetches 24
-          cp tw-market-data/fundamentals/historical_readiness/annual_2021_2025.json first-pass.json
+          python scripts/tw_fundamentals.py --asof 2026-01-02 --archive-only --annual-inputs --max-fetches 24
+          cp tw-market-data/fundamentals/historical_readiness/annual_2024_2026.json first-pass.json
           if python -c 'import json,sys; r=json.load(open("first-pass.json")); sys.exit(0 if r["missing_batches"] == 1 and len(r["failures"]) == 1 and "Connection refused" in r["failures"][0]["error"] else 1)'; then
             sleep 15
-            python scripts/tw_fundamentals.py --asof 2025-01-02 --archive-only --annual-inputs --max-fetches 1
+            python scripts/tw_fundamentals.py --asof 2026-01-02 --archive-only --annual-inputs --max-fetches 1
           fi
           git diff --exit-code -- tw-market-data/fundamentals/latest_scan.json
       - uses: actions/upload-artifact@v4
@@ -37,7 +37,7 @@ jobs:
           name: annual-financial-audit
           path: |
             first-pass.json
-            tw-market-data/fundamentals/historical_readiness/annual_2021_2025.json
+            tw-market-data/fundamentals/historical_readiness/annual_2024_2026.json
             market-raw-quarterly/
           if-no-files-found: error
           retention-days: 90

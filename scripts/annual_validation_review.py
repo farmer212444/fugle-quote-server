@@ -2,7 +2,7 @@
 """Finite annual review scorecard, not a return backtester or an A+ certifier.
 
 Summarizes the existing pipeline's verified prospective outcomes and, optionally,
-a provider-generated five-calendar-year historical summary for diagnostic review only.
+a provider-generated three-calendar-year historical summary for diagnostic review only.
 External source authenticity and licensed coverage require independent review.
 """
 import argparse
@@ -12,10 +12,10 @@ import json
 import math
 from pathlib import Path
 
-PROTOCOL = "LEAN_ANNUAL_REVIEW_V2"
+PROTOCOL = "LEAN_ANNUAL_REVIEW_V3"
 MIN_WINDOWS = 12  # prospective scorecard only
-# Freeze the last five complete years at protocol adoption. Never roll on rerun.
-HISTORY = (2021, 2022, 2023, 2024, 2025)
+# Freeze the last three complete years at the 2027-01-01 revision. Never roll on rerun.
+HISTORY = (2024, 2025, 2026)
 TAIPEI = dt.timezone(dt.timedelta(hours=8))
 MIN_WIN_RATE = 0.80
 EXPECTED = dict(family="lean_value", weights={"reported_earnings_yield_pct": 1},
@@ -86,7 +86,7 @@ def annual_scorecard(windows, *, historical=False):
         no_total_loss=not total_loss,
     )
     if historical:
-        hurdles["exactly_five_calendar_years"] = n == required
+        hurdles["exactly_three_calendar_years"] = n == required
     else:
         hurdles["at_least_12_nonoverlapping_windows"] = n >= required
     return dict(windows=n, winning_windows=wins, win_fraction=wins/n if n else None,
@@ -106,7 +106,7 @@ def historical_diagnostic(summary):
         raise ValueError("PROVIDER_STRATEGY_MISMATCH")
     rows = summary["windows"]
     if len(rows) != len(HISTORY):
-        raise ValueError("PROVIDER_REQUIRES_FIVE_COMPLETE_YEARS")
+        raise ValueError("PROVIDER_REQUIRES_THREE_COMPLETE_YEARS")
     for year, row in zip(HISTORY, rows):
         start = aware(row["signal_at"]).astimezone(TAIPEI)
         end = aware(row["exit_at"]).astimezone(TAIPEI)

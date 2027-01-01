@@ -18,15 +18,15 @@ class Inventory(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             data = inventory(root, root/"out", example,0)
-            self.assertEqual(dependencies(2021),["2020-Q3","2019-Q4","2019-Q3"])
-            self.assertEqual(len(data["years"]),5)
-            self.assertEqual(data["years"]["2025"]["observed_sessions"],12)
+            self.assertEqual(dependencies(2024),["2023-Q3","2022-Q4","2022-Q3"])
+            self.assertEqual(len(data["years"]),3)
+            self.assertEqual(data["years"]["2026"]["observed_sessions"],12)
             self.assertFalse(data["calendar_verified"])
             self.assertFalse(data["total_return_verified"])
-            ref = json.loads((root/"out/2021-01.json").read_text())
+            ref = json.loads((root/"out/2024-01.json").read_text())
             (root/"out"/ref["archive_path"]).write_bytes(b"bad")
             again = inventory(root,root/"out",lambda url:self.fail(url),0)
-            self.assertIn("2021-01",again["years"]["2021"]["benchmark_gaps"])
+            self.assertIn("2024-01",again["years"]["2024"]["benchmark_gaps"])
 
     def test_no_result_imputed_on_failure(self):
         with tempfile.TemporaryDirectory() as tmp:

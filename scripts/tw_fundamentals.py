@@ -332,10 +332,14 @@ def scan(asof, max_fetches=12, offline=False, *, archive_only=False, extra_train
     end = allowed_end(asof)
     want = periods(end,8+extra_training_quarters)
     if annual_inputs:
-        if not archive_only or extra_training_quarters or end < (2024,3):
+        if __package__:
+            from .annual_validation_review import HISTORY
+        else:
+            from annual_validation_review import HISTORY
+        if not archive_only or extra_training_quarters or end < (HISTORY[-1]-1,3):
             raise ValueError("ANNUAL_INPUTS_REQUIRE_ELIGIBLE_ARCHIVE_ONLY")
-        # Jan 2021..2025 screens use previous Q3 and prior Q4/Q3 for TTM.
-        want = sorted({(year-offset,q) for year in range(2021,2026)
+        # January screens use previous Q3 and prior Q4/Q3 for TTM.
+        want = sorted({(year-offset,q) for year in HISTORY
                        for offset,q in ((1,3),(2,4),(2,3))})
     tasks = [(y, q, market, kind) for y, q in want[::-1] for market in MARKETS for kind in KINDS]
     count, saved, errors = 0, 0, []
@@ -393,8 +397,8 @@ def scan(asof, max_fetches=12, offline=False, *, archive_only=False, extra_train
                      current_latest_scan_not_replaced=True,admitted_historical_PIT_batches=0,
                      formal_Aplus_count=0,original_publication_and_revision_PIT_verified=False)
         if annual_inputs:
-            summary["window_years"] = list(range(2021,2026))
-            dump(FIN/'historical_readiness/annual_2021_2025.json',summary)
+            summary["window_years"] = list(HISTORY)
+            dump(FIN/'historical_readiness'/f'annual_{HISTORY[0]}_{HISTORY[-1]}.json',summary)
         else:
             dump(FIN/'historical_readiness'/(asof.isoformat()+'.json'),summary)
         return summary
