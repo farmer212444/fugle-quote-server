@@ -1,15 +1,19 @@
-name: Five-year source inventory
+name: Three-year sources and 0050 diagnostics
 on:
   workflow_dispatch:
   pull_request:
     paths:
       - 'scripts/five_year_sources.py'
+      - 'scripts/annual_diagnostics.py'
+      - 'tests/test_annual_diagnostics.py'
       - 'tests/test_five_year_sources.py'
       - '.github/workflows/five_year_sources.yml'
   push:
     branches: [main]
     paths:
       - 'scripts/five_year_sources.py'
+      - 'scripts/annual_diagnostics.py'
+      - 'tests/test_annual_diagnostics.py'
       - '.github/workflows/five_year_sources.yml'
 permissions:
   contents: read
@@ -26,11 +30,14 @@ jobs:
             tests
             tw_model_v880
             tw-market-data/fundamentals
-      - run: python -m unittest tests.test_five_year_sources tests.test_annual_validation_review
+            tw-market-data/config
+            research
+      - run: python -m unittest tests.test_five_year_sources tests.test_annual_validation_review tests.test_annual_diagnostics
       - run: python -m scripts.five_year_sources
+      - run: python -m scripts.annual_diagnostics
       - uses: actions/upload-artifact@v4
         with:
-          name: five-year-sources
+          name: three-year-sources
           path: annual-source-audit/
           if-no-files-found: error
           retention-days: 90

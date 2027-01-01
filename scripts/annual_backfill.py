@@ -20,6 +20,11 @@ TW='https://www.twse.com.tw/rwd/zh/'
 OTC='https://www.tpex.org.tw/www/zh-tw/'
 
 
+# TWSE 0050 was suspended for its 4:1 split, not the rest of the market.
+# https://www.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d696b406fc0196ce27c2e90063.pdf
+ETF_SUSPENSION = {"2025-06-"+d for d in ("11","12","13","16","17")}
+
+
 def calendar(data):
     months=[f'{y}-{m:02d}' for y in HISTORY for m in range(1,13)]
     if not set(months).issubset(data):
@@ -30,7 +35,7 @@ def calendar(data):
         if not seq or sorted(set(seq))!=seq or any(dt.date.fromisoformat(d).isoformat()[:7]!=m for d in seq):
             raise ValueError('INVALID_SESSION_LIST')
         days.extend(seq)
-    return months,days
+    return months,sorted(set(days) | {d for d in ETF_SUSPENSION if d[:7] in months})
 
 
 def check(kind, date, raw):
@@ -58,7 +63,7 @@ def check(kind, date, raw):
         for t in doc.get('tables',[]):
             if {'證券代號','開盤價','收盤價','成交金額'}<=set(t.get('fields',[])):
                 codes={r[0] for r in t['data'] if re.fullmatch(r'[0-9]{4}',r[0])}
-                if len(codes)>=500 and '0050' in codes:
+                if len(codes)>=500 and ('0050' in codes or date in ETF_SUSPENSION):
                     return {'codes':len(codes)}
         raise ValueError('INCOMPLETE_QUOTES')
     tables=doc.get('tables') or [doc]
