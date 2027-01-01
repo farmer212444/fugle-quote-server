@@ -9,6 +9,10 @@ permissions:
   contents: read
 jobs:
   evidence:
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [core, warmup]
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -20,10 +24,13 @@ jobs:
             research
             tw_model_v880
       - run: python -m scripts.annual_source_bridge
+        if: matrix.source == 'core'
+      - run: python -m scripts.annual_source_bridge --warmup
+        if: matrix.source == 'warmup' 
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: annual-public-sources
+          name: annual-public-sources-${{ matrix.source }}
           path: annual-inputs/
           retention-days: 30
           if-no-files-found: error

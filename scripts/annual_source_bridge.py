@@ -9,6 +9,8 @@ import time
 import urllib.request
 import urllib.parse
 import re
+import sys
+import http.client
 
 from scripts.annual_backfill import TW, OTC, check
 from scripts.annual_validation_review import HISTORY
@@ -50,10 +52,20 @@ def validate(source,key,raw):
     return check(("events_" if len(key)==4 else "price_")+source,key,raw)
 
 
+def warmup(source,calendar):
+    for year in HISTORY:
+        days=calendar[f"{year-1}-12"]["days"][-19:]
+        if len(days)!=19 or sorted(set(days))!=days:
+            raise ValueError("WARMUP_DATES")
+        for d in days:
+            yield d,(daily_url(d) if source=="TPEX" else TW+"afterTrading/MI_INDEX?response=json&type=ALLBUT0999&date="+d.replace("-",""))
+
+
 def collect(source):
     calendar=json.loads(Path("research/annual_session_candidates.json").read_text())
     report={}
-    for key,url in requests_for(source,calendar):
+    plan=warmup if "--warmup" in sys.argv else requests_for
+    for key,url in plan(source,calendar):
         record=report[key]={"url":url}
         dest=OUT/(source+"_"+key+".gz")
         for attempt in range(2):
@@ -70,7 +82,7 @@ def collect(source):
                               observed=dt.datetime.now(dt.timezone.utc).isoformat())
                 record.pop("error",None)
                 break
-            except (ValueError,OSError,KeyError,IndexError,TypeError) as exc:
+            except (ValueError,http.client.HTTPException,OSError,KeyError,IndexError,TypeError) as exc:
                 record["error"]=str(exc)[:130]
                 if isinstance(exc,ValueError):
                     break
@@ -81,4 +93,5 @@ def collect(source):
 if __name__=="__main__":
     OUT.mkdir(exist_ok=True)
     with ThreadPoolExecutor(max_workers=4) as pool:
-        list(pool.map(collect,("index","TWSE","TPEX","industry")))
+        sources=("TWSE","TPEX") if "--warmup" in sys.argv else ("index","TWSE","TPEX","industry")
+        list(pool.map(collect,sources))
