@@ -1,0 +1,62 @@
+name: Meta-Alpha daily review
+on:
+  schedule:
+    - cron: '35 22 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/meta_alpha.py'
+      - 'scripts/institutional_review.py'
+      - 'tests/test_meta_alpha.py'
+      - '.github/workflows/meta_alpha.yml'
+permissions:
+  contents: read
+concurrency:
+  group: meta-alpha-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            tests
+            tw_model_v880
+            research/meta_alpha
+            research/20261229_five
+            tw-market-data/rankings
+      - run: python -m unittest tests.test_meta_alpha tests.test_institutional_controls
+      - run: python -m scripts.meta_alpha
+      - uses: actions/upload-artifact@v4
+        with:
+          name: meta-alpha
+          path: research/meta_alpha/
+          retention-days: 14
+  publish:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/meta_alpha
+      - uses: actions/download-artifact@v4
+        with:
+          name: meta-alpha
+          path: research/meta_alpha
+      - name: Only append observations and refresh reports
+        run: |
+          git diff --exit-code -- research/meta_alpha/history
+          git add -f research/meta_alpha/latest.md research/meta_alpha/latest.json research/meta_alpha/history
+          git diff --cached --quiet && exit 0
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "data: update Meta-Alpha research report and date-stamped inputs"
+          git push origin HEAD:main
