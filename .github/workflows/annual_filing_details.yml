@@ -1,0 +1,26 @@
+name: Review filing correction details
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/annual_filing_details.py
+      - .github/workflows/annual_filing_details.yml
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            tw_model_v880
+      - run: python -m scripts.annual_filing_details
+      - uses: actions/upload-artifact@v4
+        with:
+          name: filing-details
+          path: annual-inputs/
+          retention-days: 30
