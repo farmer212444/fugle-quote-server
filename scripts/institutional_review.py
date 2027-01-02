@@ -242,11 +242,14 @@ def build(root):
     oos=forward_observations(root,observed_at)
     collected=collect_trials(root,observed_at)
     competitions=[]
+    trials=max(1,collected['registered_trial_count']+registered_trial_count(root))
+    draws=max(2000,400*trials)  # >=10 draws in the adjusted 2.5% tail
     for trial in collected['trials']:
         try:
-            comparison=compare_models(trial.get('pairs',[]),trials=max(1,collected['registered_trial_count']+registered_trial_count(root)),
+            comparison=compare_models(trial.get('pairs',[]),trials=trials,draws=draws,
                                       block_size=config['experiment_policy']['block_size'],
                                       min_dates=config['experiment_policy']['minimum_nonoverlapping_oos_periods'])
+            comparison.update(bootstrap_draws_budget=draws,trial_count=trials)
             if trial.get('rejected_outcomes'):
                 comparison.update(promotion_eligible=False,status='TRIAL_HAS_REJECTED_OUTCOMES_REVIEW_REQUIRED')
             competitions.append(dict(trial_id=trial['trial_id'],**comparison))
